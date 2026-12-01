@@ -47,14 +47,15 @@ const fontOf = r => L.fonts.find(f => f.id === r.id);
 const io = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { loadFont(fontOf({ id: e.target.dataset.fid })); io.unobserve(e.target); } }), { rootMargin: '200px' }) : null;
 const badgeKind = r => r.status === 'ready' ? 'ok' : r.status === 'reference-only' ? 'bad' : 'warn';
 function card(r) {
-  const b = el('button', { class: 'card', type: 'button', 'data-id': r.id, 'aria-label': `${r.name}, ${r.type}` });
-  const fav = el('span', { class: 'fav', role: 'button', tabindex: '0', 'aria-pressed': favs.has(r.id), 'aria-label': 'Toggle favorite', text: favs.has(r.id) ? '★' : '☆', onclick: e => { e.stopPropagation(); toggleFav(r.id); }, onkeydown: e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); toggleFav(r.id); } } });
-  b.append(el('div', { class: 'card__top' }, el('span', { class: 'card__type', text: r.type }), fav), el('h3', { text: r.name }));
-  if (r.type === 'color-ramp') { const p = L.palettes.volkan[r.id.split('.').pop()]; b.append(el('div', { class: 'card__sw' }, p.steps.map(s => el('i', { style: `background:${s.hex}` })))); }
-  else if (r.type === 'color-palette') { const p = L.palettes[r.id.split('.')[1] === 'volkan-clean' ? 'volkan' : 'arklink']; const pick = Object.values(p).map(x => x.steps[Math.min(5, x.steps.length - 1)]); b.append(el('div', { class: 'card__sw' }, pick.map(s => el('i', { style: `background:${s.hex}` })))); }
-  else if (r.type === 'font') { const f = fontOf(r); const s = el('div', { class: 'card__font', style: `font-family:"${f.family}",${f.generic}`, text: f.free ? 'Aa Typeface' : '— not downloadable —', 'data-fid': f.id }); if (f.free) io ? io.observe(s) : loadFont(f); b.append(s); }
-  b.append(el('p', { text: r.description }), el('div', { class: 'badges' }, el('span', { class: 'badge', 'data-k': badgeKind(r), text: r.status }), r.license?.spdx ? el('span', { class: 'badge', text: String(r.license.spdx).slice(0, 22) }) : null, r.cost_class ? el('span', { class: 'badge', text: r.cost_class }) : null));
-  b.onclick = () => openDrawer(r.id); return b;
+  const art = el('article', { class: 'card', 'data-id': r.id });
+  const main = el('button', { class: 'card__main', type: 'button', onclick: () => openDrawer(r.id) });
+  const fav = el('button', { class: 'fav', type: 'button', 'aria-pressed': favs.has(r.id), 'aria-label': `Favorite ${r.name}`, text: favs.has(r.id) ? '★' : '☆', onclick: () => toggleFav(r.id) });
+  main.append(el('span', { class: 'card__type', text: r.type }), el('h3', { text: r.name }));
+  if (r.type === 'color-ramp') { const p = L.palettes.volkan[r.id.split('.').pop()]; main.append(el('span', { class: 'card__sw', 'aria-hidden': 'true' }, p.steps.map(s => el('i', { style: `background:${s.hex}` })))); }
+  else if (r.type === 'color-palette') { const p = L.palettes[r.id.split('.')[1] === 'volkan-clean' ? 'volkan' : 'arklink']; const pick = Object.values(p).map(x => x.steps[Math.min(5, x.steps.length - 1)]); main.append(el('span', { class: 'card__sw', 'aria-hidden': 'true' }, pick.map(s => el('i', { style: `background:${s.hex}` })))); }
+  else if (r.type === 'font') { const f = fontOf(r); const s = el('span', { class: 'card__font', 'aria-hidden': 'true', style: `font-family:"${f.family}",${f.generic}`, text: f.free ? 'Aa Typeface' : '— not downloadable —', 'data-fid': f.id }); if (f.free) io ? io.observe(s) : loadFont(f); main.append(s); }
+  main.append(el('span', { class: 'card__desc', text: r.description }), el('span', { class: 'badges' }, el('span', { class: 'badge', 'data-k': badgeKind(r), text: r.status }), r.license?.spdx ? el('span', { class: 'badge', text: String(r.license.spdx).slice(0, 22) }) : null, r.cost_class ? el('span', { class: 'badge', text: r.cost_class }) : null, (r.pricing && !/^free$/.test(r.pricing)) ? el('span', { class: 'badge', 'data-k': /paid|proprietary/.test(r.pricing) ? 'bad' : 'warn', text: r.pricing.slice(0, 18) }) : null));
+  art.append(main, fav); return art;
 }
 function renderGrid() { const list = R.filter(r => match(r)); const g = $('#grid'); g.replaceChildren(...list.map(card)); $('#empty').hidden = !!list.length; $('#count').textContent = `${list.length} of ${R.length}`; return list; }
 function update() { renderGrid(); renderFilters(); $('#favCount').textContent = favs.size; }

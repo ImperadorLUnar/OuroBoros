@@ -26,3 +26,40 @@
 - Card backgrounds in @athrix_codes' font cards match the Volkan palette bases - this is an **estimate** that they share a design system.
 - Not run on purpose: `npx unslop-anything` / `npx skills add …` installers (they write into agent config folders); detector was run directly from a read-only clone.
 - Performance: all recipes are `light` except `anim.card-tilt` (`moderate`, compositor-only; disabled on touch and reduced motion). Blur-based recipes (modal, text-swap, number-roll) can be dropped on very weak GPUs - the CSS has simple fallbacks via `prefers-reduced-motion`.
+
+
+---
+
+# Run 2 - 2026-12-01 (3 new posts + 1 duplicate)
+
+## Input
+| Link | Result |
+|---|---|
+| @neropursue `2127675648852291600` | Analysed - 8 sites (7 new + transitions.dev, already catalogued; the post is now also cited there) |
+| @e1genqq `2127528652258820434` | Analysed - 21 GitHub repos |
+| @viktoroddy `2127568531659330044` | Analysed - 7 sites (Fontshare already referenced; now has its own entry) |
+| @0xKaveh `2127621414236692902` | **Duplicate** of a run-1 post (same status id, different tracking query) - skipped, recorded in `sources/publications.json → duplicates` |
+
+## Numbers (cumulative)
+- Posts analysed: **9** (3 new). Registry: **94 entries** (was 57): +21 libraries, +7 UI kits, +4 websites, +3 design tools, +2 original recipes.
+- Status: 49 ready · 36 needs-setup (install in a target project) · 9 reference-only.
+- Pricing: 71 free · 10 freemium · 2 paid · 8 proprietary fonts · 1 free+paid skill · 2 unknown.
+- New in this run (35): 23 free (MIT/Apache/BSD npm libs and free kits) · 9 freemium (open-core kits with paid Pro) · 2 paid (MotionSites, MotionSites Studio) · 1 unknown (Retouche pricing).
+- License restrictions: Pro tiers of BoardUI/Arc UI/beUI/affectUI/Bencho/Kobra are **not** covered by their repos' MIT; MotionSites/60fps/Curated are proprietary reference only; Spline is a closed editor.
+
+## Implemented and tested in this run
+- **Style Dictionary integration** (`integrations/style-dictionary`): installed with `--ignore-scripts` in a scratch folder (no install scripts, checked on npm), built `tokens.dtcg.json` into CSS/SCSS/JS. **140 color tokens + 28 semantic roles: 0 mismatches** against `tokens.json`. Outputs committed under `design-tokens/dist/sd/`.
+- **Lighthouse** (v13.6, Apache-2.0) executed against the catalog served locally. First pass (mobile): perf 96 · a11y 98 · best-practices 96 · SEO 100; desktop 100/98/96/100. Findings fixed: favorite control was nested inside the card button (restructured as sibling buttons), heading order, missing favicon, font `@import` waterfall (now `<link>` + preconnect, guarded by a drift test). Final mobile: **perf 96 · a11y 100 · best-practices 100 · SEO 100** (FCP/LCP 2.3 s on Lighthouse's simulated slow 4G, TBT 0 ms, CLS 0.009; 295 KiB transferred).
+- **Two original lightweight alternatives** to libraries cited in the posts: `anim.bottom-sheet` (vs Vaul; native `<dialog>`, ~1 KB JS, drag-to-dismiss) and `anim.scroll-snap-carousel` (vs Swiper; CSS scroll-snap + dots). Both honor `prefers-reduced-motion`.
+- Catalog: new types (library, ui-kit, website, design-tool), pricing badge on cards, accessibility fixes.
+
+## Tests (all passing)
+`tools/test.mjs` **1,819 checks** (new: Style Dictionary output vs source, alternative_to references, third-party entries must record license/pricing/verification and `free+paid` may not say `free`, catalog font URL = `fonts.css`). `tools/browser-test.cjs` **39 checks** (new: bottom sheet opens and is dismissed by a real mouse drag; carousel dots sync after click). unslop detector on the new code: 4 minor notes (tracked-caps labels; carousel pagination dots are functional, not decorative).
+
+## Not done / limits
+- The 21 libraries and 13 sites were **catalogued from registry/site data, not installed and exercised** (except Style Dictionary and Lighthouse). GitHub API is blocked by the proxy: stars/issues/last-commit not read; npm metadata used instead.
+- Library sizes in the registry are **estimates** from npm `unpackedSize`; real bundle cost depends on tree-shaking - measure in the target project.
+- Base UI: npm name checked was `@base-ui-components/react` (1.0.0-rc.0, 2025-12); a newer package name may exist - verify when installing.
+- Vendor claims on pricing were read from public pages on 2026-12-01 and may change. Prices for BoardUI Pro, Kobra Pro, beUI Pro, Bencho Pro, MotionSites Studio were not extracted.
+- Videos in the 3 posts were not decoded; the X article quoted by @e1genqq is not readable via the mirror.
+- No effects, shaders or 3D models were produced: the new posts only point to Spline (closed, paid-tier tool) - referenced, not reimplemented.

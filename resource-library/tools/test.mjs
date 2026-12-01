@@ -59,4 +59,18 @@ for (const r of reg.resources) {
 // 4. every post has resources in registry
 for (const p of rj('sources/publications.json').publications) { ok(p.accessed === true, `${p.id} not accessed`); for (const id of p.resources) ok(ids.has(id), `${p.id}: resource ${id} not in registry`); }
 
+// 5. alternatives + Style Dictionary output consistency
+for (const r of reg.resources) for (const a of r.alternative_to || []) ok(ids.has(a), `${r.id}: alternative_to ${a} not in registry`);
+const sdCss = path.join(ROOT, 'design-tokens/dist/sd/tokens.css');
+if (fs.existsSync(sdCss)) {
+  const vars = Object.fromEntries([...fs.readFileSync(sdCss, 'utf8').matchAll(/--([\w-]+):\s*([^;]+);/g)].map(m => [m[1], m[2].trim().toLowerCase()]));
+  let n = 0; for (const [pal, ramps] of Object.entries(tok.color)) for (const [r, steps] of Object.entries(ramps)) for (const [st, v] of Object.entries(steps)) { n++; ok(vars[`color-${pal}-${r}-${st}`] === v.$value.toLowerCase(), `style-dictionary css != tokens.json for ${pal}.${r}.${st}`); }
+  ok(n === 140, `expected 140 color tokens, found ${n}`);
+  for (const th of ['light', 'dark']) { const t = fs.readFileSync(path.join(ROOT, `design-tokens/dist/sd/semantic-${th}.css`), 'utf8'); for (const [k, v] of Object.entries(tok.semantic[th])) ok(new RegExp(`--semantic-${th}-${k}:\\s*${v.$value.toLowerCase()};`).test(t), `style-dictionary semantic ${th}.${k} mismatch`); }
+}
+// 6. third-party entries must record license + pricing + verification; paid tiers must not claim pricing 'free'
+for (const r of reg.resources.filter(x => x.origin === 'third-party-reference')) { ok(r.license && r.license.class, `${r.id}: license.class missing`); ok(r.pricing, `${r.id}: pricing missing`); ok(r.verification, `${r.id}: verification missing`); if (r.license.class === 'free+paid') ok(r.pricing !== 'free', `${r.id}: free+paid license but pricing 'free'`); }
+// 7. catalog loads exactly the fonts declared in design-tokens/fonts.css (no drift)
+{ const u = /url\("([^"]+)"\)/.exec(fs.readFileSync(path.join(ROOT, 'design-tokens/fonts.css'), 'utf8'))[1]; const html = fs.readFileSync(path.join(ROOT, 'catalog/index.html'), 'utf8'); ok(html.includes(u.replace(/&/g, '&amp;')), 'catalog/index.html font URL differs from design-tokens/fonts.css'); }
+
 console.log(`tests: ${pass} passed, ${fail} failed`); failures.forEach(f => console.log(' ✗', f)); process.exit(fail ? 1 : 0);

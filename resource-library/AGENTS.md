@@ -28,6 +28,7 @@ Or open `catalog/index.html` (static, works from `file://`) to preview live.
 | "use typography combination Z" | `pair.*` entries → `dependencies` are font ids → `install` snippets. Link `design-tokens/fonts.css` or import only needed families. |
 | "professional landing page" | `system.clean-product` (+ `examples/landing.html` as reference implementation). |
 | "only low-end-device-friendly animations" | `--cost light` and `mobile_ok: true`; avoid `moderate`/`heavy` (e.g. `anim.card-tilt` is `moderate`; it disables itself on touch). Skip blur-heavy recipes on weak GPUs (`modal-scale`, `text-swap`, `number-roll` use blur). |
+| "need a table/form/editor/carousel/drawer/charts…" | `node tools/lookup.mjs --type library --q table` etc. Third-party `lib.*` entries: install in the target project with the entry's `install` (read the package first); check `status`, license and `alternative_to`. |
 | "audit my UI for generic AI look" | `tool.unslop-anything` (MIT). Detector is read-only: `npx unslop-anything detect <path> --platform web`. |
 | "redesign my project with the library" | Ask for scope, read project first, then propose tokens + fonts + recipes; apply only after confirmation. |
 
@@ -48,5 +49,8 @@ Follow `documentation/ADDING-SOURCES.md`: investigate → extract → verify →
 
 ## 6. Conventions
 - `registry.json`, `design-tokens/{tokens.css,tokens.json,palettes.generated.json,fonts.css,tailwind.preset.cjs}` and `catalog/data.js` are **generated** - edit the sources (`colors/`, `typography/`, `animations/`, `ui-components/`, `integrations/external.json`, `design-tokens/semantic.json`) and rebuild.
-- IDs: `palette.*`, `color.<palette>.<ramp>`, `font.*`, `pair.*`, `anim.*`, `ui.*`, `system.*`, `tool.*`, `ai-skill.*`.
+- IDs: `palette.*`, `color.<palette>.<ramp>`, `font.*`, `pair.*`, `anim.*`, `ui.*`, `system.*`, `tool.*`, `ai-skill.*`, `lib.*` (npm libraries), `kit.*` (UI kits), `site.*` (websites), `tool.*` also for design tools.
+- `alternative_to`: an original recipe that can replace a heavy library (e.g. `anim.bottom-sheet` → `lib.vaul`, `anim.scroll-snap-carousel` → `lib.swiper`). **Prefer the original alternative for low-end devices or when the user wants zero dependencies.**
+- `cost_basis: estimate` on libraries: sizes come from npm metadata, not a real bundle measurement - measure in the target project before promising performance.
+- Paid tiers: entries with `pricing: freemium|paid` list prices as printed on the vendor page at `verified` date; re-check before quoting.
 - No runtime dependencies. Node ≥ 18.

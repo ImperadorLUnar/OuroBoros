@@ -2,19 +2,23 @@
   "schema_version": 1,
   "name": "resource-library",
   "generated_by": "tools/build.mjs",
-  "sources_analyzed": 6,
+  "sources_analyzed": 9,
   "counts": {
     "color-palette": 2,
     "color-ramp": 10,
     "font": 20,
     "font-pairing": 6,
-    "animation": 12,
+    "animation": 14,
     "ui-component": 2,
     "design-system": 1,
     "tool": 3,
-    "ai-skill": 1
+    "ai-skill": 1,
+    "library": 21,
+    "ui-kit": 7,
+    "website": 4,
+    "design-tool": 3
   },
-  "total": 57,
+  "total": 94,
   "resources": [
     {
       "id": "palette.volkan-clean",
@@ -2028,6 +2032,107 @@
       ]
     },
     {
+      "id": "anim.bottom-sheet",
+      "name": "Bottom sheet (drag to dismiss)",
+      "type": "animation",
+      "category": "animations",
+      "description": "Native <dialog> bottom sheet with spring slide-in and drag-down dismissal; ~1 KB JS, no dependencies.",
+      "tags": [
+        "animation",
+        "css",
+        "microinteraction",
+        "drawer",
+        "sheet",
+        "mobile",
+        "gesture",
+        "dialog"
+      ],
+      "author": "library (original)",
+      "source": {
+        "inspired_by": "Concept of swipeable drawers (cf. Vaul, cited in a post); original code",
+        "post": "https://x.com/Jakubantalik/status/2127062528018485509"
+      },
+      "files": [
+        "animations/bottom-sheet/recipe.css",
+        "animations/bottom-sheet/recipe.js",
+        "animations/bottom-sheet/demo.html"
+      ],
+      "dependencies": [],
+      "install": "copy animations/bottom-sheet/recipe.css (+ recipe.js if present) into your project",
+      "usage": "Add the markup from demo.html; css uses var() with fallbacks so it works without tokens.css.",
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "Original implementation by this library (MIT, see licenses/LICENSES.md)"
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "reduced_motion": true,
+      "status": "ready",
+      "origin": "original-implementation",
+      "verification": "tested-in-chromium",
+      "applications": [
+        "mobile menus",
+        "share/filter panels"
+      ],
+      "alternative_to": [
+        "lib.vaul"
+      ]
+    },
+    {
+      "id": "anim.scroll-snap-carousel",
+      "name": "Scroll-snap carousel",
+      "type": "animation",
+      "category": "animations",
+      "description": "Touch carousel using native CSS scroll-snap; JS only syncs pagination dots and arrow keys.",
+      "tags": [
+        "animation",
+        "css",
+        "microinteraction",
+        "carousel",
+        "slider",
+        "scroll-snap",
+        "touch",
+        "mobile"
+      ],
+      "author": "library (original)",
+      "source": {
+        "inspired_by": "Concept of touch carousels (cf. Swiper, cited in a post); original code",
+        "post": "https://x.com/Jakubantalik/status/2127062528018485509"
+      },
+      "files": [
+        "animations/scroll-snap-carousel/recipe.css",
+        "animations/scroll-snap-carousel/recipe.js",
+        "animations/scroll-snap-carousel/demo.html"
+      ],
+      "dependencies": [],
+      "install": "copy animations/scroll-snap-carousel/recipe.css (+ recipe.js if present) into your project",
+      "usage": "Add the markup from demo.html; css uses var() with fallbacks so it works without tokens.css.",
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "Original implementation by this library (MIT, see licenses/LICENSES.md)"
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "reduced_motion": true,
+      "status": "ready",
+      "origin": "original-implementation",
+      "verification": "tested-in-chromium",
+      "applications": [
+        "galleries",
+        "feature highlights",
+        "testimonials"
+      ],
+      "alternative_to": [
+        "lib.swiper"
+      ]
+    },
+    {
       "id": "ui.color-ramp-card",
       "name": "Color ramp card",
       "type": "ui-component",
@@ -2160,7 +2265,10 @@
         "post": "https://x.com/Jakubantalik/status/2127062528018485509",
         "site": "https://transitions.dev",
         "repo": "https://github.com/Jakubantalik/transitions.dev",
-        "docs": "https://transitions.dev/pro.html"
+        "docs": "https://transitions.dev/pro.html",
+        "also_cited_in": [
+          "https://x.com/neropursue/status/2127675648852291600"
+        ]
       },
       "dependencies": [],
       "files": [],
@@ -2196,7 +2304,7 @@
         "Polish micro-interactions (tabs, toast, modal, dropdown)",
         "Give agents a motion reference when redesigning"
       ],
-      "notes": "Original equivalent recipes written for this library live in animations/ (anim.*) and are NOT copies."
+      "notes": "Original equivalent recipes written for this library live in animations/ (anim.*) and are NOT copies. npm 'transitions-dev' latest is 0.3.0 while the repo cli/ is 0.5.0 (checked 2026-12-01): the CLI source review applies to the repo version; prefer cloning the repo CLI or pin after diffing."
     },
     {
       "source": {
@@ -2309,6 +2417,1596 @@
       "origin": "third-party-reference",
       "verification": "unverified",
       "applications": []
+    },
+    {
+      "source": {
+        "post": "https://x.com/e1genqq/status/2127528652258820434",
+        "repo": "https://github.com/excalidraw/excalidraw",
+        "site": "https://www.npmjs.com/package/@excalidraw/excalidraw"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "lib.excalidraw",
+      "name": "Excalidraw",
+      "type": "library",
+      "category": "integrations",
+      "description": "Sketch flows and wireframes (Excalidraw as a React component).",
+      "tags": [
+        "library",
+        "npm",
+        "open-source",
+        "whiteboard",
+        "wireframe",
+        "react",
+        "canvas"
+      ],
+      "author": "excalidraw",
+      "install": "npm install @excalidraw/excalidraw   # in the target project, after reviewing the package; use --ignore-scripts if unsure",
+      "usage": "See excalidraw/excalidraw README",
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "npm license field and repo LICENSE checked 2026-12-01."
+      },
+      "pricing": "free",
+      "cost_class": "heavy",
+      "cost_basis": "estimate (npm unpackedSize/deps/role); real bundle size depends on tree-shaking",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-from-registry",
+      "applications": [
+        "Wireframes before building UI",
+        "Embedding a whiteboard in an app"
+      ],
+      "notes": "npm @excalidraw/excalidraw@0.18.1 (2026-04-20); license MIT; 31 direct deps; ~45705 KB unpacked; 1,704,961 downloads/week (checked 2026-12-01). Large package (~45 MB unpacked on npm); load lazily (dynamic import) - not for first paint.",
+      "meta": {
+        "npm": "@excalidraw/excalidraw",
+        "version": "0.18.1",
+        "weekly_downloads": 1704961,
+        "deps": 31,
+        "published": "2026-04-20"
+      }
+    },
+    {
+      "source": {
+        "post": "https://x.com/e1genqq/status/2127528652258820434",
+        "repo": "https://github.com/GrapesJS/grapesjs",
+        "site": "https://www.npmjs.com/package/grapesjs"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "lib.grapesjs",
+      "name": "GrapesJS",
+      "type": "library",
+      "category": "integrations",
+      "description": "Build layouts visually (Free and Open Source Web Builder Framework).",
+      "tags": [
+        "library",
+        "npm",
+        "open-source",
+        "page-builder",
+        "visual-editor",
+        "html"
+      ],
+      "author": "GrapesJS",
+      "install": "npm install grapesjs   # in the target project, after reviewing the package; use --ignore-scripts if unsure",
+      "usage": "See GrapesJS/grapesjs README",
+      "license": {
+        "spdx": "BSD-3-Clause",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "npm license field and repo LICENSE checked 2026-12-01."
+      },
+      "pricing": "free",
+      "cost_class": "heavy",
+      "cost_basis": "estimate (npm unpackedSize/deps/role); real bundle size depends on tree-shaking",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-from-registry",
+      "applications": [
+        "Visual page/email builders"
+      ],
+      "notes": "npm grapesjs@0.23.9 (2026-11-03); license BSD-3-Clause; 5 direct deps; ~12170 KB unpacked; 552,361 downloads/week (checked 2026-12-01). npm license BSD-3-Clause.",
+      "meta": {
+        "npm": "grapesjs",
+        "version": "0.23.9",
+        "weekly_downloads": 552361,
+        "deps": 5,
+        "published": "2026-11-03"
+      }
+    },
+    {
+      "source": {
+        "post": "https://x.com/e1genqq/status/2127528652258820434",
+        "repo": "https://github.com/style-dictionary/style-dictionary",
+        "site": "https://www.npmjs.com/package/style-dictionary"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "lib.style-dictionary",
+      "name": "Style Dictionary",
+      "type": "library",
+      "category": "integrations",
+      "description": "Sync design tokens (Style once, use everywhere. A build system for creating cross-platform styles.).",
+      "tags": [
+        "library",
+        "npm",
+        "open-source",
+        "design-tokens",
+        "build-tool",
+        "dtcg",
+        "css",
+        "scss"
+      ],
+      "author": "style-dictionary",
+      "install": "npm install style-dictionary   # in the target project, after reviewing the package; use --ignore-scripts if unsure",
+      "usage": "See style-dictionary/style-dictionary README",
+      "license": {
+        "spdx": "Apache-2.0",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "npm license field and repo LICENSE checked 2026-12-01."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "cost_basis": "estimate (npm unpackedSize/deps/role); real bundle size depends on tree-shaking",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "installed-and-executed",
+      "applications": [
+        "Convert library tokens to CSS/SCSS/JS/iOS/Android"
+      ],
+      "notes": "npm style-dictionary@5.8.0 (2026-11-03); license Apache-2.0; 13 direct deps; ~4306 KB unpacked; 2,856,316 downloads/week (checked 2026-12-01). INTEGRATED AND TESTED: integrations/style-dictionary builds design-tokens/tokens.dtcg.json (140 colors + 28 semantic roles verified identical).",
+      "meta": {
+        "npm": "style-dictionary",
+        "version": "5.8.0",
+        "weekly_downloads": 2856316,
+        "deps": 13,
+        "published": "2026-11-03"
+      }
+    },
+    {
+      "source": {
+        "post": "https://x.com/e1genqq/status/2127528652258820434",
+        "repo": "https://github.com/unocss/unocss",
+        "site": "https://www.npmjs.com/package/unocss"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "lib.unocss",
+      "name": "UnoCSS",
+      "type": "library",
+      "category": "integrations",
+      "description": "Generate utility styles (The instant on-demand Atomic CSS engine.).",
+      "tags": [
+        "library",
+        "npm",
+        "open-source",
+        "css",
+        "utility-css",
+        "atomic",
+        "build-tool"
+      ],
+      "author": "unocss",
+      "install": "npm install unocss   # in the target project, after reviewing the package; use --ignore-scripts if unsure",
+      "usage": "See unocss/unocss README",
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "npm license field and repo LICENSE checked 2026-12-01."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "cost_basis": "estimate (npm unpackedSize/deps/role); real bundle size depends on tree-shaking",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-from-registry",
+      "applications": [
+        "Tailwind-compatible on-demand utility CSS"
+      ],
+      "notes": "npm unocss@66.13.0 (2026-11-13); license MIT; 18 direct deps; ~16 KB unpacked; 786,488 downloads/week (checked 2026-12-01). Build-time engine; ships no runtime CSS by default.",
+      "meta": {
+        "npm": "unocss",
+        "version": "66.13.0",
+        "weekly_downloads": 786488,
+        "deps": 18,
+        "published": "2026-11-13"
+      }
+    },
+    {
+      "source": {
+        "post": "https://x.com/e1genqq/status/2127528652258820434",
+        "repo": "https://github.com/mantinedev/mantine",
+        "site": "https://www.npmjs.com/package/@mantine/core"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "lib.mantine",
+      "name": "Mantine",
+      "type": "library",
+      "category": "integrations",
+      "description": "Build polished interfaces (React components library focused on usability, accessibility and developer experience).",
+      "tags": [
+        "library",
+        "npm",
+        "open-source",
+        "react",
+        "components",
+        "ui-kit",
+        "hooks"
+      ],
+      "author": "mantinedev",
+      "install": "npm install @mantine/core   # in the target project, after reviewing the package; use --ignore-scripts if unsure",
+      "usage": "See mantinedev/mantine README",
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "npm license field and repo LICENSE checked 2026-12-01."
+      },
+      "pricing": "free",
+      "cost_class": "moderate",
+      "cost_basis": "estimate (npm unpackedSize/deps/role); real bundle size depends on tree-shaking",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-from-registry",
+      "applications": [
+        "Admin panels, internal tools"
+      ],
+      "notes": "npm @mantine/core@9.8.3 (2026-11-28); license MIT; 5 direct deps; ~10500 KB unpacked; 3,599,295 downloads/week (checked 2026-12-01). Needs @mantine/hooks and PostCSS preset per docs.",
+      "meta": {
+        "npm": "@mantine/core",
+        "version": "9.8.3",
+        "weekly_downloads": 3599295,
+        "deps": 5,
+        "published": "2026-11-28"
+      }
+    },
+    {
+      "source": {
+        "post": "https://x.com/e1genqq/status/2127528652258820434",
+        "repo": "https://github.com/chakra-ui/chakra-ui",
+        "site": "https://www.npmjs.com/package/@chakra-ui/react"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "lib.chakra-ui",
+      "name": "Chakra UI",
+      "type": "library",
+      "category": "integrations",
+      "description": "Compose accessible components (Responsive and accessible React UI components built with React and Emotion).",
+      "tags": [
+        "library",
+        "npm",
+        "open-source",
+        "react",
+        "components",
+        "a11y",
+        "ui-kit"
+      ],
+      "author": "chakra-ui",
+      "install": "npm install @chakra-ui/react   # in the target project, after reviewing the package; use --ignore-scripts if unsure",
+      "usage": "See chakra-ui/chakra-ui README",
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "npm license field and repo LICENSE checked 2026-12-01."
+      },
+      "pricing": "free",
+      "cost_class": "moderate",
+      "cost_basis": "estimate (npm unpackedSize/deps/role); real bundle size depends on tree-shaking",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-from-registry",
+      "applications": [
+        "Accessible app UIs"
+      ],
+      "notes": "npm @chakra-ui/react@3.38.0 (2026-11-03); license MIT; 7 direct deps; ~2758 KB unpacked; 2,128,449 downloads/week (checked 2026-12-01). v3 uses @emotion/react.",
+      "meta": {
+        "npm": "@chakra-ui/react",
+        "version": "3.38.0",
+        "weekly_downloads": 2128449,
+        "deps": 7,
+        "published": "2026-11-03"
+      }
+    },
+    {
+      "source": {
+        "post": "https://x.com/e1genqq/status/2127528652258820434",
+        "repo": "https://github.com/adobe/react-spectrum",
+        "site": "https://www.npmjs.com/package/react-aria-components"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "lib.react-aria",
+      "name": "React Aria (react-spectrum)",
+      "type": "library",
+      "category": "integrations",
+      "description": "Handle accessible interactions (A library of styleable components built using React Aria).",
+      "tags": [
+        "library",
+        "npm",
+        "open-source",
+        "react",
+        "a11y",
+        "headless",
+        "hooks"
+      ],
+      "author": "adobe",
+      "install": "npm install react-aria-components   # in the target project, after reviewing the package; use --ignore-scripts if unsure",
+      "usage": "See adobe/react-spectrum README",
+      "license": {
+        "spdx": "Apache-2.0",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "npm license field and repo LICENSE checked 2026-12-01."
+      },
+      "pricing": "free",
+      "cost_class": "moderate",
+      "cost_basis": "estimate (npm unpackedSize/deps/role); real bundle size depends on tree-shaking",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-from-registry",
+      "applications": [
+        "Custom design system with correct keyboard/ARIA behavior"
+      ],
+      "notes": "npm react-aria-components@1.22.1 (2026-10-09); license Apache-2.0; 8 direct deps; ~6773 KB unpacked; 7,675,224 downloads/week (checked 2026-12-01). Monorepo adobe/react-spectrum; package checked: react-aria-components.",
+      "meta": {
+        "npm": "react-aria-components",
+        "version": "1.22.1",
+        "weekly_downloads": 7675224,
+        "deps": 8,
+        "published": "2026-10-09"
+      }
+    },
+    {
+      "source": {
+        "post": "https://x.com/e1genqq/status/2127528652258820434",
+        "repo": "https://github.com/mui/base-ui",
+        "site": "https://www.npmjs.com/package/@base-ui-components/react"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "lib.base-ui",
+      "name": "Base UI",
+      "type": "library",
+      "category": "integrations",
+      "description": "Style unstyled primitives (Base UI is a library of headless ('unstyled') React components and low-level hooks. You gain complete control over your ).",
+      "tags": [
+        "library",
+        "npm",
+        "open-source",
+        "react",
+        "headless",
+        "unstyled",
+        "a11y"
+      ],
+      "author": "mui",
+      "install": "npm install @base-ui-components/react   # in the target project, after reviewing the package; use --ignore-scripts if unsure",
+      "usage": "See mui/base-ui README",
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "npm license field and repo LICENSE checked 2026-12-01."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "cost_basis": "estimate (npm unpackedSize/deps/role); real bundle size depends on tree-shaking",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-from-registry",
+      "applications": [
+        "Design-system primitives"
+      ],
+      "notes": "npm @base-ui-components/react@1.0.0-rc.0 (2025-12-04); license MIT; 7 direct deps; ~4231 KB unpacked; 598,414 downloads/week (checked 2026-12-01). npm name checked: @base-ui-components/react (1.0.0-rc.0, 2025-12); the project may have a newer package name - verify at install time.",
+      "meta": {
+        "npm": "@base-ui-components/react",
+        "version": "1.0.0-rc.0",
+        "weekly_downloads": 598414,
+        "deps": 7,
+        "published": "2025-12-04"
+      }
+    },
+    {
+      "source": {
+        "post": "https://x.com/e1genqq/status/2127528652258820434",
+        "repo": "https://github.com/saadeghi/daisyui",
+        "site": "https://www.npmjs.com/package/daisyui"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "lib.daisyui",
+      "name": "daisyUI",
+      "type": "library",
+      "category": "integrations",
+      "description": "Switch component themes (daisyUI 5 - The Tailwind CSS Component Library).",
+      "tags": [
+        "library",
+        "npm",
+        "open-source",
+        "tailwind",
+        "css",
+        "themes",
+        "components"
+      ],
+      "author": "saadeghi",
+      "install": "npm install daisyui   # in the target project, after reviewing the package; use --ignore-scripts if unsure",
+      "usage": "See saadeghi/daisyui README",
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "npm license field and repo LICENSE checked 2026-12-01."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "cost_basis": "estimate (npm unpackedSize/deps/role); real bundle size depends on tree-shaking",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-from-registry",
+      "applications": [
+        "Quick themed UI on Tailwind"
+      ],
+      "notes": "npm daisyui@5.8.3 (2026-11-26); license MIT; 0 direct deps; ~2833 KB unpacked; 1,355,290 downloads/week (checked 2026-12-01). Zero dependencies (Tailwind plugin).",
+      "meta": {
+        "npm": "daisyui",
+        "version": "5.8.3",
+        "weekly_downloads": 1355290,
+        "deps": 0,
+        "published": "2026-11-26"
+      }
+    },
+    {
+      "source": {
+        "post": "https://x.com/e1genqq/status/2127528652258820434",
+        "repo": "https://github.com/react-hook-form/react-hook-form",
+        "site": "https://www.npmjs.com/package/react-hook-form"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "lib.react-hook-form",
+      "name": "React Hook Form",
+      "type": "library",
+      "category": "integrations",
+      "description": "Validate interactive forms (Performant, flexible and extensible forms library for React Hooks).",
+      "tags": [
+        "library",
+        "npm",
+        "open-source",
+        "react",
+        "forms",
+        "validation"
+      ],
+      "author": "react-hook-form",
+      "install": "npm install react-hook-form   # in the target project, after reviewing the package; use --ignore-scripts if unsure",
+      "usage": "See react-hook-form/react-hook-form README",
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "npm license field and repo LICENSE checked 2026-12-01."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "cost_basis": "estimate (npm unpackedSize/deps/role); real bundle size depends on tree-shaking",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-from-registry",
+      "applications": [
+        "Forms with minimal re-renders"
+      ],
+      "notes": "npm react-hook-form@7.92.0 (2026-11-11); license MIT; 0 direct deps; ~1637 KB unpacked; 60,535,313 downloads/week (checked 2026-12-01).",
+      "meta": {
+        "npm": "react-hook-form",
+        "version": "7.92.0",
+        "weekly_downloads": 60535313,
+        "deps": 0,
+        "published": "2026-11-11"
+      }
+    },
+    {
+      "source": {
+        "post": "https://x.com/e1genqq/status/2127528652258820434",
+        "repo": "https://github.com/TanStack/table",
+        "site": "https://www.npmjs.com/package/@tanstack/react-table"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "lib.tanstack-table",
+      "name": "TanStack Table",
+      "type": "library",
+      "category": "integrations",
+      "description": "Build sortable tables (Headless UI for building powerful tables & datagrids for React.).",
+      "tags": [
+        "library",
+        "npm",
+        "open-source",
+        "table",
+        "headless",
+        "react",
+        "data-grid"
+      ],
+      "author": "TanStack",
+      "install": "npm install @tanstack/react-table   # in the target project, after reviewing the package; use --ignore-scripts if unsure",
+      "usage": "See TanStack/table README",
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "npm license field and repo LICENSE checked 2026-12-01."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "cost_basis": "estimate (npm unpackedSize/deps/role); real bundle size depends on tree-shaking",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-from-registry",
+      "applications": [
+        "Data tables, admin dashboards"
+      ],
+      "notes": "npm @tanstack/react-table@9.3.1 (2026-10-12); license MIT; 2 direct deps; ~119 KB unpacked; 35,047,170 downloads/week (checked 2026-12-01). Headless: you supply markup and styles. Package checked: @tanstack/react-table.",
+      "meta": {
+        "npm": "@tanstack/react-table",
+        "version": "9.3.1",
+        "weekly_downloads": 35047170,
+        "deps": 2,
+        "published": "2026-10-12"
+      }
+    },
+    {
+      "source": {
+        "post": "https://x.com/e1genqq/status/2127528652258820434",
+        "repo": "https://github.com/TanStack/virtual",
+        "site": "https://www.npmjs.com/package/@tanstack/react-virtual"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "lib.tanstack-virtual",
+      "name": "TanStack Virtual",
+      "type": "library",
+      "category": "integrations",
+      "description": "Render long lists (Headless UI for virtualizing scrollable elements in React).",
+      "tags": [
+        "library",
+        "npm",
+        "open-source",
+        "virtualization",
+        "performance",
+        "lists"
+      ],
+      "author": "TanStack",
+      "install": "npm install @tanstack/react-virtual   # in the target project, after reviewing the package; use --ignore-scripts if unsure",
+      "usage": "See TanStack/virtual README",
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "npm license field and repo LICENSE checked 2026-12-01."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "cost_basis": "estimate (npm unpackedSize/deps/role); real bundle size depends on tree-shaking",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-from-registry",
+      "applications": [
+        "Long lists on low-end phones (render only visible rows)"
+      ],
+      "notes": "npm @tanstack/react-virtual@3.14.31 (2026-11-30); license MIT; 1 direct deps; ~63 KB unpacked; 42,721,007 downloads/week (checked 2026-12-01). Directly relevant to low-end device goals.",
+      "meta": {
+        "npm": "@tanstack/react-virtual",
+        "version": "3.14.31",
+        "weekly_downloads": 42721007,
+        "deps": 1,
+        "published": "2026-11-30"
+      }
+    },
+    {
+      "source": {
+        "post": "https://x.com/e1genqq/status/2127528652258820434",
+        "repo": "https://github.com/transloadit/uppy",
+        "site": "https://www.npmjs.com/package/@uppy/core"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "lib.uppy",
+      "name": "Uppy",
+      "type": "library",
+      "category": "integrations",
+      "description": "Add resumable uploads (Core module for the extensible JavaScript file upload widget with support for drag&drop, resumable uploads, previews, re).",
+      "tags": [
+        "library",
+        "npm",
+        "open-source",
+        "upload",
+        "files",
+        "resumable"
+      ],
+      "author": "transloadit",
+      "install": "npm install @uppy/core   # in the target project, after reviewing the package; use --ignore-scripts if unsure",
+      "usage": "See transloadit/uppy README",
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "npm license field and repo LICENSE checked 2026-12-01."
+      },
+      "pricing": "free",
+      "cost_class": "moderate",
+      "cost_basis": "estimate (npm unpackedSize/deps/role); real bundle size depends on tree-shaking",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-from-registry",
+      "applications": [
+        "Large file uploads with progress/resume"
+      ],
+      "notes": "npm @uppy/core@6.3.2 (2026-11-18); license MIT; 10 direct deps; ~1044 KB unpacked; 2,068,392 downloads/week (checked 2026-12-01). Modular: install only needed @uppy/* plugins.",
+      "meta": {
+        "npm": "@uppy/core",
+        "version": "6.3.2",
+        "weekly_downloads": 2068392,
+        "deps": 10,
+        "published": "2026-11-18"
+      }
+    },
+    {
+      "source": {
+        "post": "https://x.com/e1genqq/status/2127528652258820434",
+        "repo": "https://github.com/emilkowalski/vaul",
+        "site": "https://www.npmjs.com/package/vaul"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "lib.vaul",
+      "name": "Vaul",
+      "type": "library",
+      "category": "integrations",
+      "description": "Build swipeable drawers (Drawer component for React.).",
+      "tags": [
+        "library",
+        "npm",
+        "open-source",
+        "drawer",
+        "bottom-sheet",
+        "react",
+        "mobile"
+      ],
+      "author": "emilkowalski",
+      "install": "npm install vaul   # in the target project, after reviewing the package; use --ignore-scripts if unsure",
+      "usage": "See emilkowalski/vaul README",
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "npm license field and repo LICENSE checked 2026-12-01."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "cost_basis": "estimate (npm unpackedSize/deps/role); real bundle size depends on tree-shaking",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-from-registry",
+      "applications": [
+        "Mobile bottom sheets"
+      ],
+      "notes": "npm vaul@1.1.2 (2024-12-14); license MIT; 1 direct deps; ~179 KB unpacked; 28,613,303 downloads/week (checked 2026-12-01). Last npm release 2024-12-14 (stale). Library alternative: anim.bottom-sheet (original, no dependency).",
+      "meta": {
+        "npm": "vaul",
+        "version": "1.1.2",
+        "weekly_downloads": 28613303,
+        "deps": 1,
+        "published": "2024-12-14"
+      }
+    },
+    {
+      "source": {
+        "post": "https://x.com/e1genqq/status/2127528652258820434",
+        "repo": "https://github.com/nolimits4web/swiper",
+        "site": "https://www.npmjs.com/package/swiper"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "lib.swiper",
+      "name": "Swiper",
+      "type": "library",
+      "category": "integrations",
+      "description": "Create touch carousels (Most modern mobile touch slider and framework with hardware accelerated transitions).",
+      "tags": [
+        "library",
+        "npm",
+        "open-source",
+        "carousel",
+        "slider",
+        "touch"
+      ],
+      "author": "nolimits4web",
+      "install": "npm install swiper   # in the target project, after reviewing the package; use --ignore-scripts if unsure",
+      "usage": "See nolimits4web/swiper README",
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "npm license field and repo LICENSE checked 2026-12-01."
+      },
+      "pricing": "free",
+      "cost_class": "moderate",
+      "cost_basis": "estimate (npm unpackedSize/deps/role); real bundle size depends on tree-shaking",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-from-registry",
+      "applications": [
+        "Image/product carousels"
+      ],
+      "notes": "npm swiper@14.5.0 (2026-11-27); license MIT; 0 direct deps; ~3736 KB unpacked; 5,212,648 downloads/week (checked 2026-12-01). Lighter alternative for simple cases: anim.scroll-snap-carousel (original, CSS scroll-snap).",
+      "meta": {
+        "npm": "swiper",
+        "version": "14.5.0",
+        "weekly_downloads": 5212648,
+        "deps": 0,
+        "published": "2026-11-27"
+      }
+    },
+    {
+      "source": {
+        "post": "https://x.com/e1genqq/status/2127528652258820434",
+        "repo": "https://github.com/pmndrs/react-spring",
+        "site": "https://www.npmjs.com/package/@react-spring/web"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "lib.react-spring",
+      "name": "React Spring",
+      "type": "library",
+      "category": "integrations",
+      "description": "Animate with physics (`react-dom` support).",
+      "tags": [
+        "library",
+        "npm",
+        "open-source",
+        "animation",
+        "physics",
+        "spring",
+        "react"
+      ],
+      "author": "pmndrs",
+      "install": "npm install @react-spring/web   # in the target project, after reviewing the package; use --ignore-scripts if unsure",
+      "usage": "See pmndrs/react-spring README",
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "npm license field and repo LICENSE checked 2026-12-01."
+      },
+      "pricing": "free",
+      "cost_class": "moderate",
+      "cost_basis": "estimate (npm unpackedSize/deps/role); real bundle size depends on tree-shaking",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-from-registry",
+      "applications": [
+        "Spring-based UI motion"
+      ],
+      "notes": "npm @react-spring/web@10.1.2 (2026-06-24); license MIT; 5 direct deps; ~54 KB unpacked; 6,215,382 downloads/week (checked 2026-12-01).",
+      "meta": {
+        "npm": "@react-spring/web",
+        "version": "10.1.2",
+        "weekly_downloads": 6215382,
+        "deps": 5,
+        "published": "2026-06-24"
+      }
+    },
+    {
+      "source": {
+        "post": "https://x.com/e1genqq/status/2127528652258820434",
+        "repo": "https://github.com/phosphor-icons/react",
+        "site": "https://www.npmjs.com/package/@phosphor-icons/react"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "lib.phosphor",
+      "name": "Phosphor Icons (React)",
+      "type": "library",
+      "category": "integrations",
+      "description": "Add consistent icons (A clean and friendly icon family for React).",
+      "tags": [
+        "library",
+        "npm",
+        "open-source",
+        "icons",
+        "react",
+        "svg"
+      ],
+      "author": "phosphor-icons",
+      "install": "npm install @phosphor-icons/react   # in the target project, after reviewing the package; use --ignore-scripts if unsure",
+      "usage": "See phosphor-icons/react README",
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "npm license field and repo LICENSE checked 2026-12-01."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "cost_basis": "estimate (npm unpackedSize/deps/role); real bundle size depends on tree-shaking",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-from-registry",
+      "applications": [
+        "Consistent icon set (6 weights)"
+      ],
+      "notes": "npm @phosphor-icons/react@2.1.10 (2025-05-22); license MIT; 0 direct deps; ~32253 KB unpacked; 7,561,591 downloads/week (checked 2026-12-01). Large unpacked size but tree-shakeable: import single icons. Fills the empty icons/ category as a reference.",
+      "meta": {
+        "npm": "@phosphor-icons/react",
+        "version": "2.1.10",
+        "weekly_downloads": 7561591,
+        "deps": 0,
+        "published": "2025-05-22"
+      }
+    },
+    {
+      "source": {
+        "post": "https://x.com/e1genqq/status/2127528652258820434",
+        "repo": "https://github.com/ueberdosis/tiptap",
+        "site": "https://www.npmjs.com/package/@tiptap/core"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "lib.tiptap",
+      "name": "Tiptap",
+      "type": "library",
+      "category": "integrations",
+      "description": "Build rich-text editors (headless rich text editor).",
+      "tags": [
+        "library",
+        "npm",
+        "open-source",
+        "editor",
+        "rich-text",
+        "prosemirror"
+      ],
+      "author": "ueberdosis",
+      "install": "npm install @tiptap/core   # in the target project, after reviewing the package; use --ignore-scripts if unsure",
+      "usage": "See ueberdosis/tiptap README",
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "npm license field and repo LICENSE checked 2026-12-01."
+      },
+      "pricing": "free",
+      "cost_class": "moderate",
+      "cost_basis": "estimate (npm unpackedSize/deps/role); real bundle size depends on tree-shaking",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-from-registry",
+      "applications": [
+        "Notion-like editors, comments"
+      ],
+      "notes": "npm @tiptap/core@3.35.1 (2026-11-27); license MIT; 0 direct deps; ~3264 KB unpacked; 36,025,616 downloads/week (checked 2026-12-01). Needs @tiptap/pm peer; some extensions are paid Cloud/Pro (per vendor docs - verify).",
+      "meta": {
+        "npm": "@tiptap/core",
+        "version": "3.35.1",
+        "weekly_downloads": 36025616,
+        "deps": 0,
+        "published": "2026-11-27"
+      }
+    },
+    {
+      "source": {
+        "post": "https://x.com/e1genqq/status/2127528652258820434",
+        "repo": "https://github.com/xyflow/xyflow",
+        "site": "https://www.npmjs.com/package/@xyflow/react"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "lib.react-flow",
+      "name": "React Flow (xyflow)",
+      "type": "library",
+      "category": "integrations",
+      "description": "Connect interactive nodes (React Flow - A highly customizable React library for building node-based editors and interactive flow charts.).",
+      "tags": [
+        "library",
+        "npm",
+        "open-source",
+        "node-graph",
+        "diagram",
+        "react",
+        "flow"
+      ],
+      "author": "xyflow",
+      "install": "npm install @xyflow/react   # in the target project, after reviewing the package; use --ignore-scripts if unsure",
+      "usage": "See xyflow/xyflow README",
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "npm license field and repo LICENSE checked 2026-12-01."
+      },
+      "pricing": "free",
+      "cost_class": "moderate",
+      "cost_basis": "estimate (npm unpackedSize/deps/role); real bundle size depends on tree-shaking",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-from-registry",
+      "applications": [
+        "Workflow editors, diagrams"
+      ],
+      "notes": "npm @xyflow/react@13.0.3 (2026-11-23); license MIT; 4 direct deps; ~1288 KB unpacked; 20,969,199 downloads/week (checked 2026-12-01). Package checked: @xyflow/react.",
+      "meta": {
+        "npm": "@xyflow/react",
+        "version": "13.0.3",
+        "weekly_downloads": 20969199,
+        "deps": 4,
+        "published": "2026-11-23"
+      }
+    },
+    {
+      "source": {
+        "post": "https://x.com/e1genqq/status/2127528652258820434",
+        "repo": "https://github.com/testing-library/react-testing-library",
+        "site": "https://www.npmjs.com/package/@testing-library/react"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "lib.testing-library",
+      "name": "React Testing Library",
+      "type": "library",
+      "category": "integrations",
+      "description": "Test user interactions (Simple and complete React DOM testing utilities that encourage good testing practices.).",
+      "tags": [
+        "library",
+        "npm",
+        "open-source",
+        "testing",
+        "react",
+        "a11y-queries",
+        "dev-tool"
+      ],
+      "author": "testing-library",
+      "install": "npm install @testing-library/react   # in the target project, after reviewing the package; use --ignore-scripts if unsure",
+      "usage": "See testing-library/react-testing-library README",
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "npm license field and repo LICENSE checked 2026-12-01."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "cost_basis": "estimate (npm unpackedSize/deps/role); real bundle size depends on tree-shaking",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-from-registry",
+      "applications": [
+        "Interaction tests for components"
+      ],
+      "notes": "npm @testing-library/react@16.3.3 (2026-08-27); license MIT; 1 direct deps; ~331 KB unpacked; 93,134,002 downloads/week (checked 2026-12-01). Dev dependency only.",
+      "meta": {
+        "npm": "@testing-library/react",
+        "version": "16.3.3",
+        "weekly_downloads": 93134002,
+        "deps": 1,
+        "published": "2026-08-27"
+      }
+    },
+    {
+      "source": {
+        "post": "https://x.com/e1genqq/status/2127528652258820434",
+        "repo": "https://github.com/GoogleChrome/lighthouse",
+        "site": "https://www.npmjs.com/package/lighthouse"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "lib.lighthouse",
+      "name": "Lighthouse",
+      "type": "library",
+      "category": "integrations",
+      "description": "Audit performance and accessibility (Automated auditing, performance metrics, and best practices for the web.).",
+      "tags": [
+        "library",
+        "npm",
+        "open-source",
+        "audit",
+        "performance",
+        "accessibility",
+        "seo",
+        "dev-tool"
+      ],
+      "author": "GoogleChrome",
+      "install": "npm install lighthouse   # in the target project, after reviewing the package; use --ignore-scripts if unsure",
+      "usage": "See GoogleChrome/lighthouse README",
+      "license": {
+        "spdx": "Apache-2.0",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "npm license field and repo LICENSE checked 2026-12-01."
+      },
+      "pricing": "free",
+      "cost_class": "heavy",
+      "cost_basis": "estimate (npm unpackedSize/deps/role); real bundle size depends on tree-shaking",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "installed-and-executed",
+      "applications": [
+        "Performance/a11y/SEO audits in CI or CLI"
+      ],
+      "notes": "npm lighthouse@13.6.0 (2026-10-27); license Apache-2.0; 22 direct deps; ~18897 KB unpacked; 7,625,467 downloads/week (checked 2026-12-01). EXECUTED on this library's catalog (mobile: perf 96, a11y 98, best-practices 96, SEO 100; after fixes see REPORT). Dev tool, never shipped to users.",
+      "meta": {
+        "npm": "lighthouse",
+        "version": "13.6.0",
+        "weekly_downloads": 7625467,
+        "deps": 22,
+        "published": "2026-10-27"
+      }
+    },
+    {
+      "source": {
+        "post": "https://x.com/neropursue/status/2127675648852291600",
+        "site": "https://www.boardui.com",
+        "repo": "https://github.com/BoardUI/boardui"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "kit.boardui",
+      "name": "BoardUI",
+      "type": "ui-kit",
+      "category": "integrations",
+      "description": "React design system for dashboards: 105 components (19 chart cards), 10 Pro templates, Tailwind CSS, editable source.",
+      "tags": [
+        "site",
+        "react",
+        "dashboard",
+        "charts",
+        "tailwind",
+        "shadcn-style"
+      ],
+      "author": null,
+      "install": null,
+      "usage": null,
+      "license": {
+        "spdx": "MIT",
+        "class": "free+paid",
+        "commercial_use": true,
+        "notes": "Public repo is MIT; Pro templates are paid (price not extracted)."
+      },
+      "pricing": "freemium",
+      "cost_class": "light",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-from-site",
+      "applications": [
+        "Admin dashboards"
+      ]
+    },
+    {
+      "source": {
+        "post": "https://x.com/neropursue/status/2127675648852291600",
+        "site": "https://kobra.systems"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "kit.kobra",
+      "name": "Kobra",
+      "type": "ui-kit",
+      "category": "integrations",
+      "description": "120+ React motion components for shadcn/ui built on Base UI + Tailwind, with sound, keyboard and RTL support; free and Pro tiers.",
+      "tags": [
+        "site",
+        "react",
+        "motion",
+        "shadcn",
+        "base-ui",
+        "sound"
+      ],
+      "author": null,
+      "install": null,
+      "usage": null,
+      "license": {
+        "spdx": "unknown",
+        "class": "free+paid",
+        "commercial_use": null,
+        "notes": "No public repo found on the site; license terms not reviewed. Pricing page shows a comparison table - exact Pro price not reliably extracted."
+      },
+      "pricing": "freemium",
+      "cost_class": "light",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-from-site",
+      "applications": [
+        "Animated app components"
+      ]
+    },
+    {
+      "source": {
+        "post": "https://x.com/neropursue/status/2127675648852291600",
+        "site": "https://uiarc.dev",
+        "repo": "https://github.com/kuratlielia/arc-library"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "kit.arc-ui",
+      "name": "Arc UI",
+      "type": "ui-kit",
+      "category": "integrations",
+      "description": "Animated React components and blocks for shadcn/Next.js, installable via shadcn CLI or MCP server. Free open core (122 components) + Pro.",
+      "tags": [
+        "site",
+        "react",
+        "shadcn",
+        "mcp",
+        "animated",
+        "blocks"
+      ],
+      "author": null,
+      "install": null,
+      "usage": null,
+      "license": {
+        "spdx": "MIT",
+        "class": "free+paid",
+        "commercial_use": true,
+        "notes": "Repo MIT (open core). Pro: $249 once (lifetime); Team $799 once or $449/yr (as printed on pricing page, 2026-12-01)."
+      },
+      "pricing": "freemium",
+      "cost_class": "light",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-from-site",
+      "applications": [
+        "Animated landing/app blocks"
+      ]
+    },
+    {
+      "source": {
+        "post": "https://x.com/neropursue/status/2127675648852291600",
+        "site": "https://evilcharts.com",
+        "repo": "https://github.com/legions-developer/evilcharts"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "kit.evilcharts",
+      "name": "Evil Charts",
+      "type": "ui-kit",
+      "category": "integrations",
+      "description": "Free open-source animated React chart components (Recharts + Apache ECharts) for shadcn/ui; copy-paste.",
+      "tags": [
+        "site",
+        "react",
+        "charts",
+        "recharts",
+        "echarts",
+        "shadcn"
+      ],
+      "author": null,
+      "install": null,
+      "usage": null,
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "Repo MIT. Check charts' own deps (Recharts MIT, ECharts Apache-2.0)."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-from-site",
+      "applications": [
+        "Dashboards, analytics pages"
+      ]
+    },
+    {
+      "source": {
+        "post": "https://x.com/neropursue/status/2127675648852291600",
+        "site": "https://beui.dev",
+        "repo": "https://github.com/starc007/ui-components"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "kit.beui",
+      "name": "beUI",
+      "type": "ui-kit",
+      "category": "integrations",
+      "description": "Free open-source animated components for React, Next.js and React Native (Framer Motion, Tailwind, Reanimated); Pro tier with lifetime price.",
+      "tags": [
+        "site",
+        "react",
+        "react-native",
+        "framer-motion",
+        "animated",
+        "shadcn"
+      ],
+      "author": null,
+      "install": null,
+      "usage": null,
+      "license": {
+        "spdx": "MIT",
+        "class": "free+paid",
+        "commercial_use": true,
+        "notes": "Repos MIT (starc007/ui-components, starc007/beui-native). Pro lifetime price not extracted; Black Friday 20% off until 2026-12-01 per site."
+      },
+      "pricing": "freemium",
+      "cost_class": "light",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-from-site",
+      "applications": [
+        "Animated React/React Native UI"
+      ]
+    },
+    {
+      "source": {
+        "post": "https://x.com/neropursue/status/2127675648852291600",
+        "site": "https://www.affectui.com",
+        "repo": "https://github.com/flohoeller/affectui"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "kit.affectui",
+      "name": "affectUI",
+      "type": "ui-kit",
+      "category": "integrations",
+      "description": "Agent-ready React UI for AI products: 271 components/screens/blocks/illustrations/motion; 75 free MIT items, one file each, no dependencies.",
+      "tags": [
+        "site",
+        "react",
+        "ai-products",
+        "agent-ready",
+        "blocks"
+      ],
+      "author": null,
+      "install": null,
+      "usage": null,
+      "license": {
+        "spdx": "MIT",
+        "class": "free+paid",
+        "commercial_use": true,
+        "notes": "Free: 75 MIT items. Pro: Individual $249 one-time, Team $699 one-time (pricing page, 2026-12-01)."
+      },
+      "pricing": "freemium",
+      "cost_class": "light",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-from-site",
+      "applications": [
+        "AI chat/SaaS interfaces"
+      ]
+    },
+    {
+      "source": {
+        "post": "https://x.com/neropursue/status/2127675648852291600",
+        "site": "https://bencho.dev",
+        "repo": "https://github.com/cabralorenzo/bencho"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "kit.bencho",
+      "name": "Bencho",
+      "type": "ui-kit",
+      "category": "integrations",
+      "description": "Interactive React components and micro-interactions, live and tweakable, with sounds and an MCP server; free selection + Pro.",
+      "tags": [
+        "site",
+        "react",
+        "micro-interactions",
+        "mcp",
+        "sound"
+      ],
+      "author": null,
+      "install": null,
+      "usage": null,
+      "license": {
+        "spdx": "MIT",
+        "class": "free+paid",
+        "commercial_use": true,
+        "notes": "Repo MIT; Pro unlocks all Blocks/Sounds/MCP (price not extracted)."
+      },
+      "pricing": "freemium",
+      "cost_class": "light",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-from-site",
+      "applications": [
+        "Interactive UI details"
+      ]
+    },
+    {
+      "source": {
+        "post": "https://x.com/viktoroddy/status/2127568531659330044",
+        "site": "https://motionsites.ai"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "site.motionsites",
+      "name": "MotionSites",
+      "type": "website",
+      "category": "integrations",
+      "description": "1,000+ website templates, 3D sites and video backgrounds delivered as prompts for AI coding tools; paid access (3 months $129, yearly $279, lifetime $399 reduced from $759 - pricing page, 2026-12-01).",
+      "tags": [
+        "site",
+        "prompts",
+        "templates",
+        "3d",
+        "video-backgrounds",
+        "landing-pages"
+      ],
+      "author": null,
+      "install": null,
+      "usage": null,
+      "license": {
+        "spdx": "proprietary",
+        "class": "proprietary",
+        "commercial_use": null,
+        "notes": "Proprietary prompt content; license terms for commercial use not reviewed in detail (site mentions personal & commercial plans)."
+      },
+      "pricing": "paid",
+      "cost_class": "light",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-from-site",
+      "applications": [
+        "Landing page generation prompts"
+      ]
+    },
+    {
+      "source": {
+        "post": "https://x.com/viktoroddy/status/2127568531659330044",
+        "site": "https://studio.motionsites.ai"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "tool.motionsites-studio",
+      "name": "MotionSites Studio",
+      "type": "design-tool",
+      "category": "integrations",
+      "description": "AI website agent that turns prompts into interactive sites and restyles existing ones.",
+      "tags": [
+        "site",
+        "ai-agent",
+        "website-builder",
+        "paid"
+      ],
+      "author": null,
+      "install": null,
+      "usage": null,
+      "license": {
+        "spdx": "proprietary",
+        "class": "proprietary",
+        "commercial_use": null,
+        "notes": "Account and credits required; pricing page exists (price not extracted)."
+      },
+      "pricing": "paid",
+      "cost_class": "light",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-from-site",
+      "applications": [
+        "Rapid prototypes"
+      ]
+    },
+    {
+      "source": {
+        "post": "https://x.com/viktoroddy/status/2127568531659330044",
+        "site": "https://60fps.design"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "site.60fps-design",
+      "name": "60fps.design",
+      "type": "website",
+      "category": "integrations",
+      "description": "Library of real UI animations from top iOS apps recorded and broken down frame by frame; free and PRO ($15/mo or $150/yr per seat per pricing page).",
+      "tags": [
+        "site",
+        "motion",
+        "reference",
+        "ios",
+        "animation-library"
+      ],
+      "author": null,
+      "install": null,
+      "usage": null,
+      "license": {
+        "spdx": "proprietary",
+        "class": "proprietary",
+        "commercial_use": null,
+        "notes": "Reference/inspiration site; recordings are not licensed for reuse - study the motion, implement originals."
+      },
+      "pricing": "freemium",
+      "cost_class": "light",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-from-site",
+      "applications": [
+        "Motion reference for mobile UI"
+      ]
+    },
+    {
+      "source": {
+        "post": "https://x.com/viktoroddy/status/2127568531659330044",
+        "site": "https://retouche.dev",
+        "repo": "https://github.com/damien-schneider/retouche"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "tool.retouche",
+      "name": "Retouche",
+      "type": "design-tool",
+      "category": "integrations",
+      "description": "Typography overrides marked in place: inspect and pin font size/weight/family/color changes on a live page and export code; by Damien Schneider.",
+      "tags": [
+        "site",
+        "typography",
+        "devtool",
+        "inspector"
+      ],
+      "author": null,
+      "install": null,
+      "usage": null,
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "Repo MIT. Pricing figures visible on the homepage belong to a demo UI mock-up and were NOT treated as real prices."
+      },
+      "pricing": "unknown",
+      "cost_class": "light",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-from-site",
+      "applications": [
+        "Fine-tuning type on real pages"
+      ]
+    },
+    {
+      "source": {
+        "post": "https://x.com/viktoroddy/status/2127568531659330044",
+        "site": "https://curated.design"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "site.curated-design",
+      "name": "Curated.design",
+      "type": "website",
+      "category": "integrations",
+      "description": "Web design inspiration from live websites, reviewed one at a time; filter by style/industry; Pro $9/mo or $90/yr unlocks sections library and MCP.",
+      "tags": [
+        "site",
+        "inspiration",
+        "landing-pages",
+        "sections",
+        "mcp"
+      ],
+      "author": null,
+      "install": null,
+      "usage": null,
+      "license": {
+        "spdx": "proprietary",
+        "class": "proprietary",
+        "commercial_use": null,
+        "notes": "Inspiration only; sites shown belong to their authors."
+      },
+      "pricing": "freemium",
+      "cost_class": "light",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-from-site",
+      "applications": [
+        "Landing page reference"
+      ]
+    },
+    {
+      "source": {
+        "post": "https://x.com/viktoroddy/status/2127568531659330044",
+        "site": "https://www.fontshare.com"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "site.fontshare",
+      "name": "Fontshare",
+      "type": "website",
+      "category": "integrations",
+      "description": "Free quality fonts for personal and commercial use (ITF Free Font License), CSS API and downloads; source of General Sans and Satoshi already in this library.",
+      "tags": [
+        "site",
+        "fonts",
+        "free",
+        "itf-ffl",
+        "cdn"
+      ],
+      "author": null,
+      "install": null,
+      "usage": null,
+      "license": {
+        "spdx": "ITF FFL",
+        "class": "free-commercial",
+        "commercial_use": true,
+        "notes": "Do not redistribute font files; link via API."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": null,
+      "status": "ready",
+      "origin": "third-party-reference",
+      "verification": "verified-live-api (api.fontshare.com 200 for general-sans, satoshi)",
+      "applications": [
+        "Font source"
+      ]
+    },
+    {
+      "source": {
+        "post": "https://x.com/viktoroddy/status/2127568531659330044",
+        "site": "https://spline.design"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "tool.spline",
+      "name": "Spline",
+      "type": "design-tool",
+      "category": "integrations",
+      "description": "Browser-based 3D design tool with animation, textures, real-time collaboration, AI generation and web/iOS/Android runtimes; free plan + paid plans.",
+      "tags": [
+        "site",
+        "3d",
+        "webgl",
+        "design-tool",
+        "interactive",
+        "runtime"
+      ],
+      "author": null,
+      "install": null,
+      "usage": null,
+      "license": {
+        "spdx": "proprietary",
+        "class": "free+paid",
+        "commercial_use": null,
+        "notes": "Closed-source editor; exported scenes embed via runtimes (heavy on low-end devices - use sparingly, lazy-load, provide a poster/fallback). Plan limits/prices not reviewed."
+      },
+      "pricing": "freemium",
+      "cost_class": "heavy",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-from-site",
+      "applications": [
+        "Hero 3D scenes"
+      ]
     }
   ]
 }

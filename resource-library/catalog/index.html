@@ -4,9 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Resource Library Catalog</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%2713%27 fill=%27%233a4fd1%27/%3E%3Cpath d=%27M16 3a13 13 0 0 1 0 26z%27 fill=%27%23f3f1ec%27/%3E%3C/svg%3E">
 <meta name="description" content="Searchable catalog of design, UI/UX and web-dev resources with live previews.">
 <link rel="stylesheet" href="../design-tokens/tokens.css">
-<link rel="stylesheet" href="../design-tokens/fonts.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;display=swap"><!-- same URL as design-tokens/fonts.css (checked by tools/test.mjs); direct <link> avoids an @import waterfall -->
 <link rel="stylesheet" href="../ui-components/color-ramp-card/component.css">
 <link rel="stylesheet" href="../ui-components/font-specimen-card/component.css">
 <link rel="stylesheet" href="app.css">
@@ -31,8 +34,8 @@
   </div>
 </header>
 <div class="layout">
-  <aside class="filters" aria-label="Filters"><div id="filters"></div><button id="reset" class="btn btn--ghost">Reset filters</button></aside>
-  <main id="results" tabindex="-1"><div id="grid" class="grid"></div><p id="empty" class="muted" hidden>No resources match these filters.</p></main>
+  <aside class="filters" aria-label="Filters"><h2 class="sr">Filters</h2><div id="filters"></div><button id="reset" class="btn btn--ghost">Reset filters</button></aside>
+  <main id="results" tabindex="-1"><h2 class="sr">Resources</h2><div id="grid" class="grid"></div><p id="empty" class="muted" hidden>No resources match these filters.</p></main>
 </div>
 <aside id="drawer" class="drawer" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="dTitle"><div class="drawer__bar"><h2 id="dTitle"></h2><button id="dClose" class="btn" aria-label="Close details">✕</button></div><div id="dBody" class="drawer__body"></div></aside>
 <div id="scrim" class="scrim" hidden></div>

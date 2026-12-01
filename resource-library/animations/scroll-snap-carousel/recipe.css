@@ -1,0 +1,11 @@
+/* Original - carousel with CSS scroll-snap (native momentum, touch, keyboard). JS only syncs the dots.
+   Lightweight alternative to carousel libraries (registry: alternative_to lib.swiper). */
+.m-car{position:relative;width:min(420px,100%)}
+.m-car__track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:2px}
+.m-car__track::-webkit-scrollbar{display:none}
+.m-car__track:focus-visible{outline:2px solid var(--accent,#3a4fd1);outline-offset:2px}
+.m-car__slide{flex:0 0 85%;scroll-snap-align:center;border-radius:16px;min-height:140px;display:grid;place-items:center;font:600 22px system-ui;background:var(--surface-2,#ecebe6)}
+.m-car__dots{display:flex;gap:6px;justify-content:center;margin-top:10px}
+.m-car__dot{width:8px;height:8px;border-radius:50%;border:0;padding:0;background:var(--surface-3,#bfbdb9);cursor:pointer;transition:transform 200ms,background 200ms}
+.m-car__dot[aria-current="true"]{background:var(--accent,#3a4fd1);transform:scale(1.35)}
+@media (prefers-reduced-motion:reduce){.m-car__track{scroll-behavior:auto}.m-car__dot{transition:none}}

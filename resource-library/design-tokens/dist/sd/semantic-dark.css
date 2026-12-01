@@ -1,0 +1,20 @@
+/**
+ * Do not edit directly, this file was auto-generated.
+ */
+
+[data-theme="dark"] {
+  --semantic-dark-bg: #1f1e1c;
+  --semantic-dark-surface: #3b3a38;
+  --semantic-dark-surface-2: #535250;
+  --semantic-dark-surface-3: #6d6c69;
+  --semantic-dark-border: #535250;
+  --semantic-dark-ink: #f3f1ec;
+  --semantic-dark-ink-muted: #bfbdbb;
+  --semantic-dark-accent: #7e9aff;
+  --semantic-dark-accent-ink: #1f1e1c;
+  --semantic-dark-accent-2: #ec7e65;
+  --semantic-dark-success: #aec5ab;
+  --semantic-dark-warning: #e0a23a;
+  --semantic-dark-danger: #f17771;
+  --semantic-dark-info: #6ba8d9;
+}

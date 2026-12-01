@@ -1,13 +1,191 @@
 {
-  "analyzed_at": "2026-12-01",
-  "method": "Post text, media and metadata read through the public fxtwitter mirror API (api.fxtwitter.com). Images downloaded and read; swatch colors cross-checked against sampled pixels. Linked sites/repos fetched read-only (git clone --depth 1, npm registry metadata). No logins were used. Reply threads were NOT readable through the mirror (only reply counts), so author replies/comments are unverified.",
-  "publications": [
-    {"id":"src.0xkaveh.2127621414236692902","author":"@0xKaveh","url":"https://x.com/0xKaveh/status/2127621414236692902","posted":"2026-12-01","type":"image-carousel (10 images)","accessed":true,"summary":"Specimen cards for 10 typefaces said to be used by AI brands (Cursor, OpenAI, Anthropic, Gemini, Grok, Perplexity, Mistral, Midjourney, ElevenLabs, Hugging Face), each with designer, foundry, license, brand palette (4 hex) and a free stand-in font.","resources":["font.cursor-gothic","font.openai-sans","font.anthropic-serif","font.google-sans-flex","font.universal-sans","font.pplx-sans","font.alt-mistral","font.jetbrains-mono","font.waldenburg","font.source-sans","font.inter-tight","font.outfit","font.albert-sans","font.source-serif-4"],"limits":"Brand-font attributions are the author's claims; not independently verified. 8 of 10 fonts are proprietary/not downloadable - only free stand-ins are usable. No external link in the post."},
-    {"id":"src.rammcodes.2127403800659181964","author":"@rammcodes","url":"https://x.com/rammcodes/status/2127403800659181964","posted":"2026-11-30","type":"text + 1 image (GitHub README screenshot)","accessed":true,"summary":"Announces 'Unslop Anything', an agent skill (by erkamyaman, creator of Rust Anything) that detects and fixes generic AI-looking UI/UX; 33 detector rules; works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Copilot.","resources":["tool.unslop-anything","tool.rust-anything"],"limits":"Verified against npm registry and the GitHub repo (cloned read-only). Rust Anything was only mentioned, not investigated."},
-    {"id":"src.jakubantalik.2127062528018485509","author":"@Jakubantalik","url":"https://x.com/Jakubantalik/status/2127062528018485509","posted":"2026-11-29","type":"text + 1 video","accessed":true,"summary":"Transitions.dev: a single source of truth for UI motion for coding agents; 48+ UI transitions, usable as skill or library with Claude Code, Codex or Cursor.","resources":["tool.transitions-dev","ai-skill.transitions-dev"],"limits":"Video not decoded (no frame extraction performed); site + public GitHub repo + license + pricing page read instead. Pro recipes are paid and were not accessed."},
-    {"id":"src.athrix_codes.2127262050686841286","author":"@athrix_codes","url":"https://x.com/athrix_codes/status/2127262050686841286","posted":"2026-11-30","type":"image-carousel (6 images)","accessed":true,"summary":"Six font specimen cards: Instrument Serif, General Sans, Geist, Satoshi, Cal Sans, Inter - with designer, style count and license printed.","resources":["font.instrument-serif","font.general-sans","font.geist","font.satoshi","font.cal-sans","font.inter","pair.editorial-clean","pair.product-ui"],"limits":"Card backgrounds visually match the Volkan palette bases (paper, stone, graphite, indigo, coral, sage) - likely the same design system (ESTIMATE, not stated by the author)."},
-    {"id":"src.designbyaron.2127125848528417237","author":"@designbyaron","url":"https://x.com/designbyaron/status/2127125848528417237","posted":"2026-11-29","type":"image-carousel (9 images)","accessed":true,"summary":"Brand color palette for 'Arklink' with 9 named colors (Paper, Glass, Stone, Sodium, Lichen, Patina, Moss, Graphite, Carbon), each with a full 50-900 ramp, RGB and CMYK.","resources":["palette.arklink"],"limits":"Palette only; the Arklink brand and its identity are the property of its owners."},
-    {"id":"src.volkanakielle.2127090722142892328","author":"@volkanakielle","url":"https://x.com/volkanakielle/status/2127090722142892328","posted":"2026-11-29","type":"image-carousel (10 images)","accessed":true,"summary":"'A clean product starts with a clean palette': 10 color ramps (Paper, Stone, Slate, Graphite, Indigo, Sky, Coral, Amber, Sage, Crimson), each with 50-900 steps, HEX/RGB/OKLCH and WCAG contrast badges for the base.","resources":["palette.volkan-clean"],"limits":"No linked file or site; values transcribed from the images."}
-  ],
-  "inaccessible": []
+ "analyzed_at": "2026-12-01",
+ "method": "Post text, media and metadata read through the public fxtwitter mirror API (api.fxtwitter.com). Images downloaded and read; swatch colors cross-checked against sampled pixels. Linked sites/repos fetched read-only (git clone --depth 1, npm registry metadata). No logins were used. Reply threads were NOT readable through the mirror (only reply counts), so author replies/comments are unverified.",
+ "publications": [
+  {
+   "id": "src.0xkaveh.2127621414236692902",
+   "author": "@0xKaveh",
+   "url": "https://x.com/0xKaveh/status/2127621414236692902",
+   "posted": "2026-12-01",
+   "type": "image-carousel (10 images)",
+   "accessed": true,
+   "summary": "Specimen cards for 10 typefaces said to be used by AI brands (Cursor, OpenAI, Anthropic, Gemini, Grok, Perplexity, Mistral, Midjourney, ElevenLabs, Hugging Face), each with designer, foundry, license, brand palette (4 hex) and a free stand-in font.",
+   "resources": [
+    "font.cursor-gothic",
+    "font.openai-sans",
+    "font.anthropic-serif",
+    "font.google-sans-flex",
+    "font.universal-sans",
+    "font.pplx-sans",
+    "font.alt-mistral",
+    "font.jetbrains-mono",
+    "font.waldenburg",
+    "font.source-sans",
+    "font.inter-tight",
+    "font.outfit",
+    "font.albert-sans",
+    "font.source-serif-4"
+   ],
+   "limits": "Brand-font attributions are the author's claims; not independently verified. 8 of 10 fonts are proprietary/not downloadable - only free stand-ins are usable. No external link in the post."
+  },
+  {
+   "id": "src.rammcodes.2127403800659181964",
+   "author": "@rammcodes",
+   "url": "https://x.com/rammcodes/status/2127403800659181964",
+   "posted": "2026-11-30",
+   "type": "text + 1 image (GitHub README screenshot)",
+   "accessed": true,
+   "summary": "Announces 'Unslop Anything', an agent skill (by erkamyaman, creator of Rust Anything) that detects and fixes generic AI-looking UI/UX; 33 detector rules; works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Copilot.",
+   "resources": [
+    "tool.unslop-anything",
+    "tool.rust-anything"
+   ],
+   "limits": "Verified against npm registry and the GitHub repo (cloned read-only). Rust Anything was only mentioned, not investigated."
+  },
+  {
+   "id": "src.jakubantalik.2127062528018485509",
+   "author": "@Jakubantalik",
+   "url": "https://x.com/Jakubantalik/status/2127062528018485509",
+   "posted": "2026-11-29",
+   "type": "text + 1 video",
+   "accessed": true,
+   "summary": "Transitions.dev: a single source of truth for UI motion for coding agents; 48+ UI transitions, usable as skill or library with Claude Code, Codex or Cursor.",
+   "resources": [
+    "tool.transitions-dev",
+    "ai-skill.transitions-dev"
+   ],
+   "limits": "Video not decoded (no frame extraction performed); site + public GitHub repo + license + pricing page read instead. Pro recipes are paid and were not accessed."
+  },
+  {
+   "id": "src.athrix_codes.2127262050686841286",
+   "author": "@athrix_codes",
+   "url": "https://x.com/athrix_codes/status/2127262050686841286",
+   "posted": "2026-11-30",
+   "type": "image-carousel (6 images)",
+   "accessed": true,
+   "summary": "Six font specimen cards: Instrument Serif, General Sans, Geist, Satoshi, Cal Sans, Inter - with designer, style count and license printed.",
+   "resources": [
+    "font.instrument-serif",
+    "font.general-sans",
+    "font.geist",
+    "font.satoshi",
+    "font.cal-sans",
+    "font.inter",
+    "pair.editorial-clean",
+    "pair.product-ui"
+   ],
+   "limits": "Card backgrounds visually match the Volkan palette bases (paper, stone, graphite, indigo, coral, sage) - likely the same design system (ESTIMATE, not stated by the author)."
+  },
+  {
+   "id": "src.designbyaron.2127125848528417237",
+   "author": "@designbyaron",
+   "url": "https://x.com/designbyaron/status/2127125848528417237",
+   "posted": "2026-11-29",
+   "type": "image-carousel (9 images)",
+   "accessed": true,
+   "summary": "Brand color palette for 'Arklink' with 9 named colors (Paper, Glass, Stone, Sodium, Lichen, Patina, Moss, Graphite, Carbon), each with a full 50-900 ramp, RGB and CMYK.",
+   "resources": [
+    "palette.arklink"
+   ],
+   "limits": "Palette only; the Arklink brand and its identity are the property of its owners."
+  },
+  {
+   "id": "src.volkanakielle.2127090722142892328",
+   "author": "@volkanakielle",
+   "url": "https://x.com/volkanakielle/status/2127090722142892328",
+   "posted": "2026-11-29",
+   "type": "image-carousel (10 images)",
+   "accessed": true,
+   "summary": "'A clean product starts with a clean palette': 10 color ramps (Paper, Stone, Slate, Graphite, Indigo, Sky, Coral, Amber, Sage, Crimson), each with 50-900 steps, HEX/RGB/OKLCH and WCAG contrast badges for the base.",
+   "resources": [
+    "palette.volkan-clean"
+   ],
+   "limits": "No linked file or site; values transcribed from the images."
+  },
+  {
+   "id": "src.e1genqq.2127528652258820434",
+   "author": "@e1genqq",
+   "url": "https://x.com/e1genqq/status/2127528652258820434",
+   "posted": "2026-11-30",
+   "type": "text (21 GitHub repo links) + 1 video",
+   "accessed": true,
+   "summary": "'UI/UX design studio in 100% free 21 repos': Excalidraw, GrapesJS, Style Dictionary, UnoCSS, Mantine, Chakra UI, React Aria, Base UI, daisyUI, React Hook Form, TanStack Table/Virtual, Uppy, Vaul, Swiper, React Spring, Phosphor, Tiptap, React Flow, Testing Library, Lighthouse.",
+   "resources": [
+    "lib.excalidraw",
+    "lib.grapesjs",
+    "lib.style-dictionary",
+    "lib.unocss",
+    "lib.mantine",
+    "lib.chakra-ui",
+    "lib.react-aria",
+    "lib.base-ui",
+    "lib.daisyui",
+    "lib.react-hook-form",
+    "lib.tanstack-table",
+    "lib.tanstack-virtual",
+    "lib.uppy",
+    "lib.vaul",
+    "lib.swiper",
+    "lib.react-spring",
+    "lib.phosphor",
+    "lib.tiptap",
+    "lib.react-flow",
+    "lib.testing-library",
+    "lib.lighthouse"
+   ],
+   "limits": "All 21 repos checked via npm registry + raw LICENSE (GitHub API is blocked by the proxy, so stars/issues were not read). Video not decoded. The post quotes an earlier article by the same author (x.com/i/article/2109996653650354178) - X articles are not readable through the mirror."
+  },
+  {
+   "id": "src.neropursue.2127675648852291600",
+   "author": "@neropursue",
+   "url": "https://x.com/neropursue/status/2127675648852291600",
+   "posted": "2026-12-01",
+   "type": "text (8 site links) + 1 video",
+   "accessed": true,
+   "summary": "'Best UI components & libraries to kill AI slop': BoardUI, Kobra, Arc UI, Evil Charts, transitions.dev (already catalogued), beUI, affectUI, Bencho.",
+   "resources": [
+    "kit.boardui",
+    "kit.kobra",
+    "kit.arc-ui",
+    "kit.evilcharts",
+    "tool.transitions-dev",
+    "kit.beui",
+    "kit.affectui",
+    "kit.bencho"
+   ],
+   "limits": "Home and pricing pages read; component source not vendored. Kobra has no public repo found. Video not decoded."
+  },
+  {
+   "id": "src.viktoroddy.2127568531659330044",
+   "author": "@viktoroddy",
+   "url": "https://x.com/viktoroddy/status/2127568531659330044",
+   "posted": "2026-12-01",
+   "type": "text (7 site links) + 1 video",
+   "accessed": true,
+   "summary": "'7 sites to make websites that don't look like AI': MotionSites, 60fps.design, MotionSites Studio, Retouche, Curated.design, Fontshare, Spline.",
+   "resources": [
+    "site.motionsites",
+    "site.60fps-design",
+    "tool.motionsites-studio",
+    "tool.retouche",
+    "site.curated-design",
+    "site.fontshare",
+    "tool.spline"
+   ],
+   "limits": "Homepage + pricing text only. Paid products' content (prompts, recordings) not accessed. Video not decoded."
+  }
+ ],
+ "inaccessible": [
+  {
+   "url": "https://x.com/i/article/2109996653650354178",
+   "why": "X Article quoted by @e1genqq; not exposed by the public mirror"
+  }
+ ],
+ "duplicates": [
+  {
+   "url": "https://x.com/0xKaveh/status/2127621414236692902?a=hZmRv6QUAJokC2O_2Fk&s=19",
+   "same_as": "src.0xkaveh.2127621414236692902",
+   "note": "Submitted again on 2026-12-01 with a different tracking query; same status id - skipped, nothing re-added."
+  }
+ ]
 }
