@@ -1,0 +1,10 @@
+{
+  "$comment": "Semantic roles mapped to palette steps. Source palettes: colors/volkan-clean-palette.json (prefix v-). Contrast of every role pair is asserted by tools/test.mjs.",
+  "light": {"bg":"paper.50","surface":"stone.50","surface-2":"paper.100","surface-3":"paper.200","border":"paper.200","ink":"graphite.900","ink-muted":"slate.700","accent":"indigo.600","accent-ink":"#FFFFFF","accent-2":"coral.500","success":"sage.600","warning":"amber.500","danger":"crimson.600","info":"sky.600"},
+  "dark":  {"bg":"graphite.900","surface":"graphite.800","surface-2":"graphite.700","surface-3":"graphite.600","border":"graphite.700","ink":"paper.50","ink-muted":"graphite.300","accent":"indigo.400","accent-ink":"graphite.900","accent-2":"coral.400","success":"sage.300","warning":"amber.400","danger":"crimson.400","info":"sky.400"},
+  "fonts": {"display":"font.instrument-serif","body":"font.inter","mono":"font.jetbrains-mono"},
+  "radius": {"sm":"8px","md":"12px","lg":"20px","pill":"999px"},
+  "space": [0,4,8,12,16,24,32,48,64,96],
+  "motion": {"ease-out":"cubic-bezier(.2,.8,.2,1)","spring":"cubic-bezier(.34,1.56,.64,1)","dur-fast":"140ms","dur":"260ms","dur-slow":"420ms"},
+  "shadow": {"sm":"0 1px 2px rgb(0 0 0/.12)","md":"0 8px 24px rgb(0 0 0/.18)","lg":"0 24px 64px rgb(0 0 0/.3)"}
+}

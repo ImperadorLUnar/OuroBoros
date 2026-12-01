@@ -1,0 +1,10 @@
+/* Original component - typeface specimen card (glyphs, headline, body, size scale). */
+.spec{font-family:var(--font-body,system-ui);border-radius:20px;padding:24px;background:var(--surface,#fff);color:var(--ink,#1f1e1c);box-shadow:0 0 0 1px rgb(0 0 0/.08);max-width:420px}
+.spec__meta{display:flex;justify-content:space-between;font:12px var(--font-mono,monospace);opacity:.6;text-transform:uppercase;letter-spacing:.06em}
+.spec__name{font-size:clamp(28px,6vw,40px);line-height:1.05;margin:12px 0}
+.spec__aa{font-size:120px;line-height:1;margin:8px 0}
+.spec__glyphs{font-size:20px;line-height:1.35;overflow-wrap:anywhere}
+.spec__headline{font-size:28px;line-height:1.15;font-weight:600;margin:16px 0 8px}
+.spec__body{font-size:16px;line-height:1.5;opacity:.8}
+.spec__scale{margin-top:16px;display:grid;gap:2px}.spec__scale div{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid rgb(0 0 0/.08);padding:4px 0}
+.spec__scale small{font:11px var(--font-mono,monospace);opacity:.5}

@@ -1,0 +1,52 @@
+# AGENTS.md - how an AI agent must use this library
+
+You are working with `resource-library/`, a persistent, tool-agnostic catalog of design/UI/UX/web-dev resources. **Do not rely on chat memory - the files are the source of truth.** Start at `registry.json`.
+
+## 0. Hard rules
+1. **Never modify the user's existing projects unless they ask for it explicitly.** Copy library files *into* a project only when requested; never edit files inside this library while working on a project.
+2. **Check `license`, `status`, `origin`, `verification` before using any entry** (see §3). Report what you used and under which license.
+3. **Never use a font with `status: "reference-only"`** (proprietary brand fonts). Use its `free_alternative` instead.
+4. **Do not vendor third-party code/assets** whose `origin` is `third-party-reference` (e.g. transitions.dev). Install via the entry's `install` command *in the target project*, after reading the source/license. Use the `anim.*` entries (original code) instead when no network/install is wanted.
+5. **Security:** before running any `install` command, `npx`, script or installer from a resource, read its source first; never run installers that write to home/global config without the user's approval.
+6. Values with `verification: "transcribed-from-image"` are **transcribed**, not authoritative; they were pixel/OKLCH/contrast cross-checked (`tools/test.mjs`). Anything visual-only that a human estimated is labelled `estimate` in the entry notes.
+
+## 1. Find resources
+```bash
+node tools/lookup.mjs --q "tabs"                              # text search
+node tools/lookup.mjs --type animation --cost light           # only low-cost motion
+node tools/lookup.mjs --type font --commercial --status ready # fonts safe for commercial use
+node tools/lookup.mjs --id system.clean-product --deps        # entry + dependency tree
+node tools/lookup.mjs --type animation --json                 # machine-readable
+```
+Or open `catalog/index.html` (static, works from `file://`) to preview live.
+
+## 2. Map user requests to entries
+| User says | Do |
+|---|---|
+| "use the palette from resource X / the 6th post" | `sources/publications.json` maps posts → resource ids. Palette ids: `palette.volkan-clean` (post @volkanakielle), `palette.arklink` (@designbyaron). Link `design-tokens/tokens.css`, use `var(--v-<ramp>-<step>)` or semantic `var(--bg/--ink/--accent…)`. |
+| "implement animation Y" | `anim.*`: copy `animations/<folder>/recipe.css` (+`recipe.js`), markup from `demo.html`. All honor `prefers-reduced-motion`. |
+| "use typography combination Z" | `pair.*` entries → `dependencies` are font ids → `install` snippets. Link `design-tokens/fonts.css` or import only needed families. |
+| "professional landing page" | `system.clean-product` (+ `examples/landing.html` as reference implementation). |
+| "only low-end-device-friendly animations" | `--cost light` and `mobile_ok: true`; avoid `moderate`/`heavy` (e.g. `anim.card-tilt` is `moderate`; it disables itself on touch). Skip blur-heavy recipes on weak GPUs (`modal-scale`, `text-swap`, `number-roll` use blur). |
+| "audit my UI for generic AI look" | `tool.unslop-anything` (MIT). Detector is read-only: `npx unslop-anything detect <path> --platform web`. |
+| "redesign my project with the library" | Ask for scope, read project first, then propose tokens + fonts + recipes; apply only after confirmation. |
+
+## 3. Per-entry checklist (do before implementing)
+- `status`: `ready` (use now) · `needs-setup` (extra install/account) · `reference-only` (do not use directly).
+- `license.commercial_use`: `true` / `false` / `null` (unknown → ask the user). `license.class`: `open-source`, `free-commercial` (e.g. ITF FFL - link, don't redistribute files), `free+paid`, `proprietary`, `unspecified`.
+- `dependencies`: resolve recursively (`lookup --deps`) and make sure every one is usable.
+- `cost_class`: `light` / `moderate` / `heavy`. `reduced_motion: true` means the recipe has a media-query fallback - keep it.
+- `files`: paths relative to this folder. Third-party entries have none on purpose.
+
+## 4. Verify what you build
+- Run `node tools/test.mjs` (static) and `node tools/browser-test.cjs` (Chromium, if Playwright available) after changing the library.
+- In target projects: open the page, exercise the interaction, check console errors, check mobile width and `prefers-reduced-motion`.
+- Never report a feature as done without running it.
+
+## 5. Add new resources / links
+Follow `documentation/ADDING-SOURCES.md`: investigate → extract → verify → implement (original code if source is not permissively licensed) → add data files → `node tools/build.mjs` → `node tools/test.mjs` → update `sources/publications.json`. **Avoid duplicates:** run `lookup --q <name>` and compare `source.post`, repo and hex values before adding. Never delete existing entries; deprecate with `status: "deprecated"` + `notes`.
+
+## 6. Conventions
+- `registry.json`, `design-tokens/{tokens.css,tokens.json,palettes.generated.json,fonts.css,tailwind.preset.cjs}` and `catalog/data.js` are **generated** - edit the sources (`colors/`, `typography/`, `animations/`, `ui-components/`, `integrations/external.json`, `design-tokens/semantic.json`) and rebuild.
+- IDs: `palette.*`, `color.<palette>.<ramp>`, `font.*`, `pair.*`, `anim.*`, `ui.*`, `system.*`, `tool.*`, `ai-skill.*`.
+- No runtime dependencies. Node ≥ 18.

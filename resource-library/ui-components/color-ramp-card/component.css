@@ -1,0 +1,10 @@
+/* Original component - color ramp card. Layout inspired by the palette cards in the analysed posts; no assets copied. */
+.ramp{--r:16px;font:14px/1.4 var(--font-body,system-ui);border-radius:var(--r);overflow:hidden;background:var(--surface,#fff);box-shadow:0 0 0 1px rgb(0 0 0/.08)}
+.ramp__head{display:flex;justify-content:space-between;align-items:baseline;padding:14px 16px}
+.ramp__name{font-weight:600;font-size:18px}.ramp__role{font:12px var(--font-mono,monospace);opacity:.6;text-transform:uppercase;letter-spacing:.06em}
+.ramp__steps{display:grid;grid-template-columns:repeat(10,1fr)}
+.ramp__step{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;justify-content:flex-end;gap:2px;min-height:84px;padding:6px;font:11px var(--font-mono,monospace);transition:transform 160ms}
+.ramp__step:hover,.ramp__step:focus-visible{transform:translateY(-3px);outline:2px solid currentColor;outline-offset:-2px}
+.ramp__step[data-base="true"]::before{content:"●";font-size:8px}
+@media (max-width:560px){.ramp__steps{grid-template-columns:repeat(5,1fr)}}
+@media (prefers-reduced-motion:reduce){.ramp__step{transition:none}}

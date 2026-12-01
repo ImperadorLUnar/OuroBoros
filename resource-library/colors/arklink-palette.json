@@ -1,0 +1,26 @@
+{
+  "id": "palette.arklink",
+  "name": "Arklink Palette (9 colors)",
+  "author": "@designbyaron",
+  "source_post": "https://x.com/designbyaron/status/2127125848528417237",
+  "verification": "transcribed-from-image",
+  "verification_note": "Brand palette for 'Arklink' shown in 9 images (hex, RGB, CMYK printed). Ramps Paper/Stone/Graphite/Carbon are one shared neutral ramp; Lichen/Patina/Moss are one shared green ramp. Main color of each card is the 'main' step. Transcribed from images; the Arklink brand itself belongs to its owners - use as palette inspiration only.",
+  "steps": [50,100,200,300,400,500,600,700,800,900],
+  "ramps": [
+    {"token":"neutral-warm","name":"Warm neutrals (Paper / Stone / Graphite / Carbon)","role":"neutral","hex":["F8F7F4","F2F0EB","D3D0C9","B4B0A7","9A958A","7B7870","5C5B56","3D3D3C","1E2022","121314"]},
+    {"token":"glass","name":"Glass","role":"surface-cool","hex":["F0F3F3","E4EAE8","D7E0DE","CDD8D6","AAB3B2","8B9292","6D7373","535758","3E4142","303234"]},
+    {"token":"sodium","name":"Sodium","role":"accent","hex":["FDEEDF","FBDDBF","F9C693","F5A95E","F3983E","F28C28","D27C27","B26C26","935B25","734B24"]},
+    {"token":"green-deep","name":"Lichen / Patina / Moss","role":"brand-green","hex":["E7ECEA","CCD7D3","A4B7B0","7B968D","52766A","345E50","2F4F45","2A423B","263632","222B2A"]}
+  ],
+  "named": [
+    {"name":"Paper","hex":"F2F0EB","ramp":"neutral-warm","step":100,"cmyk":"0 1 3 5"},
+    {"name":"Glass","hex":"CDD8D6","ramp":"glass","step":300,"cmyk":"5 0 1 15"},
+    {"name":"Stone","hex":"9A958A","ramp":"neutral-warm","step":400,"cmyk":"0 3 10 40"},
+    {"name":"Sodium","hex":"F28C28","ramp":"sodium","step":500,"cmyk":"0 42 83 5"},
+    {"name":"Lichen","hex":"7B968D","ramp":"green-deep","step":300,"cmyk":"18 0 6 41"},
+    {"name":"Patina","hex":"345E50","ramp":"green-deep","step":500,"cmyk":"45 0 15 63"},
+    {"name":"Moss","hex":"2A423B","ramp":"green-deep","step":700,"cmyk":"36 0 11 74"},
+    {"name":"Graphite","hex":"1E2022","ramp":"neutral-warm","step":800,"cmyk":"12 6 0 87"},
+    {"name":"Carbon","hex":"121314","ramp":"neutral-warm","step":900,"cmyk":"10 5 0 92"}
+  ]
+}

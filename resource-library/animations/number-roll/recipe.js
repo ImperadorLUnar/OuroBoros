@@ -1,0 +1,2 @@
+function setNum(el,v){el.innerHTML='';String(v).split('').forEach((ch,i)=>{const s=document.createElement('span');s.className='m-digit';s.style.setProperty('--i',i);s.textContent=ch;el.appendChild(s)});el.setAttribute('aria-label',String(v))}
+const n=document.querySelector('.m-num');setNum(n,1280);document.getElementById('rnd').onclick=()=>setNum(n,Math.floor(Math.random()*90000+1000).toLocaleString('en-US'));

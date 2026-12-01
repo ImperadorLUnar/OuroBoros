@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Example · Landing page built from the library</title>
+<!-- Built ONLY from library resources: system.clean-product (tokens + fonts), anim.tabs-sliding, anim.accordion-height, anim.toggle-switch, anim.toast, anim.skeleton-shimmer. -->
+<link rel="stylesheet" href="../design-tokens/tokens.css">
+<link rel="stylesheet" href="../design-tokens/fonts.css">
+<link rel="stylesheet" href="../animations/tabs-sliding/recipe.css">
+<link rel="stylesheet" href="../animations/accordion-height/recipe.css">
+<link rel="stylesheet" href="../animations/toggle-switch/recipe.css">
+<link rel="stylesheet" href="../animations/toast/recipe.css">
+<style>
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 var(--font-body)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0}.logo{font:400 26px var(--font-display)}
+.btn{font:600 15px var(--font-body);border:0;border-radius:var(--radius-pill);padding:12px 22px;background:var(--accent);color:var(--accent-ink);cursor:pointer;transition:transform var(--dur-fast) var(--ease-out)}.btn:hover{transform:translateY(-1px)}.btn:active{transform:scale(.97)}
+.btn--quiet{background:none;color:var(--ink);box-shadow:inset 0 0 0 1px var(--border)}
+.hero{padding:72px 0 56px;max-width:760px}h1{font:400 clamp(44px,8vw,84px)/1 var(--font-display);margin:0 0 20px;letter-spacing:-.01em}h1 em{color:var(--accent-2)}
+.lead{color:var(--ink-muted);font-size:20px;max-width:56ch}.cta{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+section{padding:40px 0;border-top:1px solid var(--border)}h2{font:400 36px/1.1 var(--font-display);margin:0 0 20px}
+.plans{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:20px}.plan{padding:24px;border-radius:var(--radius-md);background:var(--surface);box-shadow:0 0 0 1px var(--border)}.plan b{font:400 40px var(--font-display);display:block}
+.row{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+footer{padding:40px 0;color:var(--ink-muted);font:14px var(--font-mono)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="Main"><span class="logo">Parallel</span><div class="row"><label class="row" style="gap:8px;font-size:14px"><input class="m-toggle" type="checkbox" role="switch" id="dark"> Dark</label><button class="btn btn--quiet" id="sub">Subscribe</button></div></nav>
+<header class="hero"><h1>Calm tools for <em>careful</em> teams.</h1><p class="lead">A landing page assembled from the resource library: Instrument Serif + Inter, the Clean Product tokens, and five tested motion recipes.</p>
+<div class="cta"><button class="btn">Start free</button><button class="btn btn--quiet">See pricing</button></div></header>
+<section aria-labelledby="pr"><h2 id="pr">Pricing</h2>
+<div class="m-tabs" role="tablist" aria-label="Billing period"><span class="m-tabs__ink"></span><button role="tab" aria-selected="true">Monthly</button><button role="tab">Yearly</button></div>
+<div class="plans"><div class="plan"><p>Starter</p><b id="p1">$12</b></div><div class="plan"><p>Team</p><b id="p2">$29</b></div><div class="plan"><p>Company</p><b id="p3">$79</b></div></div></section>
+<section aria-labelledby="fq"><h2 id="fq">Questions</h2>
+<div class="m-acc" data-open="false" style="max-width:560px"><button class="m-acc__head" aria-expanded="false">Can I cancel any time?<span class="m-acc__chev">▾</span></button><div class="m-acc__body"><div class="m-acc__inner"><div>Yes. Cancel from settings; you keep access until the period ends.</div></div></div></div></section>
+<footer>Built with resource-library · system.clean-product</footer>
+</div>
+<div class="m-toast" role="status" aria-live="polite" data-open="false">Thanks! You are on the list.</div>
+<script src="../animations/tabs-sliding/recipe.js"></script>
+<script src="../animations/accordion-height/recipe.js"></script>
+<script>
+const prices={Monthly:['$12','$29','$79'],Yearly:['$10','$24','$65']};
+document.querySelectorAll('.m-tabs [role=tab]').forEach(t=>t.addEventListener('click',()=>prices[t.textContent].forEach((v,i)=>document.getElementById('p'+(i+1)).textContent=v)));
+document.getElementById('dark').addEventListener('change',e=>document.documentElement.dataset.theme=e.target.checked?'dark':'light');
+const toast=document.querySelector('.m-toast');document.getElementById('sub').onclick=()=>{toast.dataset.open='true';clearTimeout(toast._h);toast._h=setTimeout(()=>toast.dataset.open='false',2200)};
+</script>
+</body></html>

@@ -1,0 +1,2314 @@
+{
+  "schema_version": 1,
+  "name": "resource-library",
+  "generated_by": "tools/build.mjs",
+  "sources_analyzed": 6,
+  "counts": {
+    "color-palette": 2,
+    "color-ramp": 10,
+    "font": 20,
+    "font-pairing": 6,
+    "animation": 12,
+    "ui-component": 2,
+    "design-system": 1,
+    "tool": 3,
+    "ai-skill": 1
+  },
+  "total": 57,
+  "resources": [
+    {
+      "id": "palette.volkan-clean",
+      "name": "Clean Product Palette (10 ramps)",
+      "type": "color-palette",
+      "category": "colors",
+      "description": "Ten warm-neutral + semantic color ramps (Paper, Stone, Slate, Graphite, Indigo, Sky, Coral, Amber, Sage, Crimson), 50-900 each.",
+      "tags": [
+        "palette",
+        "colors",
+        "neutral",
+        "warm",
+        "saas",
+        "clean",
+        "design-system"
+      ],
+      "author": "@volkanakielle",
+      "source": {
+        "post": "https://x.com/volkanakielle/status/2127090722142892328"
+      },
+      "files": [
+        "colors/volkan-clean-palette.json",
+        "design-tokens/tokens.css",
+        "design-tokens/palettes.generated.json"
+      ],
+      "dependencies": [],
+      "install": "<link rel=\"stylesheet\" href=\"resource-library/design-tokens/tokens.css\"> then use var(--v-indigo-600)",
+      "usage": "Semantic roles (var(--bg), --ink, --accent...) switch light/dark automatically.",
+      "license": {
+        "spdx": "unspecified",
+        "class": "unspecified",
+        "commercial_use": null,
+        "notes": "Hex values are facts shown in a public post; author gave no license. Treated as inspiration - low legal risk for color values, but keep attribution."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "pixel-cross-checked",
+      "applications": [
+        "Base palette for landing pages, SaaS dashboards, docs sites"
+      ]
+    },
+    {
+      "id": "color.volkan.paper",
+      "name": "Paper (canvas) ramp",
+      "type": "color-ramp",
+      "category": "colors",
+      "description": "Paper ramp, base 50 = #F3F1EC. Role: canvas.",
+      "tags": [
+        "color",
+        "paper",
+        "canvas"
+      ],
+      "author": "@volkanakielle",
+      "source": {
+        "post": "https://x.com/volkanakielle/status/2127090722142892328"
+      },
+      "files": [
+        "colors/volkan-clean-palette.json"
+      ],
+      "dependencies": [],
+      "install": "tokens.css",
+      "usage": "var(--v-paper-50)",
+      "license": {
+        "spdx": "unspecified",
+        "class": "unspecified",
+        "commercial_use": null,
+        "notes": ""
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "pixel-cross-checked",
+      "parent": "palette.volkan-clean"
+    },
+    {
+      "id": "color.volkan.stone",
+      "name": "Stone (surface) ramp",
+      "type": "color-ramp",
+      "category": "colors",
+      "description": "Stone ramp, base 200 = #DAD6CD. Role: surface.",
+      "tags": [
+        "color",
+        "stone",
+        "surface"
+      ],
+      "author": "@volkanakielle",
+      "source": {
+        "post": "https://x.com/volkanakielle/status/2127090722142892328"
+      },
+      "files": [
+        "colors/volkan-clean-palette.json"
+      ],
+      "dependencies": [],
+      "install": "tokens.css",
+      "usage": "var(--v-stone-200)",
+      "license": {
+        "spdx": "unspecified",
+        "class": "unspecified",
+        "commercial_use": null,
+        "notes": ""
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "pixel-cross-checked",
+      "parent": "palette.volkan-clean"
+    },
+    {
+      "id": "color.volkan.slate",
+      "name": "Slate (muted) ramp",
+      "type": "color-ramp",
+      "category": "colors",
+      "description": "Slate ramp, base 600 = #6B6F76. Role: muted.",
+      "tags": [
+        "color",
+        "slate",
+        "muted"
+      ],
+      "author": "@volkanakielle",
+      "source": {
+        "post": "https://x.com/volkanakielle/status/2127090722142892328"
+      },
+      "files": [
+        "colors/volkan-clean-palette.json"
+      ],
+      "dependencies": [],
+      "install": "tokens.css",
+      "usage": "var(--v-slate-600)",
+      "license": {
+        "spdx": "unspecified",
+        "class": "unspecified",
+        "commercial_use": null,
+        "notes": ""
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "pixel-cross-checked",
+      "parent": "palette.volkan-clean"
+    },
+    {
+      "id": "color.volkan.graphite",
+      "name": "Graphite (ink) ramp",
+      "type": "color-ramp",
+      "category": "colors",
+      "description": "Graphite ramp, base 900 = #1F1E1C. Role: ink.",
+      "tags": [
+        "color",
+        "graphite",
+        "ink"
+      ],
+      "author": "@volkanakielle",
+      "source": {
+        "post": "https://x.com/volkanakielle/status/2127090722142892328"
+      },
+      "files": [
+        "colors/volkan-clean-palette.json"
+      ],
+      "dependencies": [],
+      "install": "tokens.css",
+      "usage": "var(--v-graphite-900)",
+      "license": {
+        "spdx": "unspecified",
+        "class": "unspecified",
+        "commercial_use": null,
+        "notes": ""
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "pixel-cross-checked",
+      "parent": "palette.volkan-clean"
+    },
+    {
+      "id": "color.volkan.indigo",
+      "name": "Indigo (primary) ramp",
+      "type": "color-ramp",
+      "category": "colors",
+      "description": "Indigo ramp, base 600 = #3A4FD1. Role: primary.",
+      "tags": [
+        "color",
+        "indigo",
+        "primary"
+      ],
+      "author": "@volkanakielle",
+      "source": {
+        "post": "https://x.com/volkanakielle/status/2127090722142892328"
+      },
+      "files": [
+        "colors/volkan-clean-palette.json"
+      ],
+      "dependencies": [],
+      "install": "tokens.css",
+      "usage": "var(--v-indigo-600)",
+      "license": {
+        "spdx": "unspecified",
+        "class": "unspecified",
+        "commercial_use": null,
+        "notes": ""
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "pixel-cross-checked",
+      "parent": "palette.volkan-clean"
+    },
+    {
+      "id": "color.volkan.sky",
+      "name": "Sky (info) ramp",
+      "type": "color-ramp",
+      "category": "colors",
+      "description": "Sky ramp, base 500 = #4C93C9. Role: info.",
+      "tags": [
+        "color",
+        "sky",
+        "info"
+      ],
+      "author": "@volkanakielle",
+      "source": {
+        "post": "https://x.com/volkanakielle/status/2127090722142892328"
+      },
+      "files": [
+        "colors/volkan-clean-palette.json"
+      ],
+      "dependencies": [],
+      "install": "tokens.css",
+      "usage": "var(--v-sky-500)",
+      "license": {
+        "spdx": "unspecified",
+        "class": "unspecified",
+        "commercial_use": null,
+        "notes": ""
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "pixel-cross-checked",
+      "parent": "palette.volkan-clean"
+    },
+    {
+      "id": "color.volkan.coral",
+      "name": "Coral (accent) ramp",
+      "type": "color-ramp",
+      "category": "colors",
+      "description": "Coral ramp, base 500 = #E2664B. Role: accent.",
+      "tags": [
+        "color",
+        "coral",
+        "accent"
+      ],
+      "author": "@volkanakielle",
+      "source": {
+        "post": "https://x.com/volkanakielle/status/2127090722142892328"
+      },
+      "files": [
+        "colors/volkan-clean-palette.json"
+      ],
+      "dependencies": [],
+      "install": "tokens.css",
+      "usage": "var(--v-coral-500)",
+      "license": {
+        "spdx": "unspecified",
+        "class": "unspecified",
+        "commercial_use": null,
+        "notes": ""
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "pixel-cross-checked",
+      "parent": "palette.volkan-clean"
+    },
+    {
+      "id": "color.volkan.amber",
+      "name": "Amber (warning) ramp",
+      "type": "color-ramp",
+      "category": "colors",
+      "description": "Amber ramp, base 400 = #E0A23A. Role: warning.",
+      "tags": [
+        "color",
+        "amber",
+        "warning"
+      ],
+      "author": "@volkanakielle",
+      "source": {
+        "post": "https://x.com/volkanakielle/status/2127090722142892328"
+      },
+      "files": [
+        "colors/volkan-clean-palette.json"
+      ],
+      "dependencies": [],
+      "install": "tokens.css",
+      "usage": "var(--v-amber-400)",
+      "license": {
+        "spdx": "unspecified",
+        "class": "unspecified",
+        "commercial_use": null,
+        "notes": ""
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "pixel-cross-checked",
+      "parent": "palette.volkan-clean"
+    },
+    {
+      "id": "color.volkan.sage",
+      "name": "Sage (success) ramp",
+      "type": "color-ramp",
+      "category": "colors",
+      "description": "Sage ramp, base 500 = #6E8A6A. Role: success.",
+      "tags": [
+        "color",
+        "sage",
+        "success"
+      ],
+      "author": "@volkanakielle",
+      "source": {
+        "post": "https://x.com/volkanakielle/status/2127090722142892328"
+      },
+      "files": [
+        "colors/volkan-clean-palette.json"
+      ],
+      "dependencies": [],
+      "install": "tokens.css",
+      "usage": "var(--v-sage-500)",
+      "license": {
+        "spdx": "unspecified",
+        "class": "unspecified",
+        "commercial_use": null,
+        "notes": ""
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "pixel-cross-checked",
+      "parent": "palette.volkan-clean"
+    },
+    {
+      "id": "color.volkan.crimson",
+      "name": "Crimson (danger) ramp",
+      "type": "color-ramp",
+      "category": "colors",
+      "description": "Crimson ramp, base 600 = #C23B3B. Role: danger.",
+      "tags": [
+        "color",
+        "crimson",
+        "danger"
+      ],
+      "author": "@volkanakielle",
+      "source": {
+        "post": "https://x.com/volkanakielle/status/2127090722142892328"
+      },
+      "files": [
+        "colors/volkan-clean-palette.json"
+      ],
+      "dependencies": [],
+      "install": "tokens.css",
+      "usage": "var(--v-crimson-600)",
+      "license": {
+        "spdx": "unspecified",
+        "class": "unspecified",
+        "commercial_use": null,
+        "notes": ""
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "pixel-cross-checked",
+      "parent": "palette.volkan-clean"
+    },
+    {
+      "id": "palette.arklink",
+      "name": "Arklink Palette (9 colors)",
+      "type": "color-palette",
+      "category": "colors",
+      "description": "Earthy industrial palette: warm paper/stone neutrals, glass grey-green, sodium orange, lichen/patina/moss greens, graphite/carbon.",
+      "tags": [
+        "palette",
+        "colors",
+        "earthy",
+        "industrial",
+        "green",
+        "orange",
+        "brand"
+      ],
+      "author": "@designbyaron",
+      "source": {
+        "post": "https://x.com/designbyaron/status/2127125848528417237"
+      },
+      "files": [
+        "colors/arklink-palette.json",
+        "design-tokens/tokens.css"
+      ],
+      "dependencies": [],
+      "install": "tokens.css",
+      "usage": "var(--ark-sodium-500), var(--ark-green-deep-500)",
+      "license": {
+        "spdx": "unspecified",
+        "class": "unspecified",
+        "commercial_use": null,
+        "notes": "Arklink brand identity belongs to its owners; use only as palette inspiration, not to imitate the brand."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "pixel-cross-checked",
+      "applications": [
+        "Sustainability, hardware, defence-tech, serious/earthy brands"
+      ]
+    },
+    {
+      "id": "font.instrument-serif",
+      "name": "Instrument Serif",
+      "type": "font",
+      "category": "typography",
+      "description": "serif typeface. display serif / editorial headlines",
+      "tags": [
+        "font",
+        "typography",
+        "serif",
+        "serif",
+        "free"
+      ],
+      "author": "R. Fuenzalida (as printed)",
+      "source": {
+        "post": "https://x.com/athrix_codes/status/2127262050686841286",
+        "site": "https://fonts.google.com/specimen/Instrument+Serif"
+      },
+      "files": [
+        "typography/fonts.json"
+      ],
+      "dependencies": [],
+      "install": "@import url(\"https://fonts.googleapis.com/css2?family=Instrument+Serif&display=swap\"); font-family:\"Instrument Serif\"",
+      "usage": "font-family:\"Instrument Serif\",serif",
+      "license": {
+        "spdx": "OFL 1.1",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": ""
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "image-claim",
+      "verification": "author-claim-from-image",
+      "applications": [
+        "display serif / editorial headlines"
+      ]
+    },
+    {
+      "id": "font.general-sans",
+      "name": "General Sans",
+      "type": "font",
+      "category": "typography",
+      "description": "grotesk typeface. headlines + UI, friendly grotesk",
+      "tags": [
+        "font",
+        "typography",
+        "grotesk",
+        "sans-serif",
+        "free"
+      ],
+      "author": "Frode Helland",
+      "source": {
+        "post": "https://x.com/athrix_codes/status/2127262050686841286",
+        "site": "https://www.fontshare.com/fonts/general-sans"
+      },
+      "files": [
+        "typography/fonts.json"
+      ],
+      "dependencies": [],
+      "install": "Link from https://www.fontshare.com/fonts/general-sans (ITF FFL: do not redistribute files)",
+      "usage": "font-family:\"General Sans\",sans-serif",
+      "license": {
+        "spdx": "ITF FFL",
+        "class": "free-commercial",
+        "commercial_use": true,
+        "notes": "ITF Free Font License: free for personal and commercial use, but fonts may not be redistributed standalone. Do NOT vendor the files into this library - link to Fontshare."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "image-claim",
+      "verification": "author-claim-from-image",
+      "applications": [
+        "headlines + UI, friendly grotesk"
+      ]
+    },
+    {
+      "id": "font.geist",
+      "name": "Geist",
+      "type": "font",
+      "category": "typography",
+      "description": "ui typeface. product UI, dashboards",
+      "tags": [
+        "font",
+        "typography",
+        "ui",
+        "sans-serif",
+        "free"
+      ],
+      "author": "Vercel × Basement",
+      "source": {
+        "post": "https://x.com/athrix_codes/status/2127262050686841286",
+        "site": "https://fonts.google.com/specimen/Geist"
+      },
+      "files": [
+        "typography/fonts.json"
+      ],
+      "dependencies": [],
+      "install": "@import url(\"https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap\"); font-family:\"Geist\"",
+      "usage": "font-family:\"Geist\",sans-serif",
+      "license": {
+        "spdx": "OFL 1.1",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": ""
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "image-claim",
+      "verification": "author-claim-from-image",
+      "applications": [
+        "product UI, dashboards"
+      ]
+    },
+    {
+      "id": "font.satoshi",
+      "name": "Satoshi",
+      "type": "font",
+      "category": "typography",
+      "description": "geometric typeface. landing pages, geometric headlines",
+      "tags": [
+        "font",
+        "typography",
+        "geometric",
+        "sans-serif",
+        "free"
+      ],
+      "author": "Deni Anggara",
+      "source": {
+        "post": "https://x.com/athrix_codes/status/2127262050686841286",
+        "site": "https://www.fontshare.com/fonts/satoshi"
+      },
+      "files": [
+        "typography/fonts.json"
+      ],
+      "dependencies": [],
+      "install": "Link from https://www.fontshare.com/fonts/satoshi (ITF FFL: do not redistribute files)",
+      "usage": "font-family:\"Satoshi\",sans-serif",
+      "license": {
+        "spdx": "ITF FFL",
+        "class": "free-commercial",
+        "commercial_use": true,
+        "notes": "ITF FFL - link, do not redistribute files."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "image-claim",
+      "verification": "author-claim-from-image",
+      "applications": [
+        "landing pages, geometric headlines"
+      ]
+    },
+    {
+      "id": "font.cal-sans",
+      "name": "Cal Sans",
+      "type": "font",
+      "category": "typography",
+      "description": "display typeface. bold display headlines",
+      "tags": [
+        "font",
+        "typography",
+        "display",
+        "sans-serif",
+        "free"
+      ],
+      "author": "Mark Davis",
+      "source": {
+        "post": "https://x.com/athrix_codes/status/2127262050686841286",
+        "site": "https://fonts.google.com/specimen/Cal+Sans"
+      },
+      "files": [
+        "typography/fonts.json"
+      ],
+      "dependencies": [],
+      "install": "@import url(\"https://fonts.googleapis.com/css2?family=Cal+Sans&display=swap\"); font-family:\"Cal Sans\"",
+      "usage": "font-family:\"Cal Sans\",sans-serif",
+      "license": {
+        "spdx": "OFL 1.1",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": ""
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "image-claim",
+      "verification": "author-claim-from-image",
+      "applications": [
+        "bold display headlines"
+      ]
+    },
+    {
+      "id": "font.inter",
+      "name": "Inter",
+      "type": "font",
+      "category": "typography",
+      "description": "text typeface. body text and UI, universal fallback",
+      "tags": [
+        "font",
+        "typography",
+        "text",
+        "sans-serif",
+        "free"
+      ],
+      "author": "Rasmus Andersson",
+      "source": {
+        "post": "https://x.com/athrix_codes/status/2127262050686841286",
+        "site": "https://fonts.google.com/specimen/Inter"
+      },
+      "files": [
+        "typography/fonts.json"
+      ],
+      "dependencies": [],
+      "install": "@import url(\"https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap\"); font-family:\"Inter\"",
+      "usage": "font-family:\"Inter\",sans-serif",
+      "license": {
+        "spdx": "OFL 1.1",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": ""
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "image-claim",
+      "verification": "author-claim-from-image",
+      "applications": [
+        "body text and UI, universal fallback"
+      ]
+    },
+    {
+      "id": "font.cursor-gothic",
+      "name": "Cursor Gothic",
+      "type": "font",
+      "category": "typography",
+      "description": "grotesk typeface shown as the brand font of Cursor. brand typeface of cursor.com (per author) - not downloadable",
+      "tags": [
+        "font",
+        "typography",
+        "grotesk",
+        "sans-serif",
+        "paid-or-proprietary",
+        "cursor"
+      ],
+      "author": "Michael Clasen",
+      "source": {
+        "post": "https://x.com/0xKaveh/status/2127621414236692902",
+        "site": null,
+        "brand": "Cursor (cursor.com)"
+      },
+      "files": [
+        "typography/fonts.json"
+      ],
+      "dependencies": [],
+      "install": "Not downloadable. Use free alternative: font.inter-tight",
+      "usage": "font-family:\"Cursor Gothic\",sans-serif",
+      "license": {
+        "spdx": "Proprietary",
+        "class": "proprietary",
+        "commercial_use": false,
+        "notes": "Not licensed for use via this library."
+      },
+      "pricing": "proprietary",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "reference-only",
+      "origin": "image-claim",
+      "verification": "author-claim-from-image",
+      "free_alternative": "font.inter-tight",
+      "applications": [
+        "brand typeface of cursor.com (per author) - not downloadable"
+      ]
+    },
+    {
+      "id": "font.openai-sans",
+      "name": "OpenAI Sans",
+      "type": "font",
+      "category": "typography",
+      "description": "geometric typeface shown as the brand font of OpenAI. brand typeface - not downloadable",
+      "tags": [
+        "font",
+        "typography",
+        "geometric",
+        "sans-serif",
+        "paid-or-proprietary",
+        "openai"
+      ],
+      "author": "OpenAI + ABC Dinamo",
+      "source": {
+        "post": "https://x.com/0xKaveh/status/2127621414236692902",
+        "site": null,
+        "brand": "OpenAI (openai.com)"
+      },
+      "files": [
+        "typography/fonts.json"
+      ],
+      "dependencies": [],
+      "install": "Not downloadable. Use free alternative: font.albert-sans",
+      "usage": "font-family:\"OpenAI Sans\",sans-serif",
+      "license": {
+        "spdx": "Proprietary",
+        "class": "proprietary",
+        "commercial_use": false,
+        "notes": "Not licensed for use via this library."
+      },
+      "pricing": "proprietary",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "reference-only",
+      "origin": "image-claim",
+      "verification": "author-claim-from-image",
+      "free_alternative": "font.albert-sans",
+      "applications": [
+        "brand typeface - not downloadable"
+      ]
+    },
+    {
+      "id": "font.anthropic-serif",
+      "name": "Anthropic Serif",
+      "type": "font",
+      "category": "typography",
+      "description": "serif typeface shown as the brand font of Anthropic. brand typeface - not downloadable",
+      "tags": [
+        "font",
+        "typography",
+        "serif",
+        "serif",
+        "paid-or-proprietary",
+        "anthropic"
+      ],
+      "author": "Not published",
+      "source": {
+        "post": "https://x.com/0xKaveh/status/2127621414236692902",
+        "site": null,
+        "brand": "Anthropic (anthropic.com)"
+      },
+      "files": [
+        "typography/fonts.json"
+      ],
+      "dependencies": [],
+      "install": "Not downloadable. Use free alternative: font.source-serif-4",
+      "usage": "font-family:\"Anthropic Serif\",serif",
+      "license": {
+        "spdx": "Proprietary",
+        "class": "proprietary",
+        "commercial_use": false,
+        "notes": "Not licensed for use via this library."
+      },
+      "pricing": "proprietary",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "reference-only",
+      "origin": "image-claim",
+      "verification": "author-claim-from-image",
+      "free_alternative": "font.source-serif-4",
+      "applications": [
+        "brand typeface - not downloadable"
+      ]
+    },
+    {
+      "id": "font.google-sans-flex",
+      "name": "Google Sans Flex",
+      "type": "font",
+      "category": "typography",
+      "description": "geometric typeface shown as the brand font of Gemini. brand typeface as printed by the author - license status not verified by librarian",
+      "tags": [
+        "font",
+        "typography",
+        "geometric",
+        "sans-serif",
+        "paid-or-proprietary",
+        "gemini"
+      ],
+      "author": "Colophon Foundry + Google",
+      "source": {
+        "post": "https://x.com/0xKaveh/status/2127621414236692902",
+        "site": null,
+        "brand": "Gemini (gemini.google.com)"
+      },
+      "files": [
+        "typography/fonts.json"
+      ],
+      "dependencies": [],
+      "install": "Not downloadable. Use free alternative: font.outfit",
+      "usage": "font-family:\"Google Sans Flex\",sans-serif",
+      "license": {
+        "spdx": "Google brand type",
+        "class": "proprietary",
+        "commercial_use": false,
+        "notes": "Not licensed for use via this library."
+      },
+      "pricing": "proprietary",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "reference-only",
+      "origin": "image-claim",
+      "verification": "author-claim-from-image",
+      "free_alternative": "font.outfit",
+      "applications": [
+        "brand typeface as printed by the author - license status not verified by librarian"
+      ]
+    },
+    {
+      "id": "font.universal-sans",
+      "name": "Universal Sans",
+      "type": "font",
+      "category": "typography",
+      "description": "grotesk typeface shown as the brand font of Grok. brand typeface - not downloadable",
+      "tags": [
+        "font",
+        "typography",
+        "grotesk",
+        "sans-serif",
+        "paid-or-proprietary",
+        "grok"
+      ],
+      "author": "Not published",
+      "source": {
+        "post": "https://x.com/0xKaveh/status/2127621414236692902",
+        "site": null,
+        "brand": "Grok (grok.com)"
+      },
+      "files": [
+        "typography/fonts.json"
+      ],
+      "dependencies": [],
+      "install": "Not downloadable. Use free alternative: font.inter",
+      "usage": "font-family:\"Universal Sans\",sans-serif",
+      "license": {
+        "spdx": "Proprietary",
+        "class": "proprietary",
+        "commercial_use": false,
+        "notes": "Not licensed for use via this library."
+      },
+      "pricing": "proprietary",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "reference-only",
+      "origin": "image-claim",
+      "verification": "author-claim-from-image",
+      "free_alternative": "font.inter",
+      "applications": [
+        "brand typeface - not downloadable"
+      ]
+    },
+    {
+      "id": "font.pplx-sans",
+      "name": "PPLX Sans",
+      "type": "font",
+      "category": "typography",
+      "description": "humanist typeface shown as the brand font of Perplexity. brand typeface - not downloadable",
+      "tags": [
+        "font",
+        "typography",
+        "humanist",
+        "sans-serif",
+        "paid-or-proprietary",
+        "perplexity"
+      ],
+      "author": "Grilli Type",
+      "source": {
+        "post": "https://x.com/0xKaveh/status/2127621414236692902",
+        "site": null,
+        "brand": "Perplexity (perplexity.ai)"
+      },
+      "files": [
+        "typography/fonts.json"
+      ],
+      "dependencies": [],
+      "install": "Not downloadable. Use free alternative: font.inter",
+      "usage": "font-family:\"PPLX Sans\",sans-serif",
+      "license": {
+        "spdx": "Proprietary",
+        "class": "proprietary",
+        "commercial_use": false,
+        "notes": "Not licensed for use via this library."
+      },
+      "pricing": "proprietary",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "reference-only",
+      "origin": "image-claim",
+      "verification": "author-claim-from-image",
+      "free_alternative": "font.inter",
+      "applications": [
+        "brand typeface - not downloadable"
+      ]
+    },
+    {
+      "id": "font.alt-mistral",
+      "name": "ALT Mistral",
+      "type": "font",
+      "category": "typography",
+      "description": "display typeface shown as the brand font of Mistral. brand typeface - not downloadable",
+      "tags": [
+        "font",
+        "typography",
+        "display",
+        "sans-serif",
+        "paid-or-proprietary",
+        "mistral"
+      ],
+      "author": "Not published",
+      "source": {
+        "post": "https://x.com/0xKaveh/status/2127621414236692902",
+        "site": null,
+        "brand": "Mistral (mistral.ai)"
+      },
+      "files": [
+        "typography/fonts.json"
+      ],
+      "dependencies": [],
+      "install": "Not downloadable. Use free alternative: font.outfit",
+      "usage": "font-family:\"ALT Mistral\",sans-serif",
+      "license": {
+        "spdx": "Proprietary",
+        "class": "proprietary",
+        "commercial_use": false,
+        "notes": "Not licensed for use via this library."
+      },
+      "pricing": "proprietary",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "reference-only",
+      "origin": "image-claim",
+      "verification": "author-claim-from-image",
+      "free_alternative": "font.outfit",
+      "applications": [
+        "brand typeface - not downloadable"
+      ]
+    },
+    {
+      "id": "font.jetbrains-mono",
+      "name": "JetBrains Mono",
+      "type": "font",
+      "category": "typography",
+      "description": "mono typeface shown as the brand font of Midjourney. code, technical headlines",
+      "tags": [
+        "font",
+        "typography",
+        "mono",
+        "monospace",
+        "free",
+        "midjourney"
+      ],
+      "author": "Philipp Nurullin et al.",
+      "source": {
+        "post": "https://x.com/0xKaveh/status/2127621414236692902",
+        "site": "https://fonts.google.com/specimen/JetBrains+Mono",
+        "brand": "Midjourney (midjourney.com)"
+      },
+      "files": [
+        "typography/fonts.json"
+      ],
+      "dependencies": [],
+      "install": "@import url(\"https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap\"); font-family:\"JetBrains Mono\"",
+      "usage": "font-family:\"JetBrains Mono\",monospace",
+      "license": {
+        "spdx": "OFL 1.1",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": ""
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "image-claim",
+      "verification": "author-claim-from-image",
+      "applications": [
+        "code, technical headlines"
+      ]
+    },
+    {
+      "id": "font.waldenburg",
+      "name": "Waldenburg",
+      "type": "font",
+      "category": "typography",
+      "description": "grotesk typeface shown as the brand font of ElevenLabs. brand typeface - paid/commercial",
+      "tags": [
+        "font",
+        "typography",
+        "grotesk",
+        "sans-serif",
+        "paid-or-proprietary",
+        "elevenlabs"
+      ],
+      "author": "Michael Clasen",
+      "source": {
+        "post": "https://x.com/0xKaveh/status/2127621414236692902",
+        "site": null,
+        "brand": "ElevenLabs (elevenlabs.io)"
+      },
+      "files": [
+        "typography/fonts.json"
+      ],
+      "dependencies": [],
+      "install": "Not downloadable. Use free alternative: font.inter-tight",
+      "usage": "font-family:\"Waldenburg\",sans-serif",
+      "license": {
+        "spdx": "Commercial",
+        "class": "proprietary",
+        "commercial_use": false,
+        "notes": "Not licensed for use via this library."
+      },
+      "pricing": "proprietary",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "reference-only",
+      "origin": "image-claim",
+      "verification": "author-claim-from-image",
+      "free_alternative": "font.inter-tight",
+      "applications": [
+        "brand typeface - paid/commercial"
+      ]
+    },
+    {
+      "id": "font.source-sans",
+      "name": "Source Sans Pro (Source Sans 3)",
+      "type": "font",
+      "category": "typography",
+      "description": "humanist typeface shown as the brand font of Hugging Face. humanist text - successor of Source Sans Pro is Source Sans 3",
+      "tags": [
+        "font",
+        "typography",
+        "humanist",
+        "sans-serif",
+        "free",
+        "hugging face"
+      ],
+      "author": "Paul D. Hunt",
+      "source": {
+        "post": "https://x.com/0xKaveh/status/2127621414236692902",
+        "site": "https://fonts.google.com/specimen/Source+Sans+3",
+        "brand": "Hugging Face (huggingface.co)"
+      },
+      "files": [
+        "typography/fonts.json"
+      ],
+      "dependencies": [],
+      "install": "@import url(\"https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&display=swap\"); font-family:\"Source Sans 3\"",
+      "usage": "font-family:\"Source Sans 3\",sans-serif",
+      "license": {
+        "spdx": "OFL 1.1",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": ""
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "image-claim",
+      "verification": "author-claim-from-image",
+      "applications": [
+        "humanist text - successor of Source Sans Pro is Source Sans 3"
+      ]
+    },
+    {
+      "id": "font.inter-tight",
+      "name": "Inter Tight",
+      "type": "font",
+      "category": "typography",
+      "description": "grotesk typeface. free stand-in named by the author for Waldenburg and Cursor Gothic",
+      "tags": [
+        "font",
+        "typography",
+        "grotesk",
+        "sans-serif",
+        "free"
+      ],
+      "author": "Rasmus Andersson / Google Fonts",
+      "source": {
+        "post": "https://x.com/0xKaveh/status/2127621414236692902",
+        "site": "https://fonts.google.com/specimen/Inter+Tight"
+      },
+      "files": [
+        "typography/fonts.json"
+      ],
+      "dependencies": [],
+      "install": "@import url(\"https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap\"); font-family:\"Inter Tight\"",
+      "usage": "font-family:\"Inter Tight\",sans-serif",
+      "license": {
+        "spdx": "OFL 1.1",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": ""
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "image-claim",
+      "verification": "author-claim-from-image",
+      "applications": [
+        "free stand-in named by the author for Waldenburg and Cursor Gothic"
+      ]
+    },
+    {
+      "id": "font.outfit",
+      "name": "Outfit",
+      "type": "font",
+      "category": "typography",
+      "description": "geometric typeface. free stand-in named by the author for Google Sans Flex and ALT Mistral",
+      "tags": [
+        "font",
+        "typography",
+        "geometric",
+        "sans-serif",
+        "free"
+      ],
+      "author": "Outfit.io / Google Fonts",
+      "source": {
+        "post": "https://x.com/0xKaveh/status/2127621414236692902",
+        "site": "https://fonts.google.com/specimen/Outfit"
+      },
+      "files": [
+        "typography/fonts.json"
+      ],
+      "dependencies": [],
+      "install": "@import url(\"https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap\"); font-family:\"Outfit\"",
+      "usage": "font-family:\"Outfit\",sans-serif",
+      "license": {
+        "spdx": "OFL 1.1",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": ""
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "image-claim",
+      "verification": "author-claim-from-image",
+      "applications": [
+        "free stand-in named by the author for Google Sans Flex and ALT Mistral"
+      ]
+    },
+    {
+      "id": "font.albert-sans",
+      "name": "Albert Sans",
+      "type": "font",
+      "category": "typography",
+      "description": "geometric typeface. free stand-in named by the author for OpenAI Sans",
+      "tags": [
+        "font",
+        "typography",
+        "geometric",
+        "sans-serif",
+        "free"
+      ],
+      "author": "Andreas Rotter / Google Fonts",
+      "source": {
+        "post": "https://x.com/0xKaveh/status/2127621414236692902",
+        "site": "https://fonts.google.com/specimen/Albert+Sans"
+      },
+      "files": [
+        "typography/fonts.json"
+      ],
+      "dependencies": [],
+      "install": "@import url(\"https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&display=swap\"); font-family:\"Albert Sans\"",
+      "usage": "font-family:\"Albert Sans\",sans-serif",
+      "license": {
+        "spdx": "OFL 1.1",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": ""
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "image-claim",
+      "verification": "author-claim-from-image",
+      "applications": [
+        "free stand-in named by the author for OpenAI Sans"
+      ]
+    },
+    {
+      "id": "font.source-serif-4",
+      "name": "Source Serif 4",
+      "type": "font",
+      "category": "typography",
+      "description": "serif typeface. free stand-in named by the author for Anthropic Serif",
+      "tags": [
+        "font",
+        "typography",
+        "serif",
+        "serif",
+        "free"
+      ],
+      "author": "Frank Grießhammer / Adobe",
+      "source": {
+        "post": "https://x.com/0xKaveh/status/2127621414236692902",
+        "site": "https://fonts.google.com/specimen/Source+Serif+4"
+      },
+      "files": [
+        "typography/fonts.json"
+      ],
+      "dependencies": [],
+      "install": "@import url(\"https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;500;600;700&display=swap\"); font-family:\"Source Serif 4\"",
+      "usage": "font-family:\"Source Serif 4\",serif",
+      "license": {
+        "spdx": "OFL 1.1",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": ""
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "image-claim",
+      "verification": "author-claim-from-image",
+      "applications": [
+        "free stand-in named by the author for Anthropic Serif"
+      ]
+    },
+    {
+      "id": "pair.editorial-clean",
+      "name": "Editorial clean",
+      "type": "font-pairing",
+      "category": "typography",
+      "description": "Premium landing pages, portfolios, editorial products. Serif headline at 400, Inter body.",
+      "tags": [
+        "pairing",
+        "typography"
+      ],
+      "author": "library (original combination)",
+      "source": {},
+      "files": [
+        "typography/fonts.json"
+      ],
+      "dependencies": [
+        "font.instrument-serif",
+        "font.inter",
+        "font.jetbrains-mono"
+      ],
+      "install": "see dependencies",
+      "usage": "display=font.instrument-serif, body=font.inter, mono=font.jetbrains-mono",
+      "license": {
+        "spdx": "see dependencies",
+        "class": "mixed",
+        "commercial_use": true,
+        "notes": ""
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "original-implementation",
+      "verification": "curated"
+    },
+    {
+      "id": "pair.product-ui",
+      "name": "Product UI",
+      "type": "font-pairing",
+      "category": "typography",
+      "description": "Dashboards, SaaS apps, developer tools.",
+      "tags": [
+        "pairing",
+        "typography"
+      ],
+      "author": "library (original combination)",
+      "source": {},
+      "files": [
+        "typography/fonts.json"
+      ],
+      "dependencies": [
+        "font.geist",
+        "font.geist",
+        "font.jetbrains-mono"
+      ],
+      "install": "see dependencies",
+      "usage": "display=font.geist, body=font.geist, mono=font.jetbrains-mono",
+      "license": {
+        "spdx": "see dependencies",
+        "class": "mixed",
+        "commercial_use": true,
+        "notes": ""
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "original-implementation",
+      "verification": "curated"
+    },
+    {
+      "id": "pair.friendly-grotesk",
+      "name": "Friendly grotesk",
+      "type": "font-pairing",
+      "category": "typography",
+      "description": "Marketing sites with approachable tone (General Sans is link-only, ITF FFL).",
+      "tags": [
+        "pairing",
+        "typography"
+      ],
+      "author": "library (original combination)",
+      "source": {},
+      "files": [
+        "typography/fonts.json"
+      ],
+      "dependencies": [
+        "font.general-sans",
+        "font.inter",
+        "font.jetbrains-mono"
+      ],
+      "install": "see dependencies",
+      "usage": "display=font.general-sans, body=font.inter, mono=font.jetbrains-mono",
+      "license": {
+        "spdx": "see dependencies",
+        "class": "mixed",
+        "commercial_use": true,
+        "notes": ""
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "original-implementation",
+      "verification": "curated"
+    },
+    {
+      "id": "pair.bold-display",
+      "name": "Bold display",
+      "type": "font-pairing",
+      "category": "typography",
+      "description": "Startup hero sections with heavy headlines.",
+      "tags": [
+        "pairing",
+        "typography"
+      ],
+      "author": "library (original combination)",
+      "source": {},
+      "files": [
+        "typography/fonts.json"
+      ],
+      "dependencies": [
+        "font.cal-sans",
+        "font.inter",
+        "font.jetbrains-mono"
+      ],
+      "install": "see dependencies",
+      "usage": "display=font.cal-sans, body=font.inter, mono=font.jetbrains-mono",
+      "license": {
+        "spdx": "see dependencies",
+        "class": "mixed",
+        "commercial_use": true,
+        "notes": ""
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "original-implementation",
+      "verification": "curated"
+    },
+    {
+      "id": "pair.ai-brand-free",
+      "name": "AI-brand look, 100% free",
+      "type": "font-pairing",
+      "category": "typography",
+      "description": "Closest free approximation of the Cursor/ElevenLabs grotesk feel.",
+      "tags": [
+        "pairing",
+        "typography"
+      ],
+      "author": "library (original combination)",
+      "source": {},
+      "files": [
+        "typography/fonts.json"
+      ],
+      "dependencies": [
+        "font.inter-tight",
+        "font.inter",
+        "font.jetbrains-mono"
+      ],
+      "install": "see dependencies",
+      "usage": "display=font.inter-tight, body=font.inter, mono=font.jetbrains-mono",
+      "license": {
+        "spdx": "see dependencies",
+        "class": "mixed",
+        "commercial_use": true,
+        "notes": ""
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "original-implementation",
+      "verification": "curated"
+    },
+    {
+      "id": "pair.anthropic-like-free",
+      "name": "Warm serif + clean sans (free)",
+      "type": "font-pairing",
+      "category": "typography",
+      "description": "Editorial AI-research feel using only OFL fonts.",
+      "tags": [
+        "pairing",
+        "typography"
+      ],
+      "author": "library (original combination)",
+      "source": {},
+      "files": [
+        "typography/fonts.json"
+      ],
+      "dependencies": [
+        "font.source-serif-4",
+        "font.inter",
+        "font.jetbrains-mono"
+      ],
+      "install": "see dependencies",
+      "usage": "display=font.source-serif-4, body=font.inter, mono=font.jetbrains-mono",
+      "license": {
+        "spdx": "see dependencies",
+        "class": "mixed",
+        "commercial_use": true,
+        "notes": ""
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "original-implementation",
+      "verification": "curated"
+    },
+    {
+      "id": "anim.tabs-sliding",
+      "name": "Sliding tab indicator",
+      "type": "animation",
+      "category": "animations",
+      "description": "Segmented tabs with a spring-translated pill indicator; keyboard/ARIA friendly.",
+      "tags": [
+        "animation",
+        "css",
+        "microinteraction",
+        "tabs",
+        "navigation",
+        "microinteraction",
+        "spring"
+      ],
+      "author": "library (original)",
+      "source": {
+        "inspired_by": "transitions.dev 'tabs-sliding' (concept only)",
+        "post": "https://x.com/Jakubantalik/status/2127062528018485509"
+      },
+      "files": [
+        "animations/tabs-sliding/recipe.css",
+        "animations/tabs-sliding/recipe.js",
+        "animations/tabs-sliding/demo.html"
+      ],
+      "dependencies": [],
+      "install": "copy animations/tabs-sliding/recipe.css (+ recipe.js if present) into your project",
+      "usage": "Add the markup from demo.html; css uses var() with fallbacks so it works without tokens.css.",
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "Original implementation by this library (MIT, see licenses/LICENSES.md)"
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "reduced_motion": true,
+      "status": "ready",
+      "origin": "original-implementation",
+      "verification": "tested-in-chromium",
+      "applications": [
+        "dashboards",
+        "settings pages",
+        "filters"
+      ]
+    },
+    {
+      "id": "anim.toast",
+      "name": "Toast open/close",
+      "type": "animation",
+      "category": "animations",
+      "description": "Toast with opacity + spring translate; role=status for screen readers.",
+      "tags": [
+        "animation",
+        "css",
+        "microinteraction",
+        "feedback",
+        "notification",
+        "spring"
+      ],
+      "author": "library (original)",
+      "source": {
+        "inspired_by": "transitions.dev 'toast-open-close' (concept only)",
+        "post": "https://x.com/Jakubantalik/status/2127062528018485509"
+      },
+      "files": [
+        "animations/toast/recipe.css",
+        "animations/toast/recipe.js",
+        "animations/toast/demo.html"
+      ],
+      "dependencies": [],
+      "install": "copy animations/toast/recipe.css (+ recipe.js if present) into your project",
+      "usage": "Add the markup from demo.html; css uses var() with fallbacks so it works without tokens.css.",
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "Original implementation by this library (MIT, see licenses/LICENSES.md)"
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "reduced_motion": true,
+      "status": "ready",
+      "origin": "original-implementation",
+      "verification": "tested-in-chromium",
+      "applications": [
+        "form saves",
+        "errors"
+      ]
+    },
+    {
+      "id": "anim.dropdown-origin",
+      "name": "Origin-aware dropdown",
+      "type": "animation",
+      "category": "animations",
+      "description": "Menu scales from its trigger corner; closes on outside click/Escape.",
+      "tags": [
+        "animation",
+        "css",
+        "microinteraction",
+        "menu",
+        "dropdown",
+        "popover"
+      ],
+      "author": "library (original)",
+      "source": {
+        "inspired_by": "transitions.dev 'dropdown-menu-morph/menu-dropdown' (concept only)",
+        "post": "https://x.com/Jakubantalik/status/2127062528018485509"
+      },
+      "files": [
+        "animations/dropdown-origin/recipe.css",
+        "animations/dropdown-origin/recipe.js",
+        "animations/dropdown-origin/demo.html"
+      ],
+      "dependencies": [],
+      "install": "copy animations/dropdown-origin/recipe.css (+ recipe.js if present) into your project",
+      "usage": "Add the markup from demo.html; css uses var() with fallbacks so it works without tokens.css.",
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "Original implementation by this library (MIT, see licenses/LICENSES.md)"
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "reduced_motion": true,
+      "status": "ready",
+      "origin": "original-implementation",
+      "verification": "tested-in-chromium",
+      "applications": [
+        "navbars",
+        "user menus"
+      ]
+    },
+    {
+      "id": "anim.modal-scale",
+      "name": "Modal scale + backdrop blur",
+      "type": "animation",
+      "category": "animations",
+      "description": "Native <dialog> with @starting-style entry and allow-discrete exit; no JS animation.",
+      "tags": [
+        "animation",
+        "css",
+        "microinteraction",
+        "modal",
+        "dialog",
+        "a11y"
+      ],
+      "author": "library (original)",
+      "source": {
+        "inspired_by": "transitions.dev 'modal-open-close' (concept only)",
+        "post": "https://x.com/Jakubantalik/status/2127062528018485509"
+      },
+      "files": [
+        "animations/modal-scale/recipe.css",
+        "animations/modal-scale/recipe.js",
+        "animations/modal-scale/demo.html"
+      ],
+      "dependencies": [],
+      "install": "copy animations/modal-scale/recipe.css (+ recipe.js if present) into your project",
+      "usage": "Add the markup from demo.html; css uses var() with fallbacks so it works without tokens.css.",
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "Original implementation by this library (MIT, see licenses/LICENSES.md)"
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "reduced_motion": true,
+      "status": "ready",
+      "origin": "original-implementation",
+      "verification": "tested-in-chromium",
+      "applications": [
+        "confirmations",
+        "forms"
+      ]
+    },
+    {
+      "id": "anim.toggle-switch",
+      "name": "Toggle switch",
+      "type": "animation",
+      "category": "animations",
+      "description": "Native checkbox switch with squish-on-press thumb.",
+      "tags": [
+        "animation",
+        "css",
+        "microinteraction",
+        "toggle",
+        "form",
+        "input"
+      ],
+      "author": "library (original)",
+      "source": {
+        "inspired_by": "transitions.dev 'toggle' (concept only)",
+        "post": "https://x.com/Jakubantalik/status/2127062528018485509"
+      },
+      "files": [
+        "animations/toggle-switch/recipe.css",
+        "animations/toggle-switch/demo.html"
+      ],
+      "dependencies": [],
+      "install": "copy animations/toggle-switch/recipe.css (+ recipe.js if present) into your project",
+      "usage": "Add the markup from demo.html; css uses var() with fallbacks so it works without tokens.css.",
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "Original implementation by this library (MIT, see licenses/LICENSES.md)"
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "reduced_motion": true,
+      "status": "ready",
+      "origin": "original-implementation",
+      "verification": "tested-in-chromium",
+      "applications": [
+        "settings"
+      ]
+    },
+    {
+      "id": "anim.accordion-height",
+      "name": "Accordion (height auto)",
+      "type": "animation",
+      "category": "animations",
+      "description": "Animates to auto height using grid-template-rows 0fr→1fr; no measuring.",
+      "tags": [
+        "animation",
+        "css",
+        "microinteraction",
+        "accordion",
+        "faq",
+        "layout"
+      ],
+      "author": "library (original)",
+      "source": {
+        "inspired_by": "transitions.dev 'accordion' (concept only)",
+        "post": "https://x.com/Jakubantalik/status/2127062528018485509"
+      },
+      "files": [
+        "animations/accordion-height/recipe.css",
+        "animations/accordion-height/recipe.js",
+        "animations/accordion-height/demo.html"
+      ],
+      "dependencies": [],
+      "install": "copy animations/accordion-height/recipe.css (+ recipe.js if present) into your project",
+      "usage": "Add the markup from demo.html; css uses var() with fallbacks so it works without tokens.css.",
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "Original implementation by this library (MIT, see licenses/LICENSES.md)"
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "reduced_motion": true,
+      "status": "ready",
+      "origin": "original-implementation",
+      "verification": "tested-in-chromium",
+      "applications": [
+        "FAQ",
+        "filters"
+      ]
+    },
+    {
+      "id": "anim.skeleton-shimmer",
+      "name": "Skeleton shimmer",
+      "type": "animation",
+      "category": "animations",
+      "description": "Compositor-only shimmer loading placeholder.",
+      "tags": [
+        "animation",
+        "css",
+        "microinteraction",
+        "loading",
+        "skeleton",
+        "performance"
+      ],
+      "author": "library (original)",
+      "source": {
+        "inspired_by": "transitions.dev 'skeleton-loader-and-reveal' (concept only)",
+        "post": "https://x.com/Jakubantalik/status/2127062528018485509"
+      },
+      "files": [
+        "animations/skeleton-shimmer/recipe.css",
+        "animations/skeleton-shimmer/demo.html"
+      ],
+      "dependencies": [],
+      "install": "copy animations/skeleton-shimmer/recipe.css (+ recipe.js if present) into your project",
+      "usage": "Add the markup from demo.html; css uses var() with fallbacks so it works without tokens.css.",
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "Original implementation by this library (MIT, see licenses/LICENSES.md)"
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "reduced_motion": true,
+      "status": "ready",
+      "origin": "original-implementation",
+      "verification": "tested-in-chromium",
+      "applications": [
+        "lists",
+        "cards"
+      ]
+    },
+    {
+      "id": "anim.error-shake",
+      "name": "Validation shake",
+      "type": "animation",
+      "category": "animations",
+      "description": "Input shake + aria-invalid with reduced-motion fallback ring.",
+      "tags": [
+        "animation",
+        "css",
+        "microinteraction",
+        "form",
+        "validation",
+        "feedback"
+      ],
+      "author": "library (original)",
+      "source": {
+        "inspired_by": "transitions.dev 'error-state-shake' (concept only)",
+        "post": "https://x.com/Jakubantalik/status/2127062528018485509"
+      },
+      "files": [
+        "animations/error-shake/recipe.css",
+        "animations/error-shake/recipe.js",
+        "animations/error-shake/demo.html"
+      ],
+      "dependencies": [],
+      "install": "copy animations/error-shake/recipe.css (+ recipe.js if present) into your project",
+      "usage": "Add the markup from demo.html; css uses var() with fallbacks so it works without tokens.css.",
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "Original implementation by this library (MIT, see licenses/LICENSES.md)"
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "reduced_motion": true,
+      "status": "ready",
+      "origin": "original-implementation",
+      "verification": "tested-in-chromium",
+      "applications": [
+        "forms"
+      ]
+    },
+    {
+      "id": "anim.success-check",
+      "name": "Success check (SVG draw)",
+      "type": "animation",
+      "category": "animations",
+      "description": "Circle + checkmark stroke-dash draw with pop.",
+      "tags": [
+        "animation",
+        "css",
+        "microinteraction",
+        "svg",
+        "success",
+        "feedback"
+      ],
+      "author": "library (original)",
+      "source": {
+        "inspired_by": "transitions.dev 'success-check' (concept only)",
+        "post": "https://x.com/Jakubantalik/status/2127062528018485509"
+      },
+      "files": [
+        "animations/success-check/recipe.css",
+        "animations/success-check/recipe.js",
+        "animations/success-check/demo.html"
+      ],
+      "dependencies": [],
+      "install": "copy animations/success-check/recipe.css (+ recipe.js if present) into your project",
+      "usage": "Add the markup from demo.html; css uses var() with fallbacks so it works without tokens.css.",
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "Original implementation by this library (MIT, see licenses/LICENSES.md)"
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "reduced_motion": true,
+      "status": "ready",
+      "origin": "original-implementation",
+      "verification": "tested-in-chromium",
+      "applications": [
+        "checkout",
+        "onboarding"
+      ]
+    },
+    {
+      "id": "anim.number-roll",
+      "name": "Number digit roll",
+      "type": "animation",
+      "category": "animations",
+      "description": "Staggered per-digit entrance with blur; tabular numerals.",
+      "tags": [
+        "animation",
+        "css",
+        "microinteraction",
+        "numbers",
+        "stats",
+        "stagger"
+      ],
+      "author": "library (original)",
+      "source": {
+        "inspired_by": "transitions.dev 'number-pop-in' (concept only)",
+        "post": "https://x.com/Jakubantalik/status/2127062528018485509"
+      },
+      "files": [
+        "animations/number-roll/recipe.css",
+        "animations/number-roll/recipe.js",
+        "animations/number-roll/demo.html"
+      ],
+      "dependencies": [],
+      "install": "copy animations/number-roll/recipe.css (+ recipe.js if present) into your project",
+      "usage": "Add the markup from demo.html; css uses var() with fallbacks so it works without tokens.css.",
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "Original implementation by this library (MIT, see licenses/LICENSES.md)"
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "reduced_motion": true,
+      "status": "ready",
+      "origin": "original-implementation",
+      "verification": "tested-in-chromium",
+      "applications": [
+        "dashboards",
+        "pricing"
+      ]
+    },
+    {
+      "id": "anim.text-swap",
+      "name": "Text swap with blur",
+      "type": "animation",
+      "category": "animations",
+      "description": "Two-phase blur crossfade for changing labels/headlines.",
+      "tags": [
+        "animation",
+        "css",
+        "microinteraction",
+        "text",
+        "state",
+        "blur"
+      ],
+      "author": "library (original)",
+      "source": {
+        "inspired_by": "transitions.dev 'text-states-swap' (concept only)",
+        "post": "https://x.com/Jakubantalik/status/2127062528018485509"
+      },
+      "files": [
+        "animations/text-swap/recipe.css",
+        "animations/text-swap/recipe.js",
+        "animations/text-swap/demo.html"
+      ],
+      "dependencies": [],
+      "install": "copy animations/text-swap/recipe.css (+ recipe.js if present) into your project",
+      "usage": "Add the markup from demo.html; css uses var() with fallbacks so it works without tokens.css.",
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "Original implementation by this library (MIT, see licenses/LICENSES.md)"
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "reduced_motion": true,
+      "status": "ready",
+      "origin": "original-implementation",
+      "verification": "tested-in-chromium",
+      "applications": [
+        "buttons",
+        "hero rotators"
+      ]
+    },
+    {
+      "id": "anim.card-tilt",
+      "name": "Card 3D tilt",
+      "type": "animation",
+      "category": "animations",
+      "description": "Pointer-driven perspective tilt; disabled on touch and reduced motion.",
+      "tags": [
+        "animation",
+        "css",
+        "microinteraction",
+        "3d",
+        "hover",
+        "pointer"
+      ],
+      "author": "library (original)",
+      "source": {
+        "inspired_by": "transitions.dev '3d-tilt' (concept only)",
+        "post": "https://x.com/Jakubantalik/status/2127062528018485509"
+      },
+      "files": [
+        "animations/card-tilt/recipe.css",
+        "animations/card-tilt/recipe.js",
+        "animations/card-tilt/demo.html"
+      ],
+      "dependencies": [],
+      "install": "copy animations/card-tilt/recipe.css (+ recipe.js if present) into your project",
+      "usage": "Add the markup from demo.html; css uses var() with fallbacks so it works without tokens.css.",
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "Original implementation by this library (MIT, see licenses/LICENSES.md)"
+      },
+      "pricing": "free",
+      "cost_class": "moderate",
+      "mobile_ok": true,
+      "reduced_motion": true,
+      "status": "ready",
+      "origin": "original-implementation",
+      "verification": "tested-in-chromium",
+      "applications": [
+        "feature cards",
+        "product tiles"
+      ]
+    },
+    {
+      "id": "ui.color-ramp-card",
+      "name": "Color ramp card",
+      "type": "ui-component",
+      "category": "ui-components",
+      "description": "Interactive 10-step color ramp; click a step to copy its HEX. Accessible buttons with labels.",
+      "tags": [
+        "component",
+        "color",
+        "palette",
+        "component",
+        "a11y"
+      ],
+      "author": "library (original)",
+      "source": {},
+      "files": [
+        "ui-components/color-ramp-card/component.css",
+        "ui-components/color-ramp-card/component.js",
+        "ui-components/color-ramp-card/demo.html"
+      ],
+      "dependencies": [],
+      "install": "import { ... } from \"./component.js\" + link component.css",
+      "usage": "See demo.html",
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "Original implementation by this library (MIT, see licenses/LICENSES.md)"
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "reduced_motion": true,
+      "status": "ready",
+      "origin": "original-implementation",
+      "verification": "tested-in-chromium",
+      "applications": [
+        "design-system docs",
+        "palette pickers"
+      ]
+    },
+    {
+      "id": "ui.font-specimen-card",
+      "name": "Font specimen card",
+      "type": "ui-component",
+      "category": "ui-components",
+      "description": "Typeface specimen (Aa, glyphs, headline, body, size scale) rendered with textContent only.",
+      "tags": [
+        "component",
+        "typography",
+        "specimen",
+        "component"
+      ],
+      "author": "library (original)",
+      "source": {},
+      "files": [
+        "ui-components/font-specimen-card/component.css",
+        "ui-components/font-specimen-card/component.js",
+        "ui-components/font-specimen-card/demo.html"
+      ],
+      "dependencies": [],
+      "install": "import { ... } from \"./component.js\" + link component.css",
+      "usage": "See demo.html",
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "Original implementation by this library (MIT, see licenses/LICENSES.md)"
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "reduced_motion": true,
+      "status": "ready",
+      "origin": "original-implementation",
+      "verification": "tested-in-chromium",
+      "applications": [
+        "font testers",
+        "brand guidelines"
+      ]
+    },
+    {
+      "id": "system.clean-product",
+      "name": "Clean Product design system (tokens)",
+      "type": "design-system",
+      "category": "systems",
+      "description": "Library-authored token system: Volkan palette as semantic light/dark roles + Instrument Serif/Inter/JetBrains Mono + radius, spacing, motion and shadow scales. WCAG-checked role pairs.",
+      "tags": [
+        "design-system",
+        "tokens",
+        "light-dark",
+        "landing-page",
+        "saas"
+      ],
+      "author": "library (original combination)",
+      "source": {},
+      "files": [
+        "design-tokens/tokens.css",
+        "design-tokens/fonts.css",
+        "design-tokens/tokens.json",
+        "design-tokens/tailwind.preset.cjs"
+      ],
+      "dependencies": [
+        "palette.volkan-clean",
+        "font.instrument-serif",
+        "font.inter",
+        "font.jetbrains-mono"
+      ],
+      "install": "link tokens.css (+ fonts.css)",
+      "usage": "<html data-theme=\"light|dark\"> or follow prefers-color-scheme",
+      "license": {
+        "spdx": "MIT (combination) + see dependencies",
+        "class": "mixed",
+        "commercial_use": true,
+        "notes": ""
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "original-implementation",
+      "verification": "contrast-tested",
+      "applications": [
+        "Professional landing page",
+        "SaaS dashboard",
+        "Redesign baseline"
+      ]
+    },
+    {
+      "source": {
+        "post": "https://x.com/Jakubantalik/status/2127062528018485509",
+        "site": "https://transitions.dev",
+        "repo": "https://github.com/Jakubantalik/transitions.dev",
+        "docs": "https://transitions.dev/pro.html"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "tool.transitions-dev",
+      "name": "Transitions.dev (library + CLI + Builder + Motion Agent)",
+      "type": "tool",
+      "category": "animations",
+      "description": "Interactive collection of 48+ reusable UI transitions (CSS, React, TypeScript) with an npm CLI, agent skill, MCP and paid agents. Free tier covers a subset of transitions and the free skill; Pro/Business plans unlock the rest.",
+      "tags": [
+        "css",
+        "transitions",
+        "microinteractions",
+        "react",
+        "agent-skill",
+        "motion"
+      ],
+      "author": "Jakub Antalik",
+      "install": "npx transitions-dev add --free   # all free transitions (reviewed: cli is MIT, node>=18)",
+      "usage": "npx transitions-dev list | add <name>. Each snippet = :root custom properties + t-* classes + prefers-reduced-motion guard.",
+      "license": {
+        "spdx": "custom (transitions: free commercial use, no redistribution as competing library; tooling: MIT)",
+        "class": "free+paid",
+        "commercial_use": true,
+        "notes": "Free transitions: unlimited personal/commercial use. You may NOT repackage or publish the collection (or a substantial part) as a library/motion pack. Pro/Business plans are paid ($12/mo or $149 lifetime for Pro as printed on the pricing page 2026-12-01). Company use of Pro requires Business. NOT vendored into this library; use the CLI per project."
+      },
+      "pricing": "freemium",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-from-repo",
+      "applications": [
+        "Polish micro-interactions (tabs, toast, modal, dropdown)",
+        "Give agents a motion reference when redesigning"
+      ],
+      "notes": "Original equivalent recipes written for this library live in animations/ (anim.*) and are NOT copies."
+    },
+    {
+      "source": {
+        "repo": "https://github.com/Jakubantalik/transitions.dev/tree/main/skills",
+        "site": "https://transitions.dev"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "ai-skill.transitions-dev",
+      "name": "transitions-dev agent skill",
+      "type": "ai-skill",
+      "category": "ai-skills",
+      "description": "Agent skill with 30+ per-transition reference files + _root.css; also a transitions-ui-generation skill (agent-style skeleton reveal) and transitions-polish.",
+      "tags": [
+        "agent-skill",
+        "claude-code",
+        "cursor",
+        "codex",
+        "motion"
+      ],
+      "author": "Jakub Antalik",
+      "install": "npx skills add Jakubantalik/transitions.dev",
+      "usage": "After install, ask your agent to 'apply the transitions-dev skill to <component>'.",
+      "license": {
+        "spdx": "custom (see tool.transitions-dev)",
+        "class": "free",
+        "commercial_use": true,
+        "notes": "Do not vendor files here (redistribution restriction)."
+      },
+      "pricing": "free (Pro skill paid)",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-from-repo",
+      "applications": [
+        "Agent-driven motion polish"
+      ]
+    },
+    {
+      "source": {
+        "post": "https://x.com/rammcodes/status/2127403800659181964",
+        "site": "https://www.npmjs.com/package/unslop-anything",
+        "repo": "https://github.com/erkamyaman/unslop-anything",
+        "docs": "https://github.com/erkamyaman/unslop-anything#readme"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "tool.unslop-anything",
+      "name": "unslop-anything",
+      "type": "tool",
+      "category": "ai-skills",
+      "description": "Zero-dependency agent skill + CLI detector (33 rules) that finds and fixes AI-generated-looking UI/UX across SwiftUI, Compose, React Native, Flutter, React, Vue, Svelte, Astro, HTML/CSS and Tailwind. Commands: review, treat, style, scan, chart, follow-up. Styles: material-you, ios-native, monochrome, editorial.",
+      "tags": [
+        "ai-skill",
+        "linter",
+        "design-review",
+        "accessibility",
+        "anti-slop",
+        "claude-code"
+      ],
+      "author": "Erkam Yaman",
+      "install": "npx unslop-anything --project   # installs the skill into the CURRENT project only (writes .claude/skills etc.)",
+      "usage": "Detector only (read-only, no install): npx unslop-anything detect ./src --platform web. With agent: /unslop-anything review my app",
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "MIT, v3.3.1 at time of review."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "third-party-reference",
+      "verification": "verified-from-repo-and-executed",
+      "applications": [
+        "Audit any redesign for generic AI look",
+        "Run detector in CI"
+      ],
+      "notes": "Reviewed detect.js before running: uses only fs/path/url, no network or child_process. The installer (cli/install.js) writes to agent skill folders and was NOT run."
+    },
+    {
+      "source": {
+        "repo": "https://github.com/erkamyaman/rust-anything"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "tool.rust-anything",
+      "name": "rust-anything (mentioned only)",
+      "type": "tool",
+      "category": "ai-skills",
+      "description": "Another project by the unslop-anything author, mentioned in the post. Not investigated.",
+      "tags": [
+        "agent-skill"
+      ],
+      "author": "Erkam Yaman",
+      "install": null,
+      "usage": null,
+      "license": {
+        "spdx": "unknown",
+        "class": "unknown",
+        "commercial_use": null,
+        "notes": "Not reviewed."
+      },
+      "pricing": "unknown",
+      "cost_class": "light",
+      "mobile_ok": null,
+      "status": "reference-only",
+      "origin": "third-party-reference",
+      "verification": "unverified",
+      "applications": []
+    }
+  ]
+}
