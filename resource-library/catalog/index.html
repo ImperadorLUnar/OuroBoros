@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Resource Library Catalog</title>
+<title data-i18n="title">Resource Library Catalog</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%2713%27 fill=%27%233a4fd1%27/%3E%3Cpath d=%27M16 3a13 13 0 0 1 0 26z%27 fill=%27%23f3f1ec%27/%3E%3C/svg%3E">
 <meta name="description" content="Searchable catalog of design, UI/UX and web-dev resources with live previews.">
 <link rel="stylesheet" href="../design-tokens/tokens.css">
@@ -15,39 +15,41 @@
 <link rel="stylesheet" href="app.css">
 </head>
 <body>
-<a class="skip" href="#results">Skip to results</a>
+<a class="skip" href="#results" data-i18n="skip">Skip to results</a>
 <header class="top">
   <div class="top__brand"><h1>Resource Library</h1><span id="count" class="muted" aria-live="polite"></span></div>
-  <label class="search"><span class="sr">Search resources</span><input id="q" type="search" placeholder="Search name, tag, category… (press /)" autocomplete="off"></label>
+  <label class="search"><span class="sr" data-i18n="search">Search resources</span><input id="q" type="search" data-i18n-ph="searchPh" placeholder="Search name, tag, category… (press /)" autocomplete="off"></label>
   <div class="top__actions">
-    <button id="favOnly" class="btn" aria-pressed="false" title="Show favorites only">★ Favorites <span id="favCount">0</span></button>
-    <details class="menu"><summary class="btn">Export ▾</summary>
+    <button id="favOnly" class="btn" aria-pressed="false" data-i18n-title="favTitle" title="Show favorites only"><span data-i18n="favorites">★ Favorites</span> <span id="favCount">0</span></button>
+    <details class="menu"><summary class="btn" data-i18n="export">Export ▾</summary>
       <div class="menu__panel">
-        <button data-export="json">Registry (filtered) · JSON</button>
-        <button data-export="csv">Registry (filtered) · CSV</button>
-        <button data-export="css">Design tokens · CSS</button>
-        <button data-export="tokens">Design tokens · JSON</button>
-        <button data-export="favs">Favorites · JSON</button>
+        <button data-export="json" data-i18n="exportJson">Registry (filtered) · JSON</button>
+        <button data-export="csv" data-i18n="exportCsv">Registry (filtered) · CSV</button>
+        <button data-export="css" data-i18n="exportCss">Design tokens · CSS</button>
+        <button data-export="tokens" data-i18n="exportTokens">Design tokens · JSON</button>
+        <button data-export="favs" data-i18n="exportFavs">Favorites · JSON</button>
       </div></details>
-    <button id="addSrc" class="btn">+ Add source</button>
-    <button id="theme" class="btn" aria-label="Toggle light or dark theme">Theme</button>
+    <button id="addSrc" class="btn" data-i18n="addSource">+ Add source</button>
+    <div class="seg" role="group" data-i18n-label="lang" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="pt" aria-pressed="false">PT</button></div>
+    <button id="theme" class="btn" data-i18n="theme" data-i18n-label="themeAria" aria-label="Toggle light or dark theme">Theme</button>
   </div>
 </header>
 <div class="layout">
-  <aside class="filters" aria-label="Filters"><h2 class="sr">Filters</h2><div id="filters"></div><button id="reset" class="btn btn--ghost">Reset filters</button></aside>
-  <main id="results" tabindex="-1"><h2 class="sr">Resources</h2><div id="grid" class="grid"></div><p id="empty" class="muted" hidden>No resources match these filters.</p></main>
+  <aside class="filters" aria-label="Filters"><h2 class="sr" data-i18n="filters">Filters</h2><div id="filters"></div><button id="reset" class="btn btn--ghost" data-i18n="reset">Reset filters</button></aside>
+  <main id="results" tabindex="-1"><h2 class="sr" data-i18n="resources">Resources</h2><div id="grid" class="grid"></div><p id="empty" class="muted" hidden data-i18n="empty">No resources match these filters.</p></main>
 </div>
-<aside id="drawer" class="drawer" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="dTitle"><div class="drawer__bar"><h2 id="dTitle"></h2><button id="dClose" class="btn" aria-label="Close details">✕</button></div><div id="dBody" class="drawer__body"></div></aside>
+<aside id="drawer" class="drawer" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="dTitle"><div class="drawer__bar"><h2 id="dTitle"></h2><button id="dClose" class="btn" data-i18n-label="close" aria-label="Close details">✕</button></div><div id="dBody" class="drawer__body"></div></aside>
 <div id="scrim" class="scrim" hidden></div>
-<dialog id="srcDialog" class="dlg"><form method="dialog"><h2>Add a new source</h2>
-  <p class="muted">The catalog is static. Fill this in, copy the JSON line and append it to <code>sources/inbox.json</code>; then ask your agent: <em>“process the library inbox”</em> (see <code>documentation/ADDING-SOURCES.md</code>).</p>
-  <label>URL<input id="sUrl" type="url" placeholder="https://x.com/… | github.com/… | youtube.com/… | codepen.io/…"></label>
-  <label>Platform<select id="sPlat"><option>x</option><option>github</option><option>youtube</option><option>instagram</option><option>dribbble</option><option>behance</option><option>codepen</option><option>figma</option><option>website</option><option>docs</option></select></label>
-  <label>Notes (what to extract)<input id="sNote" type="text" placeholder="e.g. colors + fonts, only free resources"></label>
+<dialog id="srcDialog" class="dlg"><form method="dialog"><h2 data-i18n="dlgTitle">Add a new source</h2>
+  <p class="muted" data-i18n="dlgText">The catalog is static.</p>
+  <label><span data-i18n="dlgUrl">URL</span><input id="sUrl" type="url" placeholder="https://x.com/… | github.com/… | youtube.com/… | codepen.io/…"></label>
+  <label><span data-i18n="dlgPlatform">Platform</span><select id="sPlat"><option>x</option><option>github</option><option>youtube</option><option>instagram</option><option>dribbble</option><option>behance</option><option>codepen</option><option>figma</option><option>website</option><option>docs</option></select></label>
+  <label><span data-i18n="dlgNotes">Notes (what to extract)</span><input id="sNote" type="text" data-i18n-ph="dlgNotesPh" placeholder="e.g. colors + fonts, only free resources"></label>
   <pre id="sOut" class="code" tabindex="0"></pre>
-  <div class="dlg__row"><button class="btn" id="sCopy" type="button">Copy JSON line</button><button class="btn btn--ghost" value="close">Close</button></div></form></dialog>
+  <div class="dlg__row"><button class="btn" id="sCopy" type="button" data-i18n="dlgCopy">Copy JSON line</button><button class="btn btn--ghost" value="close" data-i18n="dlgClose">Close</button></div></form></dialog>
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
 <script src="data.js"></script>
+<script src="i18n.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

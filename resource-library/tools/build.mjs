@@ -14,9 +14,12 @@ const exists = p => fs.existsSync(path.join(ROOT, p));
 
 const volkan = rj('colors/volkan-clean-palette.json');
 const arklink = rj('colors/arklink-palette.json');
+const abu = rj('colors/abu-gradients.json');
+const yass = rj('colors/yassine-gradient-palettes.json');
+const dami = rj('colors/damini-font-color-pairs.json');
 const typo = rj('typography/fonts.json');
 const sem = rj('design-tokens/semantic.json');
-const recipes = rj('animations/recipes.json').recipes;
+const recipes = [...rj('animations/recipes.json').recipes.map(r => ({ ...r, dir: 'animations', idp: 'anim' })), ...(exists('effects/effects.json') ? rj('effects/effects.json').recipes.map(r => ({ ...r, dir: 'effects', idp: 'fx' })) : [])];
 const comps = rj('ui-components/components.json').components;
 const external = rj('integrations/external.json').entries;
 const pubs = rj('sources/publications.json');
@@ -31,7 +34,10 @@ function expandRamp(ramp, steps) {
 const palettes = {
   generated_by: 'tools/build.mjs', note: 'Derived from colors/*.json. RGB/HSL/OKLCH are COMPUTED; see each palette file for provenance.',
   volkan: Object.fromEntries(volkan.ramps.map(r => [r.token, { name: r.name, role: r.role, base: r.base, steps: expandRamp(r, volkan.steps) }])),
-  arklink: Object.fromEntries(arklink.ramps.map(r => [r.token, { name: r.name, role: r.role, steps: expandRamp(r, arklink.steps) }]))
+  arklink: Object.fromEntries(arklink.ramps.map(r => [r.token, { name: r.name, role: r.role, steps: expandRamp(r, arklink.steps) }])),
+  yassine: Object.fromEntries(yass.ramps.map(r => [r.token, { name: r.name, role: r.mood, base: r.base, steps: expandRamp(r, yass.steps) }])),
+  damini: Object.fromEntries(dami.ramps.map(r => [r.token, { name: r.name, role: r.role, base: r.base, font: r.font, steps: expandRamp(r, dami.steps) }])),
+  gradients: Object.fromEntries(abu.gradients.map(g => [g.token, { name: g.name, css: `linear-gradient(${g.direction}, ${g.stops.map(x => '#' + x).join(', ')})`, stops: g.stops.map(x => '#' + x) }]))
 };
 wr('design-tokens/palettes.generated.json', JSON.stringify(palettes, null, 2) + '\n');
 
@@ -46,6 +52,9 @@ for (const r of arklink.ramps) r.hex.forEach((h, i) => lines.push(`  --ark-${r.t
 const F = id => typo.fonts.find(f => f.id === id);
 const stack = f => `"${f.family}",${f.generic === 'serif' ? 'Georgia,serif' : f.generic === 'monospace' ? 'ui-monospace,Menlo,monospace' : 'system-ui,-apple-system,"Segoe UI",sans-serif'}`;
 lines.push(`  --font-display:${stack(F(sem.fonts.display))};`, `  --font-body:${stack(F(sem.fonts.body))};`, `  --font-mono:${stack(F(sem.fonts.mono))};`);
+for (const r of yass.ramps) r.hex.forEach((h, i) => lines.push(`  --yg-${r.token}-${yass.steps[i]}:#${h};`));
+for (const r of dami.ramps) r.hex.forEach((h, i) => lines.push(`  --dm-${r.token}-${dami.steps[i]}:#${h};`));
+for (const g of abu.gradients) lines.push(`  --grad-${g.token}:linear-gradient(${g.direction},${g.stops.map(x => '#' + x).join(',')});`);
 for (const [k, v] of Object.entries(sem.radius)) lines.push(`  --radius-${k}:${v};`);
 sem.space.forEach((v, i) => lines.push(`  --space-${i}:${v}px;`));
 for (const [k, v] of Object.entries(sem.motion)) lines.push(`  --${k}:${v};`);
@@ -78,6 +87,7 @@ wr('design-tokens/tailwind.preset.cjs', `// GENERATED. Usage: module.exports = {
 
 /* ---------- registry ---------- */
 const E = [];
+const F2ID = Object.fromEntries(typo.fonts.map(f => [f.family, f.id]));
 const add = e => { if (E.some(x => x.id === e.id)) throw new Error('duplicate id ' + e.id); E.push(e); };
 const lic = (spdx, cls, commercial, notes = '') => ({ spdx, class: cls, commercial_use: commercial, notes });
 const postUrl = h => pubs.publications.find(p => p.author === '@' + h)?.url ?? null;
@@ -94,14 +104,46 @@ for (const f of typo.fonts) {
 }
 for (const p of typo.pairings) add({ id: p.id, name: p.name, type: 'font-pairing', category: 'typography', description: p.use, tags: ['pairing', 'typography'], author: 'library (original combination)', source: {}, files: ['typography/fonts.json'], dependencies: [p.display, p.body, p.mono], install: 'see dependencies', usage: `display=${p.display}, body=${p.body}, mono=${p.mono}`, license: lic('see dependencies', 'mixed', true), pricing: 'free', cost_class: 'light', mobile_ok: true, status: 'ready', origin: 'original-implementation', verification: 'curated' });
 
+const PACKFREE = { pricing: 'free', cost_class: 'light', mobile_ok: true, status: 'ready', origin: 'transcribed-from-image', verification: 'pixel-cross-checked' };
+const LIC_COLOR = lic('unspecified', 'unspecified', null, 'No license stated by the author. Color values are facts shown in a public post; keep attribution and treat as inspiration.');
+add({ id: 'palette.abu-gradients', name: abu.name, type: 'color-palette', category: 'colors', description: '10 named vertical gradients with 5 HEX stops each (Ember Glow, Coral Dusk, Mint Breeze, Ocean Glass, Golden Hour, Lilac Haze, Midnight Bloom, Rose Quartz, Forest Mist, Aurora Night).', tags: ['palette', 'gradient', 'colors', 'hex', 'backgrounds'], author: abu.author, source: { post: abu.source_post }, files: ['colors/abu-gradients.json', 'design-tokens/tokens.css'], dependencies: [], install: 'tokens.css', usage: 'background: var(--grad-ember-glow)', license: LIC_COLOR, ...PACKFREE, applications: ['Hero backgrounds', 'Cards and banners', 'Section dividers'] });
+for (const g of abu.gradients) add({ id: `gradient.abu.${g.token}`, name: `${g.name} (gradient)`, type: 'gradient', category: 'colors', description: `Vertical gradient ${g.stops.map(x => '#' + x).join(' → ')}.`, tags: ['gradient', 'colors', g.token], author: abu.author, source: { post: abu.source_post }, files: ['colors/abu-gradients.json'], dependencies: [], install: 'tokens.css', usage: `background: var(--grad-${g.token})`, license: LIC_COLOR, ...PACKFREE, parent: 'palette.abu-gradients' });
+add({ id: 'palette.yassine-gradients', name: yass.name, type: 'color-palette', category: 'colors', description: '11 multi-hue ramps (50-900) designed around mesh-gradient backgrounds: Aurora Blend, Mint Breeze, Ocean Depths, Coral Velvet, Serene Mist, Earthy Olive, Sunset Drift, Ivory Taupe, Arctic Bloom, Terracotta Dusk, Forest Glow.', tags: ['palette', 'gradient', 'mesh', 'colors', 'ramps'], author: yass.author, source: { post: yass.source_post }, files: ['colors/yassine-gradient-palettes.json', 'design-tokens/tokens.css'], dependencies: [], install: 'tokens.css', usage: 'var(--yg-coral-velvet-400); for the mesh effect see fx.mesh-gradient', license: LIC_COLOR, ...PACKFREE, applications: ['Soft hero backgrounds', 'Brand moods (warm, calm, cool, organic…)'] });
+for (const r of yass.ramps) add({ id: `color.yassine.${r.token}`, name: `${r.name} (${r.mood}) ramp`, type: 'color-ramp', category: 'colors', description: `${r.name} ramp, mood ${r.mood}, base ${r.base} = #${r.hex[yass.steps.indexOf(r.base)]}.${r.multi_hue ? ' Multi-hue: not monotonic in lightness by design.' : ''}`, tags: ['color', 'gradient', r.token, r.mood], author: yass.author, source: { post: yass.source_post }, files: ['colors/yassine-gradient-palettes.json'], dependencies: [], install: 'tokens.css', usage: `var(--yg-${r.token}-${r.base})`, license: LIC_COLOR, ...PACKFREE, parent: 'palette.yassine-gradients' });
+const TW = { 'glacier-sky': 'sky', 'sea-glass': 'teal', 'blue-hour': 'indigo', 'obsidian-slate': 'slate' };
+add({ id: 'palette.damini-font-color', name: dami.name, type: 'color-palette', category: 'colors', description: 'Nine cards pairing a Google font with a color ramp: Electric Violet/Geist, Bubblegum Pink/Satoshi, Soft Peach/Plus Jakarta Sans, Warm Alabaster/Instrument Serif, Cobalt Indigo/Inter, Glacier Sky/Space Grotesk, Sea Glass/Outfit, Blue Hour/Sora, Obsidian Slate/Manrope.', tags: ['palette', 'font-pairing', 'colors', 'ramps'], author: dami.author, source: { post: dami.source_post }, files: ['colors/damini-font-color-pairs.json', 'design-tokens/tokens.css'], dependencies: dami.ramps.map(r => F2ID[r.font]).filter((v, i, a) => v && a.indexOf(v) === i), install: 'tokens.css', usage: 'var(--dm-sea-glass-500) with font-family "Outfit"', license: LIC_COLOR, ...PACKFREE, notes: 'Glacier Sky, Sea Glass, Blue Hour and Obsidian Slate equal the Tailwind CSS default sky/teal/indigo/slate ramps (steps 50-900, verified against tailwindcss 3.4.19); Cobalt Indigo equals Volkan Indigo (color.volkan.indigo). Prefer those canonical sources to avoid duplicates. Card 08 of 10 is not in the post.', applications: ['Pairing a font with a matching brand color'] });
+for (const r of dami.ramps) add({ id: `color.damini.${r.token}`, name: `${r.name} · ${r.font}`, type: 'color-ramp', category: 'colors', description: `${r.name} (${r.role}) ramp paired with ${r.font} (${r.font_tags}); base ${r.base} = #${r.hex[dami.steps.indexOf(r.base)]}.${TW[r.token] ? ` Identical to Tailwind CSS default "${TW[r.token]}".` : ''}${r.token === 'cobalt-indigo' ? ' Identical to Volkan Indigo.' : ''}`, tags: ['color', 'font-pairing', r.token, r.role, ...(TW[r.token] ? ['tailwind-equivalent'] : [])], author: dami.author, source: { post: dami.source_post }, files: ['colors/damini-font-color-pairs.json'], dependencies: F2ID[r.font] ? [F2ID[r.font]] : [], install: 'tokens.css', usage: `var(--dm-${r.token}-${r.base})`, license: LIC_COLOR, ...PACKFREE, parent: 'palette.damini-font-color', equivalent_to: r.token === 'cobalt-indigo' ? ['color.volkan.indigo'] : undefined });
+
 for (const r of recipes) {
-  const dir = `animations/${r.folder}`; const files = ['recipe.css', 'recipe.js', 'demo.html'].filter(f => exists(`${dir}/${f}`)).map(f => `${dir}/${f}`);
-  add({ id: `anim.${r.folder}`, name: r.name, type: 'animation', category: 'animations', description: r.description, tags: ['animation', 'css', 'microinteraction', ...r.tags], author: 'library (original)', source: { inspired_by: r.inspired_by, post: postUrl('Jakubantalik') }, files, dependencies: [], install: `copy ${dir}/recipe.css (+ recipe.js if present) into your project`, usage: 'Add the markup from demo.html; css uses var() with fallbacks so it works without tokens.css.', license: lic('MIT', 'open-source', true, OWN), pricing: 'free', cost_class: r.cost, mobile_ok: true, reduced_motion: true, status: 'ready', origin: 'original-implementation', verification: 'tested-in-chromium', applications: r.apps, alternative_to: r.alternative_to });
+  const dir = `${r.dir}/${r.folder}`; const files = ['recipe.css', 'recipe.js', 'demo.html'].filter(f => exists(`${dir}/${f}`)).map(f => `${dir}/${f}`);
+  add({ id: `${r.idp}.${r.folder}`, name: r.name, type: r.idp === 'fx' ? 'effect' : 'animation', category: r.dir, description: r.description, tags: [r.idp === 'fx' ? 'effect' : 'animation', 'css', ...(r.idp === 'fx' ? [] : ['microinteraction']), ...r.tags], author: 'library (original)', source: { inspired_by: r.inspired_by, post: postUrl(r.post_handle || 'Jakubantalik') }, files, dependencies: [], install: `copy ${dir}/recipe.css (+ recipe.js if present) into your project`, usage: 'Add the markup from demo.html; css uses var() with fallbacks so it works without tokens.css.', license: lic('MIT', 'open-source', true, OWN), pricing: 'free', cost_class: r.cost, mobile_ok: true, reduced_motion: true, status: 'ready', origin: 'original-implementation', verification: 'tested-in-chromium', applications: r.apps, alternative_to: r.alternative_to });
 }
 for (const c of comps) add({ id: `ui.${c.folder}`, name: c.name, type: 'ui-component', category: 'ui-components', description: c.description, tags: ['component', ...c.tags], author: 'library (original)', source: {}, files: ['component.css', 'component.js', 'demo.html'].map(f => `ui-components/${c.folder}/${f}`), dependencies: [], install: 'import { ... } from "./component.js" + link component.css', usage: 'See demo.html', license: lic('MIT', 'open-source', true, OWN), pricing: 'free', cost_class: c.cost, mobile_ok: true, reduced_motion: true, status: 'ready', origin: 'original-implementation', verification: 'tested-in-chromium', applications: c.apps });
 
 add({ id: 'system.clean-product', name: 'Clean Product design system (tokens)', type: 'design-system', category: 'systems', description: 'Library-authored token system: Volkan palette as semantic light/dark roles + Instrument Serif/Inter/JetBrains Mono + radius, spacing, motion and shadow scales. WCAG-checked role pairs.', tags: ['design-system', 'tokens', 'light-dark', 'landing-page', 'saas'], author: 'library (original combination)', source: {}, files: ['design-tokens/tokens.css', 'design-tokens/fonts.css', 'design-tokens/tokens.json', 'design-tokens/tailwind.preset.cjs'], dependencies: ['palette.volkan-clean', 'font.instrument-serif', 'font.inter', 'font.jetbrains-mono'], install: 'link tokens.css (+ fonts.css)', usage: '<html data-theme="light|dark"> or follow prefers-color-scheme', license: lic('MIT (combination) + see dependencies', 'mixed', true), pricing: 'free', cost_class: 'light', mobile_ok: true, status: 'ready', origin: 'original-implementation', verification: 'contrast-tested', applications: ['Professional landing page', 'SaaS dashboard', 'Redesign baseline'] });
 for (const e of external) add({ source: {}, dependencies: [], files: [], ...e });
+
+
+/* ---------- i18n (pt) : hand translations in i18n/pt.json + templates for generated entries ---------- */
+const PT = rj('i18n/pt.json');
+const ROLE_PT = { canvas: 'tela/fundo', surface: 'superfície', muted: 'apagado', ink: 'tinta (texto)', primary: 'primária', info: 'informação', accent: 'destaque', warning: 'alerta', success: 'sucesso', danger: 'perigo', secondary: 'secundária', 'cool royal': 'azul real frio', cyan: 'ciano', teal: 'verde-azulado', periwinkle: 'pervinca', neutral: 'neutro' };
+const MOOD_PT = { soft: 'suave', fresh: 'fresco', deep: 'profundo', warm: 'quente', calm: 'calmo', organic: 'orgânico', moody: 'melancólico', neutral: 'neutro', cool: 'frio', rich: 'rico', lush: 'exuberante' };
+const NPM_NOTE = /^npm (\S+)@(\S+) \(([\d-]+)\); license ([^;]+); (\d+) direct deps; ~(\d+) KB unpacked; ([\d,]+) downloads\/week \(checked ([\d-]+)\)\.\s*/;
+function ptFor(e) {
+  const hand = PT.entries[e.id]; let o = null;
+  if (hand) { o = { ...hand }; if (!o.applications) delete o.applications; }
+  else if (e.id.startsWith('color.volkan.')) { const r = volkan.ramps.find(x => `color.volkan.${x.token}` === e.id); o = { description: `Rampa ${r.name}, base ${r.base} = #${r.hex[volkan.steps.indexOf(r.base)]}. Papel: ${ROLE_PT[r.role] || r.role}.` }; }
+  else if (e.id.startsWith('color.yassine.')) { const r = yass.ramps.find(x => `color.yassine.${x.token}` === e.id); o = { description: `Rampa ${r.name}, clima ${MOOD_PT[r.mood] || r.mood}, base ${r.base} = #${r.hex[yass.steps.indexOf(r.base)]}.${r.multi_hue ? ' Multi-matiz: não monotônica em luminosidade, por design.' : ''}` }; }
+  else if (e.id.startsWith('color.damini.')) { const r = dami.ramps.find(x => `color.damini.${x.token}` === e.id); o = { description: `Rampa ${r.name} (${ROLE_PT[r.role] || r.role}) combinada com ${r.font} (${r.font_tags}); base ${r.base} = #${r.hex[dami.steps.indexOf(r.base)]}.${TW[r.token] ? ` Idêntica à rampa padrão "${TW[r.token]}" do Tailwind CSS.` : ''}${r.token === 'cobalt-indigo' ? ' Idêntica à Indigo do Volkan.' : ''}` }; }
+  else if (e.id.startsWith('gradient.abu.')) { const g = abu.gradients.find(x => `gradient.abu.${x.token}` === e.id); o = { description: `Gradiente vertical ${g.stops.map(x => '#' + x).join(' → ')}.` }; }
+  else if (e.type === 'font') { const f = typo.fonts.find(x => x.id === e.id); const role = PT.font_roles[f.id]; o = { description: `Fonte ${f.classification}${f.brand ? `, exibida como fonte da marca ${f.brand}` : ''}. ${role.charAt(0).toUpperCase() + role.slice(1)}.`, applications: [role] }; if (f.note) o.license_notes = 'ITF Free Font License: gratuita para uso pessoal e comercial, mas as fontes não podem ser redistribuídas isoladamente. NÃO inclua os arquivos nesta biblioteca; use o link do Fontshare.'; else if (!f.free) o.license_notes = 'Sem licença para uso por esta biblioteca.'; }
+  else if (e.type === 'font-pairing') o = { description: PT.pairing_use[e.id] };
+  if (!o) return null;
+  if (e.notes && NPM_NOTE.test(e.notes)) { const m = NPM_NOTE.exec(e.notes); const extra = PT.note_extras[e.id] || ''; o.notes = `npm ${m[1]}@${m[2]} (${m[3]}); licença ${m[4]}; ${m[5]} dependências diretas; ~${m[6]} KB descompactado; ${m[7]} downloads/semana (conferido em ${m[8]}). ${extra}`.trim(); }
+  if (e.license?.notes && e.origin === 'original-implementation' && !o.license_notes) o.license_notes = 'Implementação original desta biblioteca (MIT, veja licenses/LICENSES.md)';
+  return o;
+}
+for (const e of E) { const pt = ptFor(e); if (pt) e.i18n = { pt }; }
 
 /* ---------- stats + write registry ---------- */
 const byType = {}; for (const e of E) byType[e.type] = (byType[e.type] || 0) + 1;
@@ -110,8 +152,17 @@ wr('registry.json', JSON.stringify(registry, null, 2) + '\n');
 
 /* ---------- catalog data ---------- */
 const rec = {};
-for (const r of recipes) { const d = `animations/${r.folder}/`; rec[`anim.${r.folder}`] = { css: rd(d + 'recipe.css'), js: exists(d + 'recipe.js') ? rd(d + 'recipe.js') : '', html: rd(d + 'demo.html') }; }
+for (const r of recipes) { const d = `${r.dir}/${r.folder}/`; rec[`${r.idp}.${r.folder}`] = { css: rd(d + 'recipe.css'), js: exists(d + 'recipe.js') ? rd(d + 'recipe.js') : '', html: rd(d + 'demo.html') }; }
 const compSrc = {}; for (const c of comps) { const d = `ui-components/${c.folder}/`; compSrc[`ui.${c.folder}`] = { css: rd(d + 'component.css'), js: rd(d + 'component.js'), html: rd(d + 'demo.html') }; }
-const data = { registry, palettes, fonts: typo.fonts, pairings: typo.pairings, recipes: rec, components: compSrc, tokensCss: rd('design-tokens/tokens.css'), publications: pubs.publications };
-wr('catalog/data.js', 'window.LIBRARY=' + JSON.stringify(data) + ';\n');
+// Catalog payload is split so the first paint loads only what the grid needs (low-end devices):
+//   data.js        list-level fields + palettes + fonts      (always)
+//   data-detail.js full entries + demo sources + tokens css  (first time a detail drawer opens)
+//   data-pt.js     Portuguese texts                          (only when the PT language is active)
+const LIST_KEYS = ['id', 'name', 'type', 'category', 'description', 'tags', 'author', 'status', 'cost_class', 'pricing', 'applications', 'origin', 'mobile_ok'];
+const listRes = E.map(e => { const o = {}; for (const k of LIST_KEYS) if (e[k] !== undefined) o[k] = e[k]; o.license = { spdx: e.license?.spdx, class: e.license?.class, commercial_use: e.license?.commercial_use }; if (e.source?.brand) o.source = { brand: e.source.brand }; return o; });
+const ptMap = Object.fromEntries(E.filter(e => e.i18n?.pt).map(e => [e.id, e.i18n.pt]));
+const detailRes = E.map(({ i18n, ...rest }) => rest);
+wr('catalog/data.js', 'window.LIBRARY=' + JSON.stringify({ total: E.length, list: listRes, palettes, fonts: typo.fonts, pairings: typo.pairings }) + ';\n');
+wr('catalog/data-detail.js', 'window.LIBRARY_DETAIL=' + JSON.stringify({ registry: { ...registry, resources: detailRes }, recipes: rec, components: compSrc, tokensCss: rd('design-tokens/tokens.css') }) + ';\n');
+wr('catalog/data-pt.js', 'window.LIBRARY_PT=' + JSON.stringify(ptMap) + ';\n');
 console.log(`build ok: ${E.length} registry entries`, byType);

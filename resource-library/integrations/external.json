@@ -1146,7 +1146,7 @@
    "applications": [
     "Performance/a11y/SEO audits in CI or CLI"
    ],
-   "notes": "npm lighthouse@13.6.0 (2026-10-27); license Apache-2.0; 22 direct deps; ~18897 KB unpacked; 7,625,467 downloads/week (checked 2026-12-01). EXECUTED on this library's catalog (mobile: perf 96, a11y 98, best-practices 96, SEO 100; after fixes see REPORT). Dev tool, never shipped to users.",
+   "notes": "npm lighthouse@13.6.0 (2026-10-27); license Apache-2.0; 22 direct deps; ~18897 KB unpacked; 7,625,467 downloads/week (checked 2026-12-01). EXECUTED on this library's catalog (final mobile: perf 96, a11y 100, best-practices 100, SEO 100 after fixes; first pass 96/98/96/100; see REPORT). Dev tool, never shipped to users.",
    "meta": {
     "npm": "lighthouse",
     "version": "13.6.0",
@@ -1361,7 +1361,10 @@
    "source": {
     "post": "https://x.com/neropursue/status/2127675648852291600",
     "site": "https://www.affectui.com",
-    "repo": "https://github.com/flohoeller/affectui"
+    "repo": "https://github.com/flohoeller/affectui",
+    "also_cited_in": [
+     "https://x.com/maxinspo/status/2127685286314275245"
+    ]
    },
    "install": null,
    "usage": null,
@@ -1670,6 +1673,1140 @@
    "applications": [
     "Hero 3D scenes"
    ]
+  },
+  {
+   "id": "lib.gsap",
+   "name": "GSAP",
+   "type": "library",
+   "category": "integrations",
+   "description": "Professional JavaScript animation toolset: timelines, easing, ScrollTrigger and more. Whole toolset is free under the GSAP 'no charge' license.",
+   "tags": [
+    "library",
+    "animation",
+    "timeline",
+    "scroll",
+    "npm"
+   ],
+   "author": "GreenSock",
+   "source": {
+    "post": "https://x.com/Y0urDumble/status/2127464717589397954",
+    "site": "https://gsap.com",
+    "repo": "https://github.com/greensock/GSAP"
+   },
+   "install": "npm install gsap",
+   "usage": "See gsap.com/docs",
+   "license": {
+    "spdx": "Standard 'no charge' license (custom)",
+    "class": "free-with-conditions",
+    "commercial_use": true,
+    "notes": "Free in commercial and non-commercial projects AS LONG AS END USERS ARE NOT CHARGED a fee to use/access your product; if they are, a paid 'Business' Club GSAP membership is required. Not allowed in tools that let users build visual animations without code that compete with Webflow's visual animation builder. Read https://gsap.com/standard-license (checked 2026-12-01). npm 3.15.1."
+   },
+   "pricing": "freemium",
+   "cost_class": "light",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-license-page",
+   "applications": [
+    "Complex timelines, scroll animation"
+   ],
+   "cost_basis": "estimate (role/hardware needs); measure in the target project"
+  },
+  {
+   "id": "lib.motion",
+   "name": "Motion (ex Framer Motion)",
+   "type": "library",
+   "category": "integrations",
+   "description": "Animation library for React, JavaScript and Vue: springs, gestures, layout animations, tiny footprint.",
+   "tags": [
+    "library",
+    "animation",
+    "spring",
+    "react",
+    "npm"
+   ],
+   "author": "Matt Perry / Motion",
+   "source": {
+    "post": "https://x.com/Y0urDumble/status/2127464717589397954",
+    "site": "https://motion.dev",
+    "repo": "https://github.com/motiondivision/motion"
+   },
+   "install": "npm install motion",
+   "usage": "See motion.dev/docs",
+   "license": {
+    "spdx": "MIT",
+    "class": "open-source",
+    "commercial_use": true,
+    "notes": "MIT (repo + npm 14.14.0, 2 deps; checked 2026-12-01)."
+   },
+   "pricing": "free",
+   "cost_class": "light",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-from-repo",
+   "applications": [
+    "Spring and layout animation in React"
+   ],
+   "cost_basis": "estimate (role/hardware needs); measure in the target project"
+  },
+  {
+   "id": "lib.remotion",
+   "name": "Remotion",
+   "type": "library",
+   "category": "integrations",
+   "description": "Write video in React and render to MP4 programmatically; Studio for preview.",
+   "tags": [
+    "library",
+    "video",
+    "react",
+    "render",
+    "npm"
+   ],
+   "author": "Remotion",
+   "source": {
+    "post": "https://x.com/Y0urDumble/status/2127464717589397954",
+    "site": "https://www.remotion.dev",
+    "repo": "https://github.com/remotion-dev/remotion"
+   },
+   "install": "npm create video@latest   # scaffolds a project; review before running",
+   "usage": "Skill available in this environment for Remotion best practices",
+   "license": {
+    "spdx": "Remotion License (custom)",
+    "class": "free+paid",
+    "commercial_use": null,
+    "notes": "Free (even commercial) for individuals, for-profit organizations with up to 3 employees, non-profits and evaluation; a paid company license is required for larger for-profit organizations. You may not copy/modify Remotion to sell your own derivative. npm 4.0.548 ('SEE LICENSE IN LICENSE.md'). LICENSE says it will change slightly in Remotion 5.0."
+   },
+   "pricing": "freemium",
+   "cost_class": "heavy",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-license-file",
+   "applications": [
+    "Programmatic videos, captions, social clips"
+   ],
+   "cost_basis": "estimate (role/hardware needs); measure in the target project",
+   "notes": "Rendering needs Chromium + ffmpeg; heavy on CPU."
+  },
+  {
+   "id": "lib.lottie-web",
+   "name": "Lottie (lottie-web)",
+   "type": "library",
+   "category": "integrations",
+   "description": "Render After Effects animations exported as small JSON files in the browser (SVG/canvas).",
+   "tags": [
+    "library",
+    "animation",
+    "after-effects",
+    "svg",
+    "npm"
+   ],
+   "author": "Airbnb / Bodymovin",
+   "source": {
+    "post": "https://x.com/Y0urDumble/status/2127464717589397954",
+    "repo": "https://github.com/airbnb/lottie-web"
+   },
+   "install": "npm install lottie-web",
+   "usage": "See repo README",
+   "license": {
+    "spdx": "MIT",
+    "class": "open-source",
+    "commercial_use": true,
+    "notes": "MIT (repo + npm 5.13.0)."
+   },
+   "pricing": "free",
+   "cost_class": "moderate",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-from-repo",
+   "applications": [
+    "Micro-animations designed in After Effects"
+   ],
+   "cost_basis": "estimate (role/hardware needs); measure in the target project"
+  },
+  {
+   "id": "lib.three",
+   "name": "three.js",
+   "type": "library",
+   "category": "integrations",
+   "description": "3D library for the browser (WebGL/WebGPU).",
+   "tags": [
+    "library",
+    "3d",
+    "webgl",
+    "npm"
+   ],
+   "author": "mrdoob & contributors",
+   "source": {
+    "post": "https://x.com/Y0urDumble/status/2127464717589397954",
+    "site": "https://threejs.org",
+    "repo": "https://github.com/mrdoob/three.js"
+   },
+   "install": "npm install three",
+   "usage": "See threejs.org/docs",
+   "license": {
+    "spdx": "MIT",
+    "class": "open-source",
+    "commercial_use": true,
+    "notes": "MIT (repo + npm 0.187.0, 0 deps)."
+   },
+   "pricing": "free",
+   "cost_class": "heavy",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-from-repo",
+   "applications": [
+    "3D scenes, product viewers"
+   ],
+   "cost_basis": "estimate (role/hardware needs); measure in the target project",
+   "notes": "GPU-bound; provide poster/fallback for low-end devices. Fills the 3d-models area as a runtime reference; no models were collected."
+  },
+  {
+   "id": "tool.blender-mcp",
+   "name": "Blender MCP",
+   "type": "tool",
+   "category": "integrations",
+   "description": "MCP server + Blender add-on that lets an AI agent drive Blender (scene control, assets, AI 3D generation).",
+   "tags": [
+    "mcp",
+    "blender",
+    "3d",
+    "agent",
+    "python"
+   ],
+   "author": "ahujasid",
+   "source": {
+    "post": "https://x.com/Y0urDumble/status/2127464717589397954",
+    "site": "https://www.mcp-for-blender.com",
+    "repo": "https://github.com/ahujasid/blender-mcp"
+   },
+   "install": "See README (Blender add-on + MCP server). Review the add-on before enabling it",
+   "usage": "Used through an MCP-capable agent",
+   "license": {
+    "spdx": "GPL-3.0",
+    "class": "open-source",
+    "commercial_use": true,
+    "notes": "GPL-3.0 (copyleft: derivative works must be GPL). SECURITY: the execute_blender_code tool runs ARBITRARY PYTHON inside your Blender (README warning: save your work first, use with caution). Integrations call third-party services (Poly Haven, Sketchfab, Meshy, Tripo, Hyper3D, Hunyuan3D…) and a 'Premium' paid tier exists. Telemetry control section present in README."
+   },
+   "pricing": "freemium",
+   "cost_class": "heavy",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-from-repo",
+   "applications": [
+    "Agent-assisted 3D scene building"
+   ],
+   "cost_basis": "estimate (role/hardware needs); measure in the target project",
+   "notes": "Do not enable on a machine with sensitive files without sandboxing."
+  },
+  {
+   "id": "tool.scenario-blender",
+   "name": "Scenario for Blender (scenario-labs)",
+   "type": "tool",
+   "category": "integrations",
+   "description": "Experimental Blender extension that brings Scenario image/video/3D/PBR/audio generation into Blender with a local MCP server; the post presents it as a '3D team' of 8 agent roles.",
+   "tags": [
+    "blender",
+    "3d",
+    "agent",
+    "mcp",
+    "generative"
+   ],
+   "author": "scenario-labs",
+   "source": {
+    "post": "https://x.com/monokern/status/2127451414196531219",
+    "site": "https://www.scenario.com",
+    "repo": "https://github.com/scenario-labs/blender-plugin"
+   },
+   "install": "Install from the official Blender extension repository (see README)",
+   "usage": "Requires Blender 5.0+, a Scenario account/API key and 'Allow Online Access'",
+   "license": {
+    "spdx": "GPL-3.0-or-later",
+    "class": "open-source",
+    "commercial_use": true,
+    "notes": "Plugin is GPL-3.0-or-later (pinned SDK wheels also GPL). The service is NOT free: generations consume Scenario Creative Units (CU); connected agents can request paid work. Arbitrary Python execution is a separate opt-in permission, disabled by default (README). Marked 'Experimental'."
+   },
+   "pricing": "freemium",
+   "cost_class": "heavy",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-from-repo",
+   "applications": [
+    "Concept-to-3D pipelines"
+   ],
+   "cost_basis": "estimate (role/hardware needs); measure in the target project",
+   "notes": "The 8 role folders shown in the post (/scenario-plugin tree) were NOT individually verified in this run."
+  },
+  {
+   "id": "model.hunyuan3d-2",
+   "name": "Hunyuan3D-2",
+   "type": "ai-model",
+   "category": "integrations",
+   "description": "Image-to-textured-3D-model generation (Tencent).",
+   "tags": [
+    "ai-model",
+    "3d",
+    "image-to-3d",
+    "gpu"
+   ],
+   "author": "Tencent Hunyuan",
+   "source": {
+    "post": "https://x.com/Y0urDumble/status/2127464717589397954",
+    "repo": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2"
+   },
+   "install": "See README (Python, GPU)",
+   "usage": null,
+   "license": {
+    "spdx": "Tencent Hunyuan 3D 2.0 Community License",
+    "class": "restricted",
+    "commercial_use": null,
+    "notes": "NOT open source. The agreement DOES NOT APPLY in the EU, UK and South Korea (territory limited); services with more than 1 million monthly active users need a separate license from Tencent; an Acceptable Use Policy applies. Read the LICENSE before any commercial use."
+   },
+   "pricing": "free",
+   "cost_class": "heavy",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-license-file",
+   "applications": [
+    "Prototype 3D assets (check territory)"
+   ],
+   "cost_basis": "estimate (role/hardware needs); measure in the target project"
+  },
+  {
+   "id": "model.trellis",
+   "name": "TRELLIS",
+   "type": "ai-model",
+   "category": "integrations",
+   "description": "Text/image to 3D assets (Microsoft).",
+   "tags": [
+    "ai-model",
+    "3d",
+    "gpu"
+   ],
+   "author": "Microsoft",
+   "source": {
+    "post": "https://x.com/Y0urDumble/status/2127464717589397954",
+    "repo": "https://github.com/microsoft/TRELLIS"
+   },
+   "install": "See README (Python, GPU)",
+   "usage": null,
+   "license": {
+    "spdx": "MIT",
+    "class": "open-source",
+    "commercial_use": true,
+    "notes": "Repo LICENSE is MIT; check the README license section for model-weight terms before commercial use."
+   },
+   "pricing": "free",
+   "cost_class": "heavy",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-from-repo",
+   "applications": [
+    "3D asset generation"
+   ],
+   "cost_basis": "estimate (role/hardware needs); measure in the target project"
+  },
+  {
+   "id": "tool.comfyui",
+   "name": "ComfyUI",
+   "type": "tool",
+   "category": "integrations",
+   "description": "Node-based UI for building image/video generation pipelines.",
+   "tags": [
+    "ai",
+    "image-generation",
+    "workflow",
+    "gpu"
+   ],
+   "author": "comfyanonymous",
+   "source": {
+    "post": "https://x.com/Y0urDumble/status/2127464717589397954",
+    "site": "https://www.comfy.org",
+    "repo": "https://github.com/comfyanonymous/ComfyUI"
+   },
+   "install": "See README (Python; GPU recommended)",
+   "usage": null,
+   "license": {
+    "spdx": "GPL-3.0",
+    "class": "open-source",
+    "commercial_use": true,
+    "notes": "GPL-3.0 copyleft; custom nodes are third-party code - review before installing."
+   },
+   "pricing": "free",
+   "cost_class": "heavy",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-from-repo",
+   "applications": [
+    "Local image/video generation pipelines"
+   ],
+   "cost_basis": "estimate (role/hardware needs); measure in the target project"
+  },
+  {
+   "id": "model.flux",
+   "name": "FLUX (black-forest-labs)",
+   "type": "ai-model",
+   "category": "integrations",
+   "description": "Open image model family with sharp text rendering.",
+   "tags": [
+    "ai-model",
+    "image-generation",
+    "gpu"
+   ],
+   "author": "Black Forest Labs",
+   "source": {
+    "post": "https://x.com/Y0urDumble/status/2127464717589397954",
+    "site": "https://bfl.ai",
+    "repo": "https://github.com/black-forest-labs/flux"
+   },
+   "install": "See README",
+   "usage": null,
+   "license": {
+    "spdx": "Apache-2.0 (code) + per-model licenses",
+    "class": "mixed",
+    "commercial_use": null,
+    "notes": "Repo code is Apache-2.0. Model weights differ: FLUX.1 [schnell] is Apache-2.0; FLUX.1 [dev] (and some others) are under the FLUX.1-dev NON-COMMERCIAL license. Check the model table in the README for the exact variant before commercial use."
+   },
+   "pricing": "free",
+   "cost_class": "heavy",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-license-file",
+   "applications": [
+    "Image generation (schnell for commercial)"
+   ],
+   "cost_basis": "estimate (role/hardware needs); measure in the target project"
+  },
+  {
+   "id": "model.wan21",
+   "name": "Wan 2.1",
+   "type": "ai-model",
+   "category": "integrations",
+   "description": "Open video-generation models (Alibaba).",
+   "tags": [
+    "ai-model",
+    "video-generation",
+    "gpu"
+   ],
+   "author": "Wan-Video",
+   "source": {
+    "post": "https://x.com/Y0urDumble/status/2127464717589397954",
+    "repo": "https://github.com/Wan-Video/Wan2.1"
+   },
+   "install": "See README",
+   "usage": null,
+   "license": {
+    "spdx": "Apache-2.0",
+    "class": "open-source",
+    "commercial_use": true,
+    "notes": "README: models licensed under Apache 2.0; no rights claimed over generated content; usage must not violate law or harm others."
+   },
+   "pricing": "free",
+   "cost_class": "heavy",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-from-repo",
+   "applications": [
+    "Local video generation"
+   ],
+   "cost_basis": "estimate (role/hardware needs); measure in the target project"
+  },
+  {
+   "id": "model.framepack",
+   "name": "FramePack",
+   "type": "ai-model",
+   "category": "integrations",
+   "description": "Long AI video generation designed for low VRAM (the post claims a 6 GB GPU).",
+   "tags": [
+    "ai-model",
+    "video-generation",
+    "gpu"
+   ],
+   "author": "lllyasviel",
+   "source": {
+    "post": "https://x.com/Y0urDumble/status/2127464717589397954",
+    "repo": "https://github.com/lllyasviel/FramePack"
+   },
+   "install": "See README",
+   "usage": null,
+   "license": {
+    "spdx": "Apache-2.0",
+    "class": "open-source",
+    "commercial_use": true,
+    "notes": "Apache-2.0. The '6 GB GPU' hardware claim comes from the post and was not tested."
+   },
+   "pricing": "free",
+   "cost_class": "heavy",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-from-repo",
+   "applications": [
+    "Long video on consumer GPUs"
+   ],
+   "cost_basis": "estimate (role/hardware needs); measure in the target project"
+  },
+  {
+   "id": "model.sam2",
+   "name": "SAM 2 (Segment Anything 2)",
+   "type": "ai-model",
+   "category": "integrations",
+   "description": "Promptable segmentation for images and video (cut out any object frame by frame).",
+   "tags": [
+    "ai-model",
+    "segmentation",
+    "video",
+    "gpu"
+   ],
+   "author": "Meta FAIR",
+   "source": {
+    "post": "https://x.com/Y0urDumble/status/2127464717589397954",
+    "repo": "https://github.com/facebookresearch/sam2"
+   },
+   "install": "See README",
+   "usage": null,
+   "license": {
+    "spdx": "Apache-2.0",
+    "class": "open-source",
+    "commercial_use": true,
+    "notes": "Code, models and training code Apache-2.0 (README notes the Inter font used in the demo has its own license)."
+   },
+   "pricing": "free",
+   "cost_class": "heavy",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-from-repo",
+   "applications": [
+    "Rotoscoping, background removal in video"
+   ],
+   "cost_basis": "estimate (role/hardware needs); measure in the target project"
+  },
+  {
+   "id": "model.whisper",
+   "name": "Whisper",
+   "type": "ai-model",
+   "category": "integrations",
+   "description": "Speech recognition for automatic subtitles in many languages.",
+   "tags": [
+    "ai-model",
+    "speech-to-text",
+    "captions"
+   ],
+   "author": "OpenAI",
+   "source": {
+    "post": "https://x.com/Y0urDumble/status/2127464717589397954",
+    "repo": "https://github.com/openai/whisper"
+   },
+   "install": "pip install -U openai-whisper   # review first; needs ffmpeg",
+   "usage": null,
+   "license": {
+    "spdx": "MIT",
+    "class": "open-source",
+    "commercial_use": true,
+    "notes": "README: code and model weights are MIT."
+   },
+   "pricing": "free",
+   "cost_class": "heavy",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-from-repo",
+   "applications": [
+    "Subtitles and captions"
+   ],
+   "cost_basis": "estimate (role/hardware needs); measure in the target project"
+  },
+  {
+   "id": "tool.ffmpeg",
+   "name": "FFmpeg",
+   "type": "tool",
+   "category": "integrations",
+   "description": "Cut, convert and encode almost any audio/video format.",
+   "tags": [
+    "video",
+    "encoding",
+    "cli"
+   ],
+   "author": "FFmpeg",
+   "source": {
+    "post": "https://x.com/Y0urDumble/status/2127464717589397954",
+    "site": "https://ffmpeg.org",
+    "repo": "https://github.com/FFmpeg/FFmpeg"
+   },
+   "install": "Use your OS package manager (e.g. apt install ffmpeg, brew install ffmpeg)",
+   "usage": null,
+   "license": {
+    "spdx": "LGPL-2.1+ (some optional parts GPL)",
+    "class": "open-source",
+    "commercial_use": true,
+    "notes": "Mostly LGPL v2.1+; builds that enable GPL components become GPL. Codec patents may apply to commercial distribution - check before bundling."
+   },
+   "pricing": "free",
+   "cost_class": "moderate",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-from-repo",
+   "applications": [
+    "Video processing pipelines"
+   ],
+   "cost_basis": "estimate (role/hardware needs); measure in the target project"
+  },
+  {
+   "id": "tool.yt-dlp",
+   "name": "yt-dlp",
+   "type": "tool",
+   "category": "integrations",
+   "description": "Command-line downloader of audio/video from 1000+ sites.",
+   "tags": [
+    "video",
+    "download",
+    "cli"
+   ],
+   "author": "yt-dlp",
+   "source": {
+    "post": "https://x.com/Y0urDumble/status/2127464717589397954",
+    "repo": "https://github.com/yt-dlp/yt-dlp"
+   },
+   "install": "pip install yt-dlp   # or release binary (binaries bundle other projects' licenses)",
+   "usage": null,
+   "license": {
+    "spdx": "Unlicense",
+    "class": "open-source",
+    "commercial_use": true,
+    "notes": "Tool is public domain (Unlicense), BUT downloading content may violate the source site's terms or copyright. Use only on content you own or are licensed to use; the library does NOT recommend it for 'reference video' of others' work."
+   },
+   "pricing": "free",
+   "cost_class": "light",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-from-repo",
+   "applications": [
+    "Archiving your own/permitted media"
+   ],
+   "cost_basis": "estimate (role/hardware needs); measure in the target project"
+  },
+  {
+   "id": "tool.upscayl",
+   "name": "Upscayl",
+   "type": "tool",
+   "category": "integrations",
+   "description": "Free AI image upscaler (desktop app).",
+   "tags": [
+    "ai",
+    "upscale",
+    "images",
+    "desktop"
+   ],
+   "author": "Upscayl",
+   "source": {
+    "post": "https://x.com/Y0urDumble/status/2127464717589397954",
+    "site": "https://upscayl.org",
+    "repo": "https://github.com/upscayl/upscayl"
+   },
+   "install": "Download the desktop app from the official release page",
+   "usage": null,
+   "license": {
+    "spdx": "AGPL-3.0",
+    "class": "open-source",
+    "commercial_use": true,
+    "notes": "AGPL-3.0: strong copyleft including network use. Using the app to upscale your own images is fine; embedding its code in a service has obligations."
+   },
+   "pricing": "free",
+   "cost_class": "moderate",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-from-repo",
+   "applications": [
+    "Upscaling frames and stills"
+   ],
+   "cost_basis": "estimate (role/hardware needs); measure in the target project"
+  },
+  {
+   "id": "lib.drei",
+   "name": "drei (@react-three/drei)",
+   "type": "library",
+   "category": "integrations",
+   "description": "Ready-made helpers and abstractions for React Three Fiber.",
+   "tags": [
+    "library",
+    "3d",
+    "react",
+    "three",
+    "npm"
+   ],
+   "author": "pmndrs",
+   "source": {
+    "post": "https://x.com/maxinspo/status/2127685286314275245",
+    "site": "https://drei.docs.pmnd.rs",
+    "repo": "https://github.com/pmndrs/drei"
+   },
+   "install": "npm install @react-three/drei three @react-three/fiber",
+   "usage": "See drei.docs.pmnd.rs",
+   "license": {
+    "spdx": "MIT",
+    "class": "open-source",
+    "commercial_use": true,
+    "notes": "MIT (repo + npm 10.7.9, 21 deps)."
+   },
+   "pricing": "free",
+   "cost_class": "heavy",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-from-repo",
+   "applications": [
+    "3D in React"
+   ],
+   "cost_basis": "estimate (role/hardware needs); measure in the target project"
+  },
+  {
+   "id": "lib.animejs",
+   "name": "Anime.js",
+   "type": "library",
+   "category": "integrations",
+   "description": "JavaScript animation engine; the site also offers an Easing Editor to visualize and generate JS/CSS spring and easing functions.",
+   "tags": [
+    "library",
+    "animation",
+    "easing",
+    "spring",
+    "npm"
+   ],
+   "author": "Julian Garnier",
+   "source": {
+    "post": "https://x.com/maxinspo/status/2127685286314275245",
+    "site": "https://animejs.com/easing-editor",
+    "repo": "https://github.com/juliangarnier/anime"
+   },
+   "install": "npm install animejs",
+   "usage": "See animejs.com/documentation",
+   "license": {
+    "spdx": "MIT",
+    "class": "open-source",
+    "commercial_use": true,
+    "notes": "MIT (repo + npm 4.5.0, 0 deps)."
+   },
+   "pricing": "free",
+   "cost_class": "light",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-from-repo",
+   "applications": [
+    "Timelines, easing design"
+   ],
+   "cost_basis": "estimate (role/hardware needs); measure in the target project"
+  },
+  {
+   "id": "tool.cubic-bezier",
+   "name": "cubic-bezier.com",
+   "type": "design-tool",
+   "category": "integrations",
+   "description": "Tune bezier curves by dragging handles and copy the CSS.",
+   "tags": [
+    "easing",
+    "css",
+    "tool"
+   ],
+   "author": null,
+   "source": {
+    "post": "https://x.com/maxinspo/status/2127685286314275245",
+    "site": "https://cubic-bezier.com"
+   },
+   "install": null,
+   "usage": "Open in a browser",
+   "license": {
+    "spdx": "unspecified",
+    "class": "unspecified",
+    "commercial_use": null,
+    "notes": "Free web tool; license of its code not reviewed; author not stated on the page."
+   },
+   "pricing": "free",
+   "cost_class": "light",
+   "mobile_ok": null,
+   "status": "ready",
+   "origin": "third-party-reference",
+   "verification": "verified-site-reachable",
+   "applications": [
+    "Custom easing curves"
+   ],
+   "cost_basis": "estimate (role/hardware needs); measure in the target project"
+  },
+  {
+   "id": "kit.dithercn",
+   "name": "dithercn",
+   "type": "ui-kit",
+   "category": "integrations",
+   "description": "Dither engine + agent skill for shadcn/ui projects: backgrounds, charts and other elements in dither style, built in your theme.",
+   "tags": [
+    "dither",
+    "shadcn",
+    "agent-skill",
+    "effects",
+    "react"
+   ],
+   "author": "opencoredev",
+   "source": {
+    "post": "https://x.com/maxinspo/status/2127685286314275245",
+    "site": "https://dithercn.dev",
+    "repo": "https://github.com/opencoredev/dithercn"
+   },
+   "install": "See dithercn.dev (shadcn CLI based)",
+   "usage": null,
+   "license": {
+    "spdx": "MIT",
+    "class": "open-source",
+    "commercial_use": true,
+    "notes": "MIT (repo LICENSE; based on startercn by Shadcn Labs)."
+   },
+   "pricing": "free",
+   "cost_class": "light",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-from-repo",
+   "applications": [
+    "Dither/retro texture effects"
+   ],
+   "cost_basis": "estimate (role/hardware needs); measure in the target project"
+  },
+  {
+   "id": "site.component-gallery",
+   "name": "The Component Gallery",
+   "type": "website",
+   "category": "integrations",
+   "description": "Repository of interface components with examples from real design systems (Red Hat, Elastic, HeroUI, Ariakit…): reference for naming and anatomy.",
+   "tags": [
+    "reference",
+    "design-systems",
+    "components"
+   ],
+   "author": null,
+   "source": {
+    "post": "https://x.com/maxinspo/status/2127685286314275245",
+    "site": "https://component.gallery"
+   },
+   "install": null,
+   "usage": "Browse online",
+   "license": {
+    "spdx": "n/a",
+    "class": "unspecified",
+    "commercial_use": null,
+    "notes": "Reference site; each linked design system has its own license."
+   },
+   "pricing": "free",
+   "cost_class": "light",
+   "mobile_ok": null,
+   "status": "ready",
+   "origin": "third-party-reference",
+   "verification": "verified-site-reachable",
+   "applications": [
+    "Researching how others build a component"
+   ],
+   "cost_basis": "estimate (role/hardware needs); measure in the target project"
+  },
+  {
+   "id": "site.animations-dev",
+   "name": "animations.dev (course)",
+   "type": "website",
+   "category": "integrations",
+   "description": "Interactive course by Emil Kowalski on easing, springs, CSS animations and Framer Motion; lifetime access; the author also made Sonner and Vaul.",
+   "tags": [
+    "course",
+    "animation",
+    "learning"
+   ],
+   "author": null,
+   "source": {
+    "post": "https://x.com/maxinspo/status/2127685286314275245",
+    "site": "https://animations.dev"
+   },
+   "install": null,
+   "usage": "Paid course",
+   "license": {
+    "spdx": "proprietary course",
+    "class": "proprietary",
+    "commercial_use": null,
+    "notes": "Paid course; price not extracted. Sonner (MIT) and Vaul (MIT) are separate open-source libraries."
+   },
+   "pricing": "paid",
+   "cost_class": "light",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-site-reachable",
+   "applications": [
+    "Learning animation craft"
+   ],
+   "cost_basis": "estimate (role/hardware needs); measure in the target project"
+  },
+  {
+   "id": "kit.react-bits",
+   "name": "React Bits",
+   "type": "ui-kit",
+   "category": "integrations",
+   "description": "Free animated React components: animated text, backgrounds, interactive cards, micro-interactions; copy the source.",
+   "tags": [
+    "react",
+    "animated",
+    "backgrounds",
+    "text-effects"
+   ],
+   "author": "David Haz",
+   "source": {
+    "post": "https://x.com/maxinspo/status/2127685286314275245",
+    "site": "https://reactbits.dev",
+    "repo": "https://github.com/DavidHDev/react-bits"
+   },
+   "install": "Copy components or use the CLI described on reactbits.dev",
+   "usage": null,
+   "license": {
+    "spdx": "MIT + Commons Clause",
+    "class": "source-available",
+    "commercial_use": true,
+    "notes": "MIT + Commons Clause v1.0: free for personal and commercial use in your products, but you may NOT sell the software itself (or a service whose value derives substantially from it). Not OSI open source. Some files adapt other projects (see THIRD_PARTY_NOTICES in the repo)."
+   },
+   "pricing": "free",
+   "cost_class": "light",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-from-repo",
+   "applications": [
+    "Hero text effects, backgrounds"
+   ],
+   "cost_basis": "estimate (role/hardware needs); measure in the target project"
+  },
+  {
+   "id": "kit.aceternity",
+   "name": "Aceternity UI",
+   "type": "ui-kit",
+   "category": "integrations",
+   "description": "200+ copy-paste React/Tailwind components, blocks and landing templates built with Tailwind and Motion.",
+   "tags": [
+    "react",
+    "tailwind",
+    "landing-pages",
+    "motion"
+   ],
+   "author": null,
+   "source": {
+    "post": "https://x.com/maxinspo/status/2127685286314275245",
+    "site": "https://ui.aceternity.com"
+   },
+   "install": null,
+   "usage": "Components via CLI/copy; some paid",
+   "license": {
+    "spdx": "proprietary / mixed",
+    "class": "free+paid",
+    "commercial_use": null,
+    "notes": "No public repo found on the site. Pricing text on the page: 'Included in All-Access (from $169 one-time), or $79 on its own' for paid items; which components are free was not itemized. Check the terms before commercial use."
+   },
+   "pricing": "freemium",
+   "cost_class": "light",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-site-pricing-text",
+   "applications": [
+    "Flashy landing sections"
+   ],
+   "cost_basis": "estimate (role); measure in the target project"
+  },
+  {
+   "id": "kit.magicui",
+   "name": "Magic UI",
+   "type": "ui-kit",
+   "category": "integrations",
+   "description": "150+ free, open-source animated components and effects for React/shadcn projects.",
+   "tags": [
+    "react",
+    "shadcn",
+    "animated",
+    "landing-pages"
+   ],
+   "author": "Magic UI",
+   "source": {
+    "post": "https://x.com/maxinspo/status/2127685286314275245",
+    "site": "https://magicui.design",
+    "repo": "https://github.com/magicuidesign/magicui"
+   },
+   "install": "shadcn CLI per component (see site)",
+   "usage": null,
+   "license": {
+    "spdx": "MIT",
+    "class": "open-source",
+    "commercial_use": true,
+    "notes": "MIT (repo LICENSE)."
+   },
+   "pricing": "free",
+   "cost_class": "light",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-from-repo",
+   "applications": [
+    "Animated landing sections"
+   ],
+   "cost_basis": "estimate (role/hardware needs); measure in the target project"
+  },
+  {
+   "id": "site.codrops",
+   "name": "Codrops",
+   "type": "website",
+   "category": "integrations",
+   "description": "Web design and front-end tutorials, demos and creative-coding resources since 2009.",
+   "tags": [
+    "tutorials",
+    "creative-coding",
+    "demos"
+   ],
+   "author": null,
+   "source": {
+    "post": "https://x.com/maxinspo/status/2127685286314275245",
+    "site": "https://tympanus.net/codrops/"
+   },
+   "install": null,
+   "usage": "Read online",
+   "license": {
+    "spdx": "varies per article/demo",
+    "class": "unknown",
+    "commercial_use": null,
+    "notes": "Each demo/repo carries its own license (many are MIT but not guaranteed) - check per demo before copying."
+   },
+   "pricing": "free",
+   "cost_class": "light",
+   "mobile_ok": null,
+   "status": "ready",
+   "origin": "third-party-reference",
+   "verification": "verified-site-reachable",
+   "applications": [
+    "Creative coding learning, effect ideas"
+   ],
+   "cost_basis": "estimate (role); measure in the target project"
+  },
+  {
+   "id": "site.21st-dev",
+   "name": "21st.dev",
+   "type": "website",
+   "category": "integrations",
+   "description": "Community marketplace of 12,000+ React/Tailwind components, templates and shadcn themes with live previews and one-command install; plans from $6/month billed yearly (per page).",
+   "tags": [
+    "marketplace",
+    "react",
+    "tailwind",
+    "shadcn",
+    "components"
+   ],
+   "author": null,
+   "source": {
+    "post": "https://x.com/maxinspo/status/2127685286314275245",
+    "site": "https://21st.dev"
+   },
+   "install": null,
+   "usage": "One-command install per component (see site)",
+   "license": {
+    "spdx": "per component",
+    "class": "mixed",
+    "commercial_use": null,
+    "notes": "Components are community-submitted; license is per component/author. Plan prices read from the page 2026-12-01."
+   },
+   "pricing": "freemium",
+   "cost_class": "light",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-site-pricing-text",
+   "applications": [
+    "Finding a specific component quickly"
+   ],
+   "cost_basis": "estimate (role); measure in the target project"
+  },
+  {
+   "id": "site.horizonx",
+   "name": "HorizonX",
+   "type": "website",
+   "category": "integrations",
+   "description": "Animated shader backgrounds, textures, mockups, Figma UI kits and React components for use with coding agents; paid ('Subscribe · $24' on the page; billing period not extracted).",
+   "tags": [
+    "shaders",
+    "textures",
+    "ui-kit",
+    "mockups",
+    "paid"
+   ],
+   "author": null,
+   "source": {
+    "post": "https://x.com/maxinspo/status/2127685286314275245",
+    "site": "https://horizonx.so"
+   },
+   "install": null,
+   "usage": "Account/subscription",
+   "license": {
+    "spdx": "proprietary",
+    "class": "proprietary",
+    "commercial_use": null,
+    "notes": "Paid assets; terms not reviewed. Also lists curated open-source libraries (each with its own license)."
+   },
+   "pricing": "paid",
+   "cost_class": "moderate",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-site-pricing-text",
+   "applications": [
+    "Shader/texture backgrounds (paid)"
+   ],
+   "cost_basis": "estimate (role); measure in the target project"
+  },
+  {
+   "id": "asset.halftone-california",
+   "name": "California halftone backgrounds (20 images)",
+   "type": "asset",
+   "category": "assets",
+   "description": "20 halftone-styled landscape background images of California shown in a post ('use them in your projects'). Not downloaded or redistributed here.",
+   "tags": [
+    "images",
+    "backgrounds",
+    "halftone",
+    "assets"
+   ],
+   "author": null,
+   "source": {
+    "post": "https://x.com/alimdesigner_/status/2127723211940937922"
+   },
+   "install": null,
+   "usage": null,
+   "license": {
+    "spdx": "unknown",
+    "class": "unknown",
+    "commercial_use": null,
+    "notes": "The post invites use but states no license, and the files were not obtained. A reply in the thread (quote) claims several images show the US east coast, not California - unverified."
+   },
+   "pricing": "free",
+   "cost_class": "light",
+   "mobile_ok": null,
+   "status": "reference-only",
+   "origin": "third-party-reference",
+   "verification": "images-viewed-1-of-20",
+   "applications": [
+    "Inspiration; see fx.halftone to make your own"
+   ],
+   "notes": "Only image 1 of 20 was viewed (golden-gate-style bridge in orange halftone). Obtain files from the author's link before use and confirm the license with the author."
   }
  ]
 }

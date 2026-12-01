@@ -2,13 +2,16 @@
 
 A persistent, reusable, agent-readable library of design, UI/UX and web-development resources collected from public posts, plus original implementations and a live visual catalog. It lives **outside your projects** and never touches them.
 
-> Current content: 9 analysed X posts → **94 catalog entries** (2 palettes / 10 color ramps, 20 fonts, 6 pairings, 14 original motion/interaction recipes, 2 UI components, 1 design system, 21 open-source libraries, 7 UI kits, 4 websites, 3 design tools, 4 tools/skills). See `documentation/REPORT.md` for the full report.
+> Current content: 16 analysed X posts → **164 catalog entries** (5 palettes / 30 color ramps / 10 gradients, 24 fonts, 6 pairings, 14 animation recipes + 2 effects (all original), 2 UI components, 1 design system, plus third-party libraries, UI kits, sites, tools and AI models that are referenced, not copied). See `documentation/REPORT.md`. **Português:** [README.pt-BR.md](README.pt-BR.md).
+
+## Language (EN / PT-BR)
+The catalog has an **EN | PT** switch in the header (remembered in the browser; `catalog/index.html?lang=pt` forces Portuguese). The UI and **all 164 descriptions, applications and license notes** are translated. `registry.json` keeps English as the main text and Portuguese in each entry's `i18n.pt`; the source of manual translations is `i18n/pt.json` (tests fail if an entry lacks a translation). CLI: `node tools/lookup.mjs --q tabs --lang pt`. Docs in Portuguese: `README.pt-BR.md`, `AGENTS.pt-BR.md`, `documentation/ADDING-SOURCES.pt-BR.md`.
 
 ## Quick start
 ```bash
 node tools/build.mjs          # regenerate registry.json, design tokens, catalog data
-node tools/test.mjs           # 1,800+ static checks (palette integrity, WCAG contrast, licenses, registry, Style Dictionary output)
-node tools/browser-test.cjs   # 39 Chromium checks of the catalog + every live demo (needs Playwright)
+node tools/test.mjs           # 5,600+ static checks
+node tools/browser-test.cjs   # 60+ Chromium checks: catalog, every live demo, EN/PT switch (needs Playwright)
 node tools/lookup.mjs --q tabs
 open catalog/index.html       # or serve statically: python3 -m http.server -d . 8080
 ```
@@ -18,20 +21,22 @@ open catalog/index.html       # or serve statically: python3 -m http.server -d .
 |---|---|
 | `registry.json` | **Catalog of everything** (id, type, category, tags, deps, files, license, usage, status…). Generated. |
 | `AGENTS.md` | Instructions for AI agents - read first. |
-| `colors/` | Palette sources (`volkan-clean-palette.json`, `arklink-palette.json`). |
-| `typography/` | `fonts.json` (20 fonts + pairings). |
+| `colors/` | Palette sources: Volkan, Arklink, abu gradients, Yassine gradient ramps, Damini font+color pairs. |
+| `typography/` | `fonts.json` (24 fonts + pairings). |
 | `design-tokens/` | Generated `tokens.css` (light/dark), `fonts.css`, `tokens.json`, `tokens.dtcg.json` (strict DTCG), `tailwind.preset.cjs`, computed `palettes.generated.json`, `dist/sd/` (Style Dictionary CSS/SCSS/JS); hand-written `semantic.json`. |
+| `effects/` | 2 **original** effects: `halftone` (canvas + CSS), `mesh-gradient`. |
 | `animations/` | 14 **original** motion/interaction recipes (`recipe.css`, `recipe.js`, `demo.html`) + `recipes.json`. |
 | `ui-components/` | `color-ramp-card`, `font-specimen-card`. |
 | `systems/` | Design-system notes (the system itself = `design-tokens/`). |
-| `integrations/` | `external.json` - third-party libraries, UI kits, sites, tools (referenced, not vendored); `style-dictionary/` - tested config that builds the tokens into CSS/SCSS/JS. |
+| `integrations/` | `external.json` - third-party libraries, UI kits, sites, tools, AI models (referenced, not vendored); `style-dictionary/` - tested config that builds the tokens into CSS/SCSS/JS. |
 | `ai-skills/` | Agent skill for this library + references to external skills. |
 | `sources/` | `publications.json` (what was analysed, access status, limits), `inbox.json` (queue for new links). |
 | `catalog/` | Static web app: search, filters, live demos, palettes, font tester, favorites, light/dark, exports. |
 | `examples/` | `landing.html` - a page built only from library resources. |
-| `tools/` | `build.mjs`, `test.mjs`, `browser-test.cjs`, `lookup.mjs`, `color.mjs`. |
+| `tools/` | `build.mjs`, `test.mjs`, `browser-test.cjs`, `lookup.mjs`, `verify-swatches.py`, `color.mjs`. |
 | `licenses/` | License summary per resource class. |
-| `effects/ shaders/ 3d-models/ icons/ assets/ templates/` | Reserved - none of the 6 posts contained such resources (each has a README). |
+| `i18n/` | `pt.json` - Portuguese translations of registry entries. |
+| `shaders/ 3d-models/ icons/ assets/ templates/` | Reserved - no original resources of these kinds yet (third-party ones are only referenced in the registry). |
 
 ## Use in another project (without copying everything)
 ```html

@@ -25,4 +25,21 @@ MIT (see `../LICENSE`): `animations/*`, `ui-components/*`, `catalog/*`, `tools/*
 | Spline | proprietary editor; free + paid plans | exported scenes are heavy on low-end devices |
 | Fontshare | ITF FFL (see above) | link only |
 
+### Added in run 3 (2026-12-01) - all referenced, none vendored
+| Resource group | License / terms | Notes |
+|---|---|---|
+| Gradient/palette posts (abu, Yassine, Damini) | none stated | colors are facts; 4 Damini ramps equal Tailwind CSS defaults (MIT) |
+| 20 California halftone images (@alimdesigner_) | none stated; files not obtained | NOT included; `fx.halftone` is original code |
+| GSAP | Standard 'no charge' license (custom) | free unless end users are charged; Business membership otherwise; no use in tools competing with Webflow's visual animation builder |
+| Remotion | custom two-tier | free for individuals / <=3-employee companies / non-profits; company license above that |
+| Motion, Lottie, three.js, drei, Anime.js, Whisper, TRELLIS (repo), dithercn, Magic UI | MIT | |
+| Wan 2.1, FramePack, SAM 2, FLUX (code) | Apache-2.0 | FLUX model weights vary: schnell Apache-2.0; dev is non-commercial |
+| Hunyuan3D-2 | Tencent Hunyuan 3D 2.0 Community License | not open source; does not apply in EU/UK/South Korea; >1M MAU needs a license |
+| ComfyUI, Blender MCP, Scenario Blender plugin | GPL-3.0 (plugin: GPL-3.0-or-later) | copyleft; Blender MCP can run arbitrary Python; Scenario generations cost credits |
+| Upscayl | AGPL-3.0 | strong copyleft incl. network use |
+| FFmpeg | LGPL-2.1+ (some parts GPL) | codec patents may matter for distribution |
+| yt-dlp | Unlicense | downloading others' content may violate terms/copyright - not recommended for third-party reference footage |
+| React Bits | MIT + Commons Clause | free to use in products; you may not sell the software itself |
+| Aceternity UI, 21st.dev, HorizonX, animations.dev, Codrops | proprietary / per-item / paid | check per item |
+
 Rule of thumb for agents: if `license.commercial_use` is not `true`, ask the user before using a resource in a commercial project.

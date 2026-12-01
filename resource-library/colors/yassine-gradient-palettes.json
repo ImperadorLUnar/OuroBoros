@@ -1,0 +1,242 @@
+{
+ "id": "palette.yassine-gradients",
+ "name": "Gradient Palettes (11 ramps)",
+ "author": "@YassineZaanouni",
+ "source_post": "https://x.com/YassineZaanouni/status/2127744339682214254",
+ "verification": "transcribed-from-image",
+ "verification_note": "11 cards, each a mesh-gradient background + 50-900 ramp with HEX/RGB/OKLCH. Transcribed and cross-checked against image pixels and printed OKLCH of the base step. Ramps are multi-hue by design (some are not monotonic in lightness). The mesh backgrounds themselves are not reproduced.",
+ "steps": [
+  50,
+  100,
+  200,
+  300,
+  400,
+  500,
+  600,
+  700,
+  800,
+  900
+ ],
+ "ramps": [
+  {
+   "token": "aurora-blend",
+   "name": "Aurora Blend",
+   "mood": "soft",
+   "base": 300,
+   "oklch_printed": "77.8% 0.113 261",
+   "hex": [
+    "FFE3E8",
+    "E7D6FF",
+    "C6CFFF",
+    "8EB7FF",
+    "7EA5E9",
+    "6689C7",
+    "5170A7",
+    "3B5687",
+    "283F69",
+    "15284A"
+   ],
+   "multi_hue": true
+  },
+  {
+   "token": "mint-breeze",
+   "name": "Mint Breeze",
+   "mood": "fresh",
+   "base": 300,
+   "oklch_printed": "77.8% 0.142 167",
+   "hex": [
+    "E8FFF1",
+    "B8F2D6",
+    "84E3BD",
+    "3ED3A4",
+    "30BC92",
+    "20A580",
+    "0E8F6E",
+    "00674E",
+    "004C39",
+    "003224"
+   ],
+   "multi_hue": false
+  },
+  {
+   "token": "ocean-depths",
+   "name": "Ocean Depths",
+   "mood": "deep",
+   "base": 300,
+   "oklch_printed": "80.0% 0.132 183",
+   "hex": [
+    "E9FCF6",
+    "D7F9EE",
+    "96E9DA",
+    "36D9C6",
+    "29BAAC",
+    "1B9C93",
+    "0D7F7B",
+    "09626B",
+    "07455B",
+    "062A4A"
+   ],
+   "multi_hue": false
+  },
+  {
+   "token": "coral-velvet",
+   "name": "Coral Velvet",
+   "mood": "warm",
+   "base": 400,
+   "oklch_printed": "73.3% 0.164 29",
+   "hex": [
+    "FFF3E6",
+    "FFDDC8",
+    "FFC6A8",
+    "FFA38B",
+    "FF7B6B",
+    "D76453",
+    "B14E3C",
+    "8E3728",
+    "6E2316",
+    "4E0F05"
+   ],
+   "multi_hue": false
+  },
+  {
+   "token": "serene-mist",
+   "name": "Serene Mist",
+   "mood": "calm",
+   "base": 300,
+   "oklch_printed": "85.8% 0.082 300",
+   "hex": [
+    "D8F8E7",
+    "E6E9F0",
+    "B9D8FF",
+    "D8C5FF",
+    "AB9ACD",
+    "8F80AE",
+    "766891",
+    "5B4F73",
+    "443958",
+    "2C233D"
+   ],
+   "multi_hue": true
+  },
+  {
+   "token": "earthy-olive",
+   "name": "Earthy Olive",
+   "mood": "organic",
+   "base": 600,
+   "oklch_printed": "52.2% 0.076 57",
+   "hex": [
+    "FAF6F1",
+    "F2EADD",
+    "E8D9C1",
+    "C1C4A4",
+    "9BAF88",
+    "958662",
+    "8B5E3C",
+    "65552F",
+    "3E4A22",
+    "242D0C"
+   ],
+   "multi_hue": true
+  },
+  {
+   "token": "sunset-drift",
+   "name": "Sunset Drift",
+   "mood": "moody",
+   "base": 500,
+   "oklch_printed": "66.8% 0.167 40",
+   "hex": [
+    "FFF5EC",
+    "FFE6D0",
+    "FFD8B4",
+    "DFACA8",
+    "C0809B",
+    "E76A3C",
+    "BD5846",
+    "954649",
+    "6F3449",
+    "4B2145"
+   ],
+   "multi_hue": true
+  },
+  {
+   "token": "ivory-taupe",
+   "name": "Ivory Taupe",
+   "mood": "neutral",
+   "base": 200,
+   "oklch_printed": "88.9% 0.027 71",
+   "hex": [
+    "FAF6EC",
+    "F0E7DA",
+    "E6D8C8",
+    "C7B9AA",
+    "A89A8C",
+    "8B8074",
+    "6F665D",
+    "544E47",
+    "3A3732",
+    "2B2824"
+   ],
+   "multi_hue": false
+  },
+  {
+   "token": "arctic-bloom",
+   "name": "Arctic Bloom",
+   "mood": "cool",
+   "base": 600,
+   "oklch_printed": "56.0% 0.242 264",
+   "hex": [
+    "E6FBFF",
+    "B7F1FF",
+    "7EE6FF",
+    "C9A6FF",
+    "9793FF",
+    "647CFF",
+    "2861FF",
+    "1442CD",
+    "072BA5",
+    "01117B"
+   ],
+   "multi_hue": true
+  },
+  {
+   "token": "terracotta-dusk",
+   "name": "Terracotta Dusk",
+   "mood": "rich",
+   "base": 400,
+   "oklch_printed": "75.6% 0.149 36",
+   "hex": [
+    "FFF4EF",
+    "FFE6D9",
+    "FFC9B7",
+    "FFAB93",
+    "FF8A6B",
+    "C85A49",
+    "A24C51",
+    "7D3E55",
+    "5B2E56",
+    "3D1939"
+   ],
+   "multi_hue": true
+  },
+  {
+   "token": "forest-glow",
+   "name": "Forest Glow",
+   "mood": "lush",
+   "base": 400,
+   "oklch_printed": "75.6% 0.118 78",
+   "hex": [
+    "F7F8EB",
+    "EEF1D6",
+    "E8D8AC",
+    "E1BF81",
+    "D9A652",
+    "96914F",
+    "4E7A4A",
+    "375F3A",
+    "21452A",
+    "0B2D1B"
+   ],
+   "multi_hue": true
+  }
+ ]
+}

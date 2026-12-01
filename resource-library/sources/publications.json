@@ -173,6 +173,132 @@
     "tool.spline"
    ],
    "limits": "Homepage + pricing text only. Paid products' content (prompts, recordings) not accessed. Video not decoded."
+  },
+  {
+   "id": "src.uxdamini.2127621107184496988",
+   "author": "@UxDamini_",
+   "url": "https://x.com/UxDamini_/status/2127621107184496988",
+   "posted": "2026-12-01",
+   "type": "image-carousel (9 images)",
+   "accessed": true,
+   "summary": "'Great fonts + color = best design': 9 of 10 cards pairing a font with a 50-900 color ramp (Geist, Satoshi, Plus Jakarta Sans, Instrument Serif, Inter, Space Grotesk, Outfit, Sora, Manrope).",
+   "resources": [
+    "palette.damini-font-color",
+    "font.manrope",
+    "font.space-grotesk",
+    "font.plus-jakarta-sans",
+    "font.sora"
+   ],
+   "limits": "Card 08 of 10 is missing from the post. Four ramps equal Tailwind defaults and one equals Volkan Indigo (flagged in the entries). Specimen text in the images is rendered in fallback fonts."
+  },
+  {
+   "id": "src.yassinezaanouni.2127744339682214254",
+   "author": "@YassineZaanouni",
+   "url": "https://x.com/YassineZaanouni/status/2127744339682214254",
+   "posted": "2026-12-01",
+   "type": "image-carousel (11 images)",
+   "accessed": true,
+   "summary": "'Gradient palettes': 11 named ramps over mesh-gradient backgrounds with HEX/RGB/OKLCH.",
+   "resources": [
+    "palette.yassine-gradients",
+    "fx.mesh-gradient"
+   ],
+   "limits": "Mesh backgrounds are not reproduced exactly; fx.mesh-gradient is an original approximation. Card layout matches the Volkan/Damini cards (likely one design system - estimate)."
+  },
+  {
+   "id": "src.abu_uiuxdesign.2127431284242944396",
+   "author": "@abu_uiuxdesign",
+   "url": "https://x.com/abu_uiuxdesign/status/2127431284242944396",
+   "posted": "2026-11-30",
+   "type": "image-carousel (10 images)",
+   "accessed": true,
+   "summary": "'Stop searching for the perfect gradient': 10 vertical gradients with 5 printed HEX stops each.",
+   "resources": [
+    "palette.abu-gradients"
+   ],
+   "limits": "Stop positions are not printed; the library assumes even distribution (estimate)."
+  },
+  {
+   "id": "src.alimdesigner.2127723211940937922",
+   "author": "@alimdesigner_",
+   "url": "https://x.com/alimdesigner_/status/2127723211940937922",
+   "posted": "2026-12-01",
+   "type": "image-carousel (20 images)",
+   "accessed": true,
+   "summary": "20 halftone backgrounds of California for use in projects.",
+   "resources": [
+    "asset.halftone-california",
+    "fx.halftone"
+   ],
+   "limits": "Only image 1 viewed; images not downloaded into the library (no license stated). A reply says some images show the east coast (unverified)."
+  },
+  {
+   "id": "src.maxinspo.2127685286314275245",
+   "author": "@maxinspo",
+   "url": "https://x.com/maxinspo/status/2127685286314275245",
+   "posted": "2026-12-01",
+   "type": "text (14 site links) + 1 video",
+   "accessed": true,
+   "summary": "'14 sites for design engineers': HorizonX, Anime.js Easing Editor, drei, dithercn, Component Gallery, Motion, animations.dev, React Bits, Aceternity UI, Magic UI, Codrops, 21st.dev, cubic-bezier.com, affectUI.",
+   "resources": [
+    "site.horizonx",
+    "lib.animejs",
+    "lib.drei",
+    "kit.dithercn",
+    "site.component-gallery",
+    "lib.motion",
+    "site.animations-dev",
+    "kit.react-bits",
+    "kit.aceternity",
+    "kit.magicui",
+    "site.codrops",
+    "site.21st-dev",
+    "tool.cubic-bezier",
+    "kit.affectui"
+   ],
+   "limits": "Homepage/pricing text and repo LICENSE files read; video not decoded. affectUI was already catalogued (now also cited here)."
+  },
+  {
+   "id": "src.y0urdumble.2127464717589397954",
+   "author": "@Y0urDumble",
+   "url": "https://x.com/Y0urDumble/status/2127464717589397954",
+   "posted": "2026-11-30",
+   "type": "text (17 GitHub repo links) + 1 video",
+   "accessed": true,
+   "summary": "'17 free GitHub repos' for video/motion/3D/AI: GSAP, Motion, Remotion, Lottie, Three.js, Blender MCP, Hunyuan3D-2, TRELLIS, ComfyUI, FLUX, Wan 2.1, FramePack, SAM 2, Whisper, FFmpeg, yt-dlp, Upscayl.",
+   "resources": [
+    "lib.gsap",
+    "lib.motion",
+    "lib.remotion",
+    "lib.lottie-web",
+    "lib.three",
+    "tool.blender-mcp",
+    "model.hunyuan3d-2",
+    "model.trellis",
+    "tool.comfyui",
+    "model.flux",
+    "model.wan21",
+    "model.framepack",
+    "model.sam2",
+    "model.whisper",
+    "tool.ffmpeg",
+    "tool.yt-dlp",
+    "tool.upscayl"
+   ],
+   "limits": "The post calls them 'free Claude skills' - they are ordinary repositories (not skills). 'Free' is NOT uniform: GSAP/Remotion have conditions, Hunyuan3D has territory limits, FLUX weights vary, several are GPL/AGPL. Quoted post (x.com/Y0urDumble/status/2115164938884862375) not analysed. Video not decoded."
+  },
+  {
+   "id": "src.monokern.2127451414196531219",
+   "author": "@monokern",
+   "url": "https://x.com/monokern/status/2127451414196531219",
+   "posted": "2026-11-30",
+   "type": "text + 1 video (76 s)",
+   "accessed": true,
+   "summary": "Announces scenario-labs/blender-plugin as an open-source '3D team' for Blender (8 agent roles).",
+   "resources": [
+    "tool.scenario-blender"
+   ],
+   "limits": "Repo/README checked; the 8 role folders and the video were not verified. The service it connects to is paid (Creative Units)."
   }
  ],
  "inaccessible": [

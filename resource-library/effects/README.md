@@ -1,3 +1,2 @@
 # effects
-
-Reserved. None of the 6 analysed posts contained resources of this kind. Add via documentation/ADDING-SOURCES.md.
+Visual effects as reusable recipes (same layout as `../animations/`): `recipe.css`, `recipe.js`, `demo.html`, metadata in `effects.json`. Current: `fx.halftone`, `fx.mesh-gradient`. Shaders/WebGL effects are not included yet.

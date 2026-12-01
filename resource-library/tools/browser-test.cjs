@@ -11,12 +11,12 @@ const ok = (c, m) => { if (c) pass++; else { fail++; bad.push(m); } };
   const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 } }); const page = await ctx.newPage();
   const errors = []; page.on('pageerror', e => errors.push(e.message)); page.on('console', m => { if (m.type() === 'error' && !/Failed to load resource|ERR_|net::/.test(m.text())) errors.push(m.text()); });
   await page.goto(URL); await page.waitForSelector('.card');
-  const total = await page.evaluate(() => window.LIBRARY.registry.resources.length);
+  const total = await page.evaluate(() => window.__catalog.count());
   ok(await page.locator('.card').count() === total, 'all registry entries render as cards');
   // search + filters
   await page.fill('#q', 'tabs'); await page.waitForTimeout(250); const n1 = await page.locator('.card').count(); ok(n1 >= 1 && n1 < total, 'search narrows results (' + n1 + ')');
   await page.fill('#q', ''); await page.waitForTimeout(250);
-  await page.check('#f-type-font'); ok(await page.locator('.card').count() === 20, 'type filter = 20 fonts');
+  const nFonts = await page.evaluate(() => window.__catalog.list().filter(r => r.type === 'font').length); await page.check('#f-type-font'); ok(await page.locator('.card').count() === nFonts, `type filter = ${nFonts} fonts`);
   await page.check('#f-license-proprietary').catch(() => {}); await page.uncheck('#f-type-font'); await page.click('#reset'); ok(await page.locator('.card').count() === total, 'reset restores all');
   await page.check('#f-cost-light'); ok(await page.locator('.card').count() > 0, 'performance filter works'); await page.click('#reset');
   // favorites persisted
@@ -27,7 +27,7 @@ const ok = (c, m) => { if (c) pass++; else { fail++; bad.push(m); } };
   await page.click('#theme'); const th = await page.getAttribute('html', 'data-theme'); ok(th === 'dark' || th === 'light', 'theme toggles'); await page.click('#theme');
   if (shots) await page.screenshot({ path: path.join(shots, 'catalog-light.png') });
   // every drawer opens
-  const ids = await page.evaluate(() => window.LIBRARY.registry.resources.map(r => r.id)); let opened = 0;
+  const ids = await page.evaluate(() => window.__catalog.list().map(r => r.id)); let opened = 0;
   for (const id of ids) { await page.evaluate(i => window.__catalog.open(i), id); const t = await page.locator('#dTitle').innerText(); if (t.length) opened++; }
   ok(opened === ids.length, `all ${ids.length} detail drawers open (${opened})`);
   // animation demos: open each, get frame, interact
@@ -47,6 +47,34 @@ const ok = (c, m) => { if (c) pass++; else { fail++; bad.push(m); } };
   f = await frameOf('anim.card-tilt'); const box = await f.locator('.m-tilt').boundingBox(); /* boundingBox() of an element inside an iframe is already page-relative */ await page.mouse.move(box.x + 5, box.y + 5); await page.mouse.move(box.x + box.width * .9, box.y + box.height * .5, { steps: 5 }); ok(parseFloat(await f.locator('.m-tilt').evaluate(e => e.style.getPropertyValue('--ry'))) > 0, 'card tilt follows pointer');
   f = await frameOf('anim.bottom-sheet'); await f.click('#openSheet'); await page.waitForTimeout(500); ok(await f.locator('dialog').evaluate(e => e.open), 'bottom sheet opens'); { const g = await f.locator('.m-sheet__grab').boundingBox(); await page.mouse.move(g.x + g.width / 2, g.y + 3); await page.mouse.down(); await page.mouse.move(g.x + g.width / 2, g.y + 220, { steps: 8 }); await page.mouse.up(); await page.waitForTimeout(500); ok(!(await f.locator('dialog').evaluate(e => e.open)), 'bottom sheet closes when dragged down'); }
   f = await frameOf('anim.scroll-snap-carousel'); ok(await f.locator('.m-car__dot').count() === 4, 'carousel renders 4 dots'); await f.locator('.m-car__dot').nth(2).click(); await page.waitForTimeout(900); ok(await f.locator('.m-car__dot').nth(2).getAttribute('aria-current') === 'true', 'carousel dot click scrolls and syncs aria-current');
+  f = await frameOf('fx.halftone'); await page.waitForTimeout(300); ok(await f.locator('#cv').evaluate(c => { const d = c.getContext('2d').getImageData(0, 0, c.width, c.height).data; const seen = new Set(); for (let i = 0; i < d.length; i += 4 * 97) seen.add(d[i] + ',' + d[i + 1] + ',' + d[i + 2]); return seen.size >= 2; }), 'halftone canvas draws dots (2+ colors)'); const dark1 = await f.locator('#cv').evaluate(c => { const d = c.getContext('2d').getImageData(0, 0, c.width, c.height).data; let n = 0; for (let i = 0; i < d.length; i += 4) if (d[i + 2] < 120) n++; return n; }); await f.locator('#cell').fill('14'); await page.waitForTimeout(250); const dark2 = await f.locator('#cv').evaluate(c => { const d = c.getContext('2d').getImageData(0, 0, c.width, c.height).data; let n = 0; for (let i = 0; i < d.length; i += 4) if (d[i + 2] < 120) n++; return n; }); ok(dark1 !== dark2 && dark1 > 100, 'halftone re-renders when dot size changes');
+  f = await frameOf('fx.mesh-gradient'); await f.click('[data-mood=cool]'); ok(await f.locator('.m-mesh').evaluate(e => e.style.getPropertyValue('--m-a')) === '#2861ff', 'mesh gradient mood switch sets CSS variables'); await f.check('#still'); ok(await f.locator('.m-mesh').evaluate(e => getComputedStyle(e, '::before').animationName) === 'none', 'mesh gradient static mode stops animation');
+  // new palettes
+  await page.evaluate(() => window.__catalog.open('palette.abu-gradients')); ok(await page.locator('#dBody .ramp').count() === 10, 'abu gradients drawer shows 10 gradients');
+  await page.evaluate(() => window.__catalog.open('palette.yassine-gradients')); ok(await page.locator('#dBody .ramp').count() === 11, 'yassine palette drawer shows 11 ramps');
+  await page.evaluate(() => window.__catalog.open('palette.damini-font-color')); ok(await page.locator('#dBody .ramp').count() === 9, 'damini palette drawer shows 9 ramps');
+  await page.evaluate(() => window.__catalog.open('color.yassine.coral-velvet')); ok((await page.locator('#dBody .ramp__step').nth(4).innerText()).includes('FF7B6B'), 'coral-velvet step 400 = FF7B6B');
+  await page.evaluate(() => window.__catalog.open('gradient.abu.ember-glow')); ok((await page.locator('#dBody .ramp__step').first().innerText()).includes('1A0505'), 'ember-glow first stop = 1A0505');
+  // ---- language switch (EN <-> PT)
+  await page.keyboard.press('Escape'); await page.waitForTimeout(250);
+  ok((await page.locator('#favOnly').innerText()).includes('Favorites'), 'starts in English');
+  await page.click('[data-lang=pt]'); await page.waitForTimeout(200);
+  ok(await page.getAttribute('html', 'lang') === 'pt-BR', 'html lang becomes pt-BR');
+  ok((await page.locator('#favOnly').innerText()).includes('Favoritos'), 'toolbar translated (Favoritos)');
+  ok((await page.getAttribute('#q', 'placeholder')).startsWith('Buscar'), 'search placeholder translated');
+  ok((await page.locator('.fgroup h3').first().innerText()).toLowerCase() === 'tipo', 'filter group translated (Tipo)');
+  ok((await page.locator('#count').innerText()).includes(' de '), 'counter translated ("N de M")');
+  const firstPt = await page.locator('.card .card__desc').first().innerText(); ok(/Dez rampas|Rampa|paleta/i.test(firstPt), 'card description is in Portuguese: ' + firstPt.slice(0, 40));
+  await page.evaluate(() => window.__catalog.open('tool.blender-mcp')); await page.waitForTimeout(150);
+  ok((await page.locator('#dBody h3').filter({ hasText: 'Detalhes' }).count()) === 1, 'drawer "Detalhes" heading in PT');
+  ok((await page.locator('#dBody').innerText()).includes('PYTHON ARBITRÁRIO'), 'security caveat translated in drawer');
+  await page.evaluate(() => window.__catalog.open('lib.remotion')); ok((await page.locator('#dBody').innerText()).includes('licença de empresa'), 'remotion license note translated');
+  await page.fill('#q', 'rampa coral'); await page.waitForTimeout(250); ok(await page.locator('.card').count() >= 2, 'search matches Portuguese text'); await page.fill('#q', ''); await page.waitForTimeout(200);
+  await page.keyboard.press('Escape');
+  await page.reload(); await page.waitForSelector('.card'); ok(await page.getAttribute('html', 'lang') === 'pt-BR', 'language persists after reload');
+  const ptIds = await page.evaluate(() => window.__catalog.list().map(r => r.id)); let openedPt = 0; for (const id of ptIds) { await page.evaluate(i => window.__catalog.open(i), id); if ((await page.locator('#dBody .kv').count()) === 1) openedPt++; } ok(openedPt === ptIds.length, `all ${ptIds.length} drawers open in Portuguese (${openedPt})`);
+  await page.keyboard.press('Escape'); await page.click('[data-lang=en]'); await page.waitForTimeout(200); ok((await page.locator('#favOnly').innerText()).includes('Favorites') && await page.getAttribute('html', 'lang') === 'en', 'switching back to English works');
+  { const p2 = await ctx.newPage(); await p2.goto(URL + '?lang=pt'); await p2.waitForSelector('.card'); ok(await p2.getAttribute('html', 'lang') === 'pt-BR', '?lang=pt URL parameter forces Portuguese'); await p2.close(); }
   f = await frameOf('ui.color-ramp-card'); ok(await f.locator('.ramp__step').count() === 10, 'ramp component renders 10 steps');
   f = await frameOf('ui.font-specimen-card'); ok(await f.locator('.spec__name').innerText() === 'Inter', 'specimen component renders');
   // palette copy

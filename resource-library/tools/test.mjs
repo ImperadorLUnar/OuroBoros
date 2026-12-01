@@ -73,4 +73,60 @@ for (const r of reg.resources.filter(x => x.origin === 'third-party-reference'))
 // 7. catalog loads exactly the fonts declared in design-tokens/fonts.css (no drift)
 { const u = /url\("([^"]+)"\)/.exec(fs.readFileSync(path.join(ROOT, 'design-tokens/fonts.css'), 'utf8'))[1]; const html = fs.readFileSync(path.join(ROOT, 'catalog/index.html'), 'utf8'); ok(html.includes(u.replace(/&/g, '&amp;')), 'catalog/index.html font URL differs from design-tokens/fonts.css'); }
 
+// 8. run-3 palettes: Yassine gradient ramps, Damini font+color ramps, abu gradients
+{
+  const yass = rj('colors/yassine-gradient-palettes.json'), dami = rj('colors/damini-font-color-pairs.json'), abu = rj('colors/abu-gradients.json');
+  for (const [pal, label] of [[yass, 'yassine'], [dami, 'damini']]) for (const r of pal.ramps) {
+    ok(r.hex.length === 10 && r.hex.every(h => HEX.test(h)), `${label}/${r.token}: need 10 valid hex`);
+    ok(pal.steps.includes(r.base), `${label}/${r.token}: base step invalid`);
+    const L = r.hex.map(h => hexToOklch(h).L);
+    if (!r.multi_hue) ok(L.every((v, i) => i === 0 || v < L[i - 1] + 1e-9), `${label}/${r.token}: lightness not decreasing (transcription error?)`);
+    else ok(L[0] > L[9], `${label}/${r.token}: first step should be lighter than last`);
+    const o = hexToOklch(r.hex[pal.steps.indexOf(r.base)]); const [pl, pc, ph] = r.oklch_printed.replace('%', '').split(' ').map(Number);
+    ok(approx(o.L * 100, pl, 0.4), `${label}/${r.token}: OKLCH L ${(o.L * 100).toFixed(1)} vs printed ${pl}`);
+    ok(approx(o.C, pc, 0.004), `${label}/${r.token}: OKLCH C ${o.C.toFixed(3)} vs printed ${pc}`);
+    const dh = Math.abs(o.H - ph); ok(Math.min(dh, 360 - dh) <= 3, `${label}/${r.token}: OKLCH H ${Math.round(o.H)} vs printed ${ph}`);
+  }
+  const fontFamilies = new Set(rj('typography/fonts.json').fonts.map(f => f.family));
+  for (const r of dami.ramps) ok(fontFamilies.has(r.font), `damini/${r.token}: font ${r.font} not in typography/fonts.json`);
+  const ci = dami.ramps.find(r => r.token === 'cobalt-indigo'), vi = volkan.ramps.find(r => r.token === 'indigo');
+  ok(JSON.stringify(ci.hex) === JSON.stringify(vi.hex), 'cobalt-indigo should equal volkan indigo');
+  for (const g of abu.gradients) { ok(g.stops.length === 5 && g.stops.every(h => HEX.test(h)), `abu/${g.token}: 5 valid stops`); }
+  ok(abu.gradients.length === 10 && yass.ramps.length === 11 && dami.ramps.length === 9, 'expected 10 gradients, 11 yassine ramps, 9 damini ramps');
+}
+// 9. licenses that need conditions must be recorded as such (never plain 'open-source' + commercial true without notes)
+for (const r of reg.resources.filter(x => x.origin === 'third-party-reference')) if (['restricted', 'source-available', 'free-with-conditions', 'mixed'].includes(r.license.class)) ok((r.license.notes || '').length > 40, `${r.id}: conditional license needs explanatory notes`);
+for (const id of ['model.hunyuan3d-2', 'lib.remotion', 'model.flux', 'lib.gsap', 'kit.react-bits']) { const r = reg.resources.find(x => x.id === id); ok(r && r.license.commercial_use !== true || r.license.notes.includes('NOT') || r.license.notes.includes('AS LONG AS') || r.license.notes.includes('may NOT'), `${id}: commercial caveat must be explicit`); }
+
+// 10. i18n: registry PT coverage + UI dictionary parity
+{
+  for (const r of reg.resources) {
+    const pt = r.i18n && r.i18n.pt; ok(pt && pt.description && pt.description.length > 10, `${r.id}: missing PT description`);
+    if (!pt) continue;
+    ok(pt.description !== r.description, `${r.id}: PT description identical to EN (untranslated)`);
+    if (r.applications && r.applications.length) ok(Array.isArray(pt.applications) && pt.applications.length === r.applications.length, `${r.id}: PT applications count differs`);
+    if (r.origin === 'third-party-reference' && r.license && r.license.notes) ok(pt.license_notes && pt.license_notes !== r.license.notes, `${r.id}: license notes not translated`);
+    if (r.notes) ok(pt.notes && pt.notes !== r.notes, `${r.id}: notes not translated`);
+  }
+  const W = {}; new Function('window', fs.readFileSync(path.join(ROOT, 'catalog/i18n.js'), 'utf8'))(W);
+  const en = Object.keys(W.I18N.en), ptk = Object.keys(W.I18N.pt);
+  for (const k of en) ok(ptk.includes(k), `i18n.js: key "${k}" missing in pt`);
+  for (const k of ptk) ok(en.includes(k), `i18n.js: key "${k}" missing in en`);
+  for (const k of en) ok(W.I18N.en[k] === W.I18N.pt[k] ? ['dlgUrl', 'mobile', 'type.design-system', 'pricing.freemium', 'license.free'].includes(k) || /^(status|cost|pricing|license|type)\./.test(k) || ['theme'].includes(k) === false : true, `i18n.js: key "${k}" not translated`);
+  const labelOf = (g, v) => W.I18N.en[`${g}.${v}`] && W.I18N.pt[`${g}.${v}`];
+  for (const r of reg.resources) { ok(labelOf('type', r.type), `ui label missing: type.${r.type}`); ok(labelOf('status', r.status), `ui label missing: status.${r.status}`); if (r.license?.class) ok(labelOf('license', r.license.class), `ui label missing: license.${r.license.class}`); if (r.cost_class) ok(labelOf('cost', r.cost_class), `ui label missing: cost.${r.cost_class}`); if (r.pricing && r.pricing !== 'free (Pro skill paid)') ok(labelOf('pricing', r.pricing), `ui label missing: pricing.${r.pricing}`); ok(labelOf('origin', r.origin), `ui label missing: origin.${r.origin}`); }
+  ok(fs.existsSync(path.join(ROOT, 'README.pt-BR.md')) && fs.existsSync(path.join(ROOT, 'AGENTS.pt-BR.md')), 'README.pt-BR.md and AGENTS.pt-BR.md must exist');
+}
+
+// 11. catalog data chunks are consistent with registry.json
+{
+  const load = (f, v) => { const w = {}; new Function('window', fs.readFileSync(path.join(ROOT, 'catalog', f), 'utf8'))(w); return w[v]; };
+  const core = load('data.js', 'LIBRARY'), det = load('data-detail.js', 'LIBRARY_DETAIL'), ptm = load('data-pt.js', 'LIBRARY_PT');
+  ok(core.list.length === reg.resources.length && core.total === reg.resources.length, 'data.js list length != registry');
+  ok(det.registry.resources.length === reg.resources.length, 'data-detail.js length != registry');
+  ok(Object.keys(ptm).length === reg.resources.length, 'data-pt.js must cover every entry');
+  for (const r of reg.resources) { const c = core.list.find(x => x.id === r.id), d = det.registry.resources.find(x => x.id === r.id); ok(c && d, `${r.id}: missing in catalog chunks`); if (!c || !d) continue; ok(c.name === r.name && c.description === r.description && c.status === r.status, `${r.id}: list chunk out of date`); ok(d.install === r.install && JSON.stringify(d.files) === JSON.stringify(r.files), `${r.id}: detail chunk out of date`); ok(!('i18n' in d) && !('install' in c), `${r.id}: chunks must keep PT out of detail and install out of list`); }
+  ok(fs.statSync(path.join(ROOT, 'catalog/data.js')).size < 200000, 'catalog/data.js (first-paint payload) must stay under 200 KB');
+}
+
 console.log(`tests: ${pass} passed, ${fail} failed`); failures.forEach(f => console.log(' ✗', f)); process.exit(fail ? 1 : 0);

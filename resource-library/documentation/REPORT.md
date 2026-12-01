@@ -63,3 +63,52 @@
 - Vendor claims on pricing were read from public pages on 2026-12-01 and may change. Prices for BoardUI Pro, Kobra Pro, beUI Pro, Bencho Pro, MotionSites Studio were not extracted.
 - Videos in the 3 posts were not decoded; the X article quoted by @e1genqq is not readable via the mirror.
 - No effects, shaders or 3D models were produced: the new posts only point to Spline (closed, paid-tier tool) - referenced, not reimplemented.
+
+
+---
+
+# Run 3 - 2026-12-01 (7 new posts + EN/PT language switch)
+
+## Input (7 links, all new)
+| Post | Content | Result |
+|---|---|---|
+| @UxDamini_ | 9 of 10 font + color cards | 9 ramps + 4 new fonts (Manrope, Space Grotesk, Plus Jakarta Sans, Sora) |
+| @YassineZaanouni | 11 gradient palettes (mesh backgrounds) | 11 ramps + original `fx.mesh-gradient` |
+| @abu_uiuxdesign | 10 gradients with HEX | 10 gradients (5 stops each) |
+| @alimdesigner_ | 20 halftone California images | NOT downloaded (no license); original `fx.halftone`; reference entry `asset.halftone-california` |
+| @maxinspo | 14 sites for design engineers | 13 new + affectUI (already known): libs (Anime.js, drei), kits (dithercn, React Bits, Aceternity, Magic UI), sites, tools |
+| @Y0urDumble | 17 GitHub repos (motion/3D/AI/video) | 17 entries (5 libraries, 7 AI models, 5 tools) |
+| @monokern | scenario-labs Blender plugin | 1 entry (GPL, paid service) |
+
+## Numbers (cumulative)
+- Posts analysed: **16**. Registry: **164 entries** (was 94): +70.
+- Status: 91 ready · 63 needs-setup · 10 reference-only. Cost: 133 light · 14 moderate · 17 heavy (library costs are estimates).
+- Pricing: 133 free · 16 freemium · 4 paid · 8 proprietary fonts · 2 unknown · 1 free+paid skill.
+- Licenses worth a warning: GSAP (free only if end users are not charged), Remotion (company license above 3 employees), Hunyuan3D-2 (not valid in EU/UK/South Korea; >1M MAU), FLUX weights (dev = non-commercial), React Bits (Commons Clause), GPL/AGPL tools (ComfyUI, Blender MCP, Scenario plugin, Upscayl). Two tools are risky by nature and flagged in their entries: **Blender MCP** (runs arbitrary Python in Blender) and **yt-dlp** (downloading others' content). The post calling the 17 repos "free Claude skills" is inaccurate: they are ordinary repositories.
+
+## Verification of the new colors
+- `tools/verify-swatches.py` against the original images: **250 swatch values, 0 mismatches** (gradients: every stop found along the gradient incl. top/bottom; ramps: center of each of the 10 bands).
+- OKLCH of the base step of all 20 Yassine/Damini ramps equals the value printed on the card (tolerance 0.4% L, 0.004 C, 3° H); lightness monotonic except 7 ramps that are multi-hue by design (flagged).
+- Duplicates found: Damini **Glacier Sky / Sea Glass / Blue Hour / Obsidian Slate = Tailwind CSS default sky / teal / indigo / slate** (10/10 steps each, checked against tailwindcss 3.4.19); Damini **Cobalt Indigo = Volkan Indigo**. Registered with `equivalent_to`/notes instead of being treated as new palettes. Damini card 08 is missing from the post; the specimen text in the images is rendered in fallback fonts.
+- Gradient stop positions are not printed in the posts: even spacing is an **estimate**.
+
+## New original code
+`fx.halftone` (canvas converter: any image/gradient → size-modulated dots; plus CSS-only fading dot screen) and `fx.mesh-gradient` (4-variable mesh via layered radial gradients, optional compositor-only drift, static mode, reduced-motion fallback). Both tested in Chromium (pixels change with dot size; mood switch; animation stops in static mode).
+
+## Language: EN / PT-BR
+- Catalog: EN | PT switch (header), persisted, `?lang=pt` override, `<html lang>` updated, search matches both languages. 100% of the 164 entries have PT description; applications count equals EN; notes and license notes translated; every filter value (type, status, license, cost, pricing, origin) has an EN and PT label.
+- Docs: `README.pt-BR.md`, `AGENTS.pt-BR.md`, `documentation/ADDING-SOURCES.pt-BR.md`. CLI: `lookup --lang pt`.
+- Tests enforce it: missing PT description, untranslated notes, identical EN/PT strings, key parity between EN and PT UI dictionaries, and missing docs all fail the suite.
+
+## Tests (all passing)
+`tools/test.mjs` **5,600+ checks**; `tools/browser-test.cjs` **63+ checks**, now including all 164 drawers opened in Portuguese, language persistence, PT search ('rampa coral'), PT security caveat text, new palettes and effects.
+
+## Not done / limits
+- Of the 18 repos and 13 sites only licenses/pricing/metadata were read; none installed or run (GPU models and Blender tools need hardware/accounts not available here).
+- Only image 1 of the 20 halftone images was viewed; the claim in a reply that some show the US east coast is unverified.
+- Videos in the posts were not decoded; replies/comments not readable via the mirror; Y0urDumble's quoted post was not analysed.
+- The 8 role folders of the Scenario plugin shown in the post were not individually verified.
+- Prices (Aceternity, 21st.dev, HorizonX, MotionSites…) were read from pages on 2026-12-01 and can change; some were not extractable.
+
+## Performance note (run 3)
+Adding 70 entries + Portuguese texts made the single `catalog/data.js` grow to 322 KB and the first Lighthouse pass dropped to **performance 87** (mobile). Fix: the payload is now split - `data.js` (135 KB: list fields, palettes, fonts), `data-detail.js` (212 KB: full entries + demo sources, loaded when the first detail drawer opens) and `data-pt.js` (51 KB, loaded only when Portuguese is active). Final mobile Lighthouse: **EN 97 / PT 96 performance, 100 accessibility, 100 best-practices, 100 SEO** (FCP 2.2-2.3 s on simulated slow 4G, TBT 0 ms, CLS ≤ 0.001). A test keeps `data.js` under 200 KB and verifies the three chunks stay consistent with `registry.json` (5,600+ static checks in total).
