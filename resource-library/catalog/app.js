@@ -65,11 +65,13 @@ const loadedFonts = new Set();
 function loadFont(f) { if (!f || f.provider !== 'google-fonts' || loadedFonts.has(f.family)) return; loadedFonts.add(f.family); const w = (f.weights || [400]).filter(x => [400, 700].includes(x)); document.head.append(el('link', { rel: 'stylesheet', href: `https://fonts.googleapis.com/css2?family=${f.family.replace(/ /g, '+')}${w.length > 1 ? ':wght@' + w.join(';') : ''}&display=swap` })); }
 const fontOf = r => L.fonts.find(f => f.id === r.id);
 const io = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { loadFont(fontOf({ id: e.target.dataset.fid })); io.unobserve(e.target); } }), { rootMargin: '200px' }) : null;
-const PAL_SRC = { volkan: ['volkan', 'v'], yassine: ['yassine', 'yg'], damini: ['damini', 'dm'], arklink: ['arklink', 'ark'] };
-function palOf(r) {   // -> { key, prefix, only?:token, gradients?:bool }
-  const m = /^color\.(volkan|yassine|damini)\.(.+)$/.exec(r.id); if (m) return { key: m[1], prefix: PAL_SRC[m[1]][1], only: m[2] };
-  const g = /^gradient\.abu\.(.+)$/.exec(r.id); if (g) return { gradients: true, only: g[1] };
-  return { 'palette.volkan-clean': { key: 'volkan', prefix: 'v' }, 'palette.arklink': { key: 'arklink', prefix: 'ark' }, 'palette.yassine-gradients': { key: 'yassine', prefix: 'yg' }, 'palette.damini-font-color': { key: 'damini', prefix: 'dm' }, 'palette.abu-gradients': { gradients: true } }[r.id] || null;
+const PAL_SRC = { volkan: ['volkan', 'v'], yassine: ['yassine', 'yg'], damini: ['damini', 'dm'], monablizuiux: ['monablizuiux', 'mz'], arklink: ['arklink', 'ark'] };
+const GRAD_SETS = { abu: ['gradients', 'grad'], cm: ['colormaps', 'cm'], metal: ['metal', 'metal'] };
+function palOf(r) {   // -> { key, prefix, only? } for ramps | { gradients:true, set, prefix, only? } for gradients | null
+  const m = /^color\.(volkan|yassine|damini|monablizuiux)\.(.+)$/.exec(r.id); if (m) return { key: m[1], prefix: PAL_SRC[m[1]][1], only: m[2] };
+  const g = /^gradient\.(abu|cm|metal)\.(.+)$/.exec(r.id); if (g) return { gradients: true, set: GRAD_SETS[g[1]][0], prefix: GRAD_SETS[g[1]][1], only: g[2] };
+  return { 'palette.volkan-clean': { key: 'volkan', prefix: 'v' }, 'palette.arklink': { key: 'arklink', prefix: 'ark' }, 'palette.yassine-gradients': { key: 'yassine', prefix: 'yg' }, 'palette.damini-font-color': { key: 'damini', prefix: 'dm' }, 'palette.monablizuiux': { key: 'monablizuiux', prefix: 'mz' },
+    'palette.abu-gradients': { gradients: true, set: 'gradients', prefix: 'grad' }, 'palette.scientific-colormaps': { gradients: true, set: 'colormaps', prefix: 'cm' }, 'palette.metal-gradients': { gradients: true, set: 'metal', prefix: 'metal' } }[r.id] || null;
 }
 const badgeKind = r => r.status === 'ready' ? 'ok' : r.status === 'reference-only' ? 'bad' : 'warn';
 function card(r) {
@@ -78,7 +80,7 @@ function card(r) {
   const fav = el('button', { class: 'fav', type: 'button', 'aria-pressed': favs.has(r.id), 'aria-label': `${tr('favorite')}: ${r.name}`, text: favs.has(r.id) ? '★' : '☆', onclick: () => toggleFav(r.id) });
   main.append(el('span', { class: 'card__type', text: lab('type', r.type) }), el('h3', { text: r.name }));
   const po = (r.type.startsWith('color') || r.type === 'gradient') ? palOf(r) : null;
-  if (po && po.gradients) { const gs = Object.entries(L.palettes.gradients).filter(([k]) => !po.only || k === po.only); main.append(el('span', { class: 'card__sw', 'aria-hidden': 'true' }, gs.map(([, g]) => el('i', { style: `background:${g.css}` })))); }
+  if (po && po.gradients) { const gs = Object.entries(L.palettes[po.set]).filter(([k]) => !po.only || k === po.only); main.append(el('span', { class: 'card__sw', 'aria-hidden': 'true' }, gs.map(([, g]) => el('i', { style: `background:${g.css}` })))); }
   else if (po && po.only) { const p = L.palettes[po.key][po.only]; main.append(el('span', { class: 'card__sw', 'aria-hidden': 'true' }, p.steps.map(s => el('i', { style: `background:${s.hex}` })))); }
   else if (po) { const pick = Object.values(L.palettes[po.key]).map(x => x.steps[Math.min(5, x.steps.length - 1)]); main.append(el('span', { class: 'card__sw', 'aria-hidden': 'true' }, pick.map(s => el('i', { style: `background:${s.hex}` })))); }
   else if (r.type === 'font') { const f = fontOf(r); const s = el('span', { class: 'card__font', 'aria-hidden': 'true', style: `font-family:"${f.family}",${f.generic}`, text: f.free ? 'Aa Typeface' : tr('notDownloadable'), 'data-fid': f.id }); if (f.free) io ? io.observe(s) : loadFont(f); main.append(s); }
@@ -102,12 +104,12 @@ function ramps(r) {
   const po = palOf(r); if (!po) return null;
   const sec = el('div', { class: 'sec' });
   if (po.gradients) {
-    const gs = Object.entries(L.palettes.gradients).filter(([k]) => !po.only || k === po.only); const wrap = el('div', { class: 'ramps' });
-    gs.forEach(([k, g]) => { const row = el('div', { class: 'ramp' }, el('div', { class: 'ramp__head' }, el('span', { class: 'ramp__name', text: g.name }), el('button', { class: 'chip', type: 'button', text: tr('copyCss'), onclick: () => copy(`background: ${g.css};`, tr('gradientCopied')) })), el('div', { style: `height:120px;background:${g.css}`, role: 'img', 'aria-label': `${g.name} gradient` }), el('div', { class: 'ramp__steps', style: 'grid-template-columns:repeat(5,1fr)' }, g.stops.map(h => el('button', { class: 'ramp__step', type: 'button', style: `background:${h};color:${(parseInt(h.slice(1, 3), 16) * .3 + parseInt(h.slice(3, 5), 16) * .6 + parseInt(h.slice(5, 7), 16) * .1) > 140 ? '#1f1e1c' : '#fff'};min-height:48px`, 'aria-label': `${g.name} stop, copy ${h}`, onclick: () => copy(h, h + ' copied') }, el('span', { text: h }))))); wrap.append(row); });
-    sec.append(el('h3', { text: tr('gradientsTitle') }), wrap, el('div', { class: 'row' }, el('button', { class: 'btn', type: 'button', text: tr('copyVars'), onclick: () => copy(gs.map(([k, g]) => `--grad-${k}: ${g.css};`).join('\n'), tr('varsCopied')) })));
+    const gs = Object.entries(L.palettes[po.set]).filter(([k]) => !po.only || k === po.only); const wrap = el('div', { class: 'ramps' });
+    gs.forEach(([k, g]) => { const row = el('div', { class: 'ramp' }, el('div', { class: 'ramp__head' }, el('span', { class: 'ramp__name', text: g.name }), el('button', { class: 'chip', type: 'button', text: tr('copyCss'), onclick: () => copy(`background: ${g.css};`, tr('gradientCopied')) })), el('div', { style: `height:120px;background:${g.css}`, role: 'img', 'aria-label': `${g.name} gradient` }), el('div', { class: 'ramp__steps', style: `grid-template-columns:repeat(${g.stops.length},1fr)` }, g.stops.map(h => el('button', { class: 'ramp__step', type: 'button', style: `background:${h};color:${(parseInt(h.slice(1, 3), 16) * .3 + parseInt(h.slice(3, 5), 16) * .6 + parseInt(h.slice(5, 7), 16) * .1) > 140 ? '#1f1e1c' : '#fff'};min-height:48px`, 'aria-label': `${g.name} stop, copy ${h}`, onclick: () => copy(h, h + ' copied') }, el('span', { text: h }))))); wrap.append(row); });
+    sec.append(el('h3', { text: tr('gradientsTitle') }), wrap, el('div', { class: 'row' }, el('button', { class: 'btn', type: 'button', text: tr('copyVars'), onclick: () => copy(gs.map(([k, g]) => `--${po.prefix}-${k}: ${g.css};`).join('\n'), tr('varsCopied')) })));
     return sec;
   }
-  const palette = L.palettes[po.key]; const entries = Object.entries(palette).filter(([k]) => !po.only || k === po.only); const wrap = el('div', { class: 'ramps' });
+  const palette = D.palettes[po.key]; const entries = Object.entries(palette).filter(([k]) => !po.only || k === po.only); const wrap = el('div', { class: 'ramps' });
   entries.forEach(([k, p]) => { const c = el('div'); wrap.append(c); import_ramp(c, { name: p.name + (p.font ? ' · ' + p.font : ''), role: p.role, steps: p.steps.map(s => s.step), hex: p.steps.map(s => s.hex.slice(1)), base: p.base }); });
   const info = el('details', {}, el('summary', { text: tr('showValues') }), el('pre', { class: 'code', tabindex: '0', text: entries.map(([k, p]) => `${p.name}\n` + p.steps.map(s => `  ${String(s.step).padEnd(4)} ${s.hex}  rgb(${s.rgb})  hsl(${s.hsl})  oklch(${s.oklch})`).join('\n')).join('\n\n') }));
   const cp = el('div', { class: 'row' }, el('button', { class: 'btn', type: 'button', text: tr('copyVars'), onclick: () => copy(entries.map(([k, p]) => p.steps.map(s => `--${po.prefix}-${k}-${s.step}: ${s.hex};`).join('\n')).join('\n'), tr('varsCopied')) }));
@@ -174,11 +176,11 @@ $('#favOnly').onclick = e => { state.favOnly = !state.favOnly; e.currentTarget.s
 $('#theme').onclick = () => { theme = theme === 'dark' ? 'light' : 'dark'; document.documentElement.dataset.theme = theme; store.set('theme', theme); };
 $('#reset').onclick = () => { state.q = ''; $('#q').value = ''; Object.values(state.facets).forEach(s => s.clear()); state.favOnly = false; $('#favOnly').setAttribute('aria-pressed', 'false'); update(); };
 const csvCell = v => '"' + String(v ?? '').replace(/"/g, '""') + '"';
-$$('[data-export]').forEach(b => b.onclick = async () => { const t = b.dataset.export; if (t === 'json' || t === 'css') await ensureDetail(); const list = (D && D.byId ? R.filter(r => match(r)).map(r => ({ ...D.byId.get(r.id) })) : R.filter(r => match(r)));
+$$('[data-export]').forEach(b => b.onclick = async () => { const t = b.dataset.export; if (t === 'json' || t === 'css' || t === 'tokens') await ensureDetail(); const list = (D && D.byId ? R.filter(r => match(r)).map(r => ({ ...D.byId.get(r.id) })) : R.filter(r => match(r)));
   if (t === 'json') download('registry-filtered.json', JSON.stringify({ ...D.registry, resources: list, total: list.length }, null, 2), 'application/json');
   else if (t === 'csv') download('registry-filtered.csv', ['id,name,type,category,license,commercial_use,cost_class,status,tags'].concat(list.map(r => [r.id, r.name, r.type, r.category, r.license?.spdx, r.license?.commercial_use, r.cost_class, r.status, (r.tags || []).join('|')].map(csvCell).join(','))).join('\n'), 'text/csv');
   else if (t === 'css') download('tokens.css', D.tokensCss, 'text/css');
-  else if (t === 'tokens') download('tokens.json', JSON.stringify(L.palettes, null, 2), 'application/json');
+  else if (t === 'tokens') download('tokens.json', JSON.stringify(D.palettes, null, 2), 'application/json');
   else download('favorites.json', JSON.stringify(R.filter(r => favs.has(r.id)), null, 2), 'application/json');
   b.closest('details').open = false; toast(tr('exportStarted')); });
 const sOut = () => { const u = $('#sUrl').value.trim(); $('#sOut').textContent = JSON.stringify({ url: u || 'https://…', platform: $('#sPlat').value, notes: $('#sNote').value, added: new Date().toISOString().slice(0, 10), status: 'pending' }); };

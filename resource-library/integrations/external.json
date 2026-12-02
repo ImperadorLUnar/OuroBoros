@@ -1617,7 +1617,8 @@
    "author": null,
    "source": {
     "post": "https://x.com/viktoroddy/status/2127568531659330044",
-    "site": "https://www.fontshare.com"
+    "site": "https://www.fontshare.com",
+    "also_cited_in": []
    },
    "install": null,
    "usage": null,
@@ -2807,6 +2808,597 @@
     "Inspiration; see fx.halftone to make your own"
    ],
    "notes": "Only image 1 of 20 was viewed (golden-gate-style bridge in orange halftone). Obtain files from the author's link before use and confirm the license with the author."
+  },
+  {
+   "id": "ai-skill.ui-ux-pro-max",
+   "name": "UI UX Pro Max",
+   "type": "ai-skill",
+   "category": "ai-skills",
+   "description": "Agent skill that provides design intelligence (styles, palettes, typography, guidance) for professional UI/UX across platforms and frameworks.",
+   "tags": [
+    "agent-skill",
+    "claude-code",
+    "ui-ux",
+    "design-system"
+   ],
+   "author": "nextlevelbuilder",
+   "source": {
+    "post": "https://x.com/BenjaminUIX/status/2127296828081357196",
+    "repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+   },
+   "files": [],
+   "dependencies": [],
+   "install": "/plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill   # then /plugin install ui-ux-pro-max@ui-ux-pro-max-skill",
+   "usage": "After installing, ask your agent to use the skill by name.",
+   "license": {
+    "spdx": "MIT",
+    "class": "open-source",
+    "commercial_use": true,
+    "notes": "MIT (LICENSE read 2026-12-02). SECURITY: installing an agent skill gives it instructions that run with your agent's permissions - read SKILL.md and any scripts before installing (only README and LICENSE were read in this run)."
+   },
+   "pricing": "free",
+   "cost_class": "light",
+   "cost_basis": "estimate (role); skills are text/instructions, the work they trigger may be heavy",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-license-file",
+   "applications": [
+    "Design guidance for any stack"
+   ]
+  },
+  {
+   "id": "ai-skill.taste-skill",
+   "name": "taste-skill",
+   "type": "ai-skill",
+   "category": "ai-skills",
+   "description": "Agent skill for non-generic web design ('design-taste-frontend'); README lists sponsors.",
+   "tags": [
+    "agent-skill",
+    "claude-code",
+    "design-taste",
+    "anti-slop",
+    "frontend"
+   ],
+   "author": "Leonxlnx",
+   "source": {
+    "post": "https://x.com/BenjaminUIX/status/2127296828081357196",
+    "repo": "https://github.com/Leonxlnx/taste-skill"
+   },
+   "files": [],
+   "dependencies": [],
+   "install": "npx skills add https://github.com/Leonxlnx/taste-skill --skill \"design-taste-frontend\"",
+   "usage": "After installing, ask your agent to use the skill by name.",
+   "license": {
+    "spdx": "MIT",
+    "class": "open-source",
+    "commercial_use": true,
+    "notes": "MIT (LICENSE read 2026-12-02). SECURITY: installing an agent skill gives it instructions that run with your agent's permissions - read SKILL.md and any scripts before installing (only README and LICENSE were read in this run)."
+   },
+   "pricing": "free",
+   "cost_class": "light",
+   "cost_basis": "estimate (role); skills are text/instructions, the work they trigger may be heavy",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-license-file",
+   "applications": [
+    "Making generated UI look less generic"
+   ]
+  },
+  {
+   "id": "ai-skill.archify",
+   "name": "Archify",
+   "type": "ai-skill",
+   "category": "ai-skills",
+   "description": "Agent skills that turn ideas, plans and PRs into interactive visuals/diagrams (skills 'archify' and 'archify-pr'); README says free and open source, with third-party paid services run by others.",
+   "tags": [
+    "agent-skill",
+    "claude-code",
+    "diagrams",
+    "visualization"
+   ],
+   "author": "tt-a1i",
+   "source": {
+    "post": "https://x.com/BenjaminUIX/status/2127296828081357196",
+    "repo": "https://github.com/tt-a1i/archify"
+   },
+   "files": [],
+   "dependencies": [],
+   "install": "npx -y skills@latest add https://archify.si --skill archify --skill archify-pr --agent <agent>",
+   "usage": "After installing, ask your agent to use the skill by name.",
+   "license": {
+    "spdx": "Apache-2.0",
+    "class": "open-source",
+    "commercial_use": true,
+    "notes": "Apache-2.0 (LICENSE read 2026-12-02). The README states that third-party online services and paid plans are operated by other providers and are not Archify. SECURITY: installing an agent skill gives it instructions that run with your agent's permissions - read SKILL.md and any scripts before installing (only README and LICENSE were read in this run)."
+   },
+   "pricing": "free",
+   "cost_class": "light",
+   "cost_basis": "estimate (role); skills are text/instructions, the work they trigger may be heavy",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-license-file",
+   "applications": [
+    "Architecture and flow diagrams"
+   ]
+  },
+  {
+   "id": "ai-skill.diagram-design",
+   "name": "diagram-design",
+   "type": "ai-skill",
+   "category": "ai-skills",
+   "description": "Agent skill that draws diagrams as one self-contained HTML + SVG file in your brand; 54 diagram types (the post says 45 editorial styles), no shadows, no Mermaid.",
+   "tags": [
+    "agent-skill",
+    "claude-code",
+    "diagrams",
+    "svg",
+    "html"
+   ],
+   "author": "cathrynlavery",
+   "source": {
+    "post": "https://x.com/BenjaminUIX/status/2127296828081357196",
+    "repo": "https://github.com/cathrynlavery/diagram-design"
+   },
+   "files": [],
+   "dependencies": [],
+   "install": "npx skills add cathrynlavery/diagram-design",
+   "usage": "After installing, ask your agent to use the skill by name.",
+   "license": {
+    "spdx": "MIT",
+    "class": "open-source",
+    "commercial_use": true,
+    "notes": "MIT (LICENSE read 2026-12-02). SECURITY: installing an agent skill gives it instructions that run with your agent's permissions - read SKILL.md and any scripts before installing (only README and LICENSE were read in this run)."
+   },
+   "pricing": "free",
+   "cost_class": "light",
+   "cost_basis": "estimate (role); skills are text/instructions, the work they trigger may be heavy",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-license-file",
+   "applications": [
+    "Branded diagrams for docs and decks"
+   ],
+   "notes": "The post says '45 editorial diagram styles'; the README says 54 diagram types - the count changed between the post and today."
+  },
+  {
+   "id": "ai-skill.hallmark",
+   "name": "Hallmark",
+   "type": "ai-skill",
+   "category": "ai-skills",
+   "description": "Design skill for Claude Code, Codex, Cursor and OpenCode that 'refuses to look AI-generated': fifty themes, redesign and audit modes, 755 openly licensed photos credited on the page (per README); by Together AI.",
+   "tags": [
+    "agent-skill",
+    "claude-code",
+    "anti-slop",
+    "themes",
+    "audit"
+   ],
+   "author": "Nutlope",
+   "source": {
+    "post": "https://x.com/BenjaminUIX/status/2127296828081357196",
+    "repo": "https://github.com/Nutlope/hallmark"
+   },
+   "files": [],
+   "dependencies": [],
+   "install": "npx skills add nutlope/hallmark -g   # README also asks for: npm i -g puppeteer-core",
+   "usage": "After installing, ask your agent to use the skill by name.",
+   "license": {
+    "spdx": "MIT",
+    "class": "open-source",
+    "commercial_use": true,
+    "notes": "MIT (LICENSE read 2026-12-02). Photos inserted into pages are 'openly licensed' per the README - check each photo's license and credit before shipping. SECURITY: installing an agent skill gives it instructions that run with your agent's permissions - read SKILL.md and any scripts before installing (only README and LICENSE were read in this run)."
+   },
+   "pricing": "free",
+   "cost_class": "light",
+   "cost_basis": "estimate (role); skills are text/instructions, the work they trigger may be heavy",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-license-file",
+   "applications": [
+    "Distinctive themes, redesign and audit"
+   ],
+   "notes": "README mentions a global npm install of puppeteer-core: that is third-party code installed globally - review first."
+  },
+  {
+   "id": "ai-skill.website-cloner",
+   "name": "AI Website Cloner Template",
+   "type": "ai-skill",
+   "category": "ai-skills",
+   "description": "Template that lets a coding agent recreate any website from a URL as a clean Next.js app (best with Claude Code + Opus 5.5 per README).",
+   "tags": [
+    "agent-skill",
+    "claude-code",
+    "cloning",
+    "nextjs",
+    "template"
+   ],
+   "author": "JCodesMore",
+   "source": {
+    "post": "https://x.com/BenjaminUIX/status/2127296828081357196",
+    "repo": "https://github.com/JCodesMore/ai-website-cloner-template"
+   },
+   "files": [],
+   "dependencies": [],
+   "install": "Use the GitHub template (see README); no install command found",
+   "usage": "After installing, ask your agent to use the skill by name.",
+   "license": {
+    "spdx": "MIT",
+    "class": "open-source",
+    "commercial_use": true,
+    "notes": "MIT (LICENSE read 2026-12-02). LEGAL: cloning a site you do not own can infringe copyright, trademarks and terms of service. Use only on your own sites or with permission; the library does NOT recommend using it to copy third-party designs. SECURITY: installing an agent skill gives it instructions that run with your agent's permissions - read SKILL.md and any scripts before installing (only README and LICENSE were read in this run)."
+   },
+   "pricing": "free",
+   "cost_class": "moderate",
+   "cost_basis": "estimate (role); skills are text/instructions, the work they trigger may be heavy",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-license-file",
+   "applications": [
+    "Rebuilding your own legacy site as Next.js"
+   ]
+  },
+  {
+   "id": "ai-skill.frontend-slides",
+   "name": "Frontend Slides",
+   "type": "ai-skill",
+   "category": "ai-skills",
+   "description": "Coding-agent skill that creates HTML presentations from scratch or by converting PowerPoint files; packaged as a Claude Code plugin.",
+   "tags": [
+    "agent-skill",
+    "claude-code",
+    "slides",
+    "html",
+    "presentations"
+   ],
+   "author": "zarazhangrui",
+   "source": {
+    "post": "https://x.com/BenjaminUIX/status/2127296828081357196",
+    "repo": "https://github.com/zarazhangrui/frontend-slides"
+   },
+   "files": [],
+   "dependencies": [],
+   "install": "/plugin marketplace add https://github.com/zarazhangrui/frontend-slides   # then /plugin install frontend-slides@frontend-slides",
+   "usage": "After installing, ask your agent to use the skill by name.",
+   "license": {
+    "spdx": "MIT",
+    "class": "open-source",
+    "commercial_use": true,
+    "notes": "MIT (LICENSE read 2026-12-02). SECURITY: installing an agent skill gives it instructions that run with your agent's permissions - read SKILL.md and any scripts before installing (only README and LICENSE were read in this run)."
+   },
+   "pricing": "free",
+   "cost_class": "light",
+   "cost_basis": "estimate (role); skills are text/instructions, the work they trigger may be heavy",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-license-file",
+   "applications": [
+    "HTML slide decks"
+   ]
+  },
+  {
+   "id": "ai-skill.krehel-skills",
+   "name": "Jakub Krehel's skills",
+   "type": "ai-skill",
+   "category": "ai-skills",
+   "description": "Collection of agent skills covering UI, motion, typography, colors, accessibility, layout and product writing, from the author of the interfaces.dev design-engineering magazine.",
+   "tags": [
+    "agent-skill",
+    "claude-code",
+    "motion",
+    "typography",
+    "accessibility",
+    "ui"
+   ],
+   "author": "jakubkrehel",
+   "source": {
+    "post": "https://x.com/BenjaminUIX/status/2127296828081357196",
+    "repo": "https://github.com/jakubkrehel/skills"
+   },
+   "files": [],
+   "dependencies": [],
+   "install": "npx skills add jakubkrehel/skills",
+   "usage": "After installing, ask your agent to use the skill by name.",
+   "license": {
+    "spdx": "MIT",
+    "class": "open-source",
+    "commercial_use": true,
+    "notes": "MIT (LICENSE read 2026-12-02). SECURITY: installing an agent skill gives it instructions that run with your agent's permissions - read SKILL.md and any scripts before installing (only README and LICENSE were read in this run)."
+   },
+   "pricing": "free",
+   "cost_class": "light",
+   "cost_basis": "estimate (role); skills are text/instructions, the work they trigger may be heavy",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-license-file",
+   "applications": [
+    "Polishing interface details"
+   ]
+  },
+  {
+   "id": "ai-skill.scroll-world",
+   "name": "scroll-world",
+   "type": "ai-skill",
+   "category": "ai-skills",
+   "description": "Agent skill that builds an immersive scroll-scrubbed 'fly-through' landing page for any industry or brand.",
+   "tags": [
+    "agent-skill",
+    "claude-code",
+    "scroll",
+    "landing-page",
+    "3d"
+   ],
+   "author": "oso95",
+   "source": {
+    "post": "https://x.com/BenjaminUIX/status/2127296828081357196",
+    "repo": "https://github.com/oso95/scroll-world"
+   },
+   "files": [],
+   "dependencies": [],
+   "install": "/plugin marketplace add oso95/scroll-world   # or: npx skills add oso95/scroll-world",
+   "usage": "After installing, ask your agent to use the skill by name.",
+   "license": {
+    "spdx": "MIT",
+    "class": "open-source",
+    "commercial_use": true,
+    "notes": "MIT (LICENSE read 2026-12-02). SECURITY: installing an agent skill gives it instructions that run with your agent's permissions - read SKILL.md and any scripts before installing (only README and LICENSE were read in this run)."
+   },
+   "pricing": "free",
+   "cost_class": "heavy",
+   "cost_basis": "estimate (role); skills are text/instructions, the work they trigger may be heavy",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-license-file",
+   "applications": [
+    "Cinematic scroll landing pages"
+   ],
+   "notes": "Scroll-scrubbed video/3D pages are heavy on low-end phones: provide a static fallback."
+  },
+  {
+   "id": "ai-skill.stitch-skills",
+   "name": "Stitch Skills (Google Labs)",
+   "type": "ai-skill",
+   "category": "ai-skills",
+   "description": "Collection of agent skills and plugins for Google Stitch, following the Agent Skills open standard; requires the Stitch MCP server.",
+   "tags": [
+    "agent-skill",
+    "claude-code",
+    "google-stitch",
+    "mcp",
+    "design"
+   ],
+   "author": "google-labs-code",
+   "source": {
+    "post": "https://x.com/BenjaminUIX/status/2127296828081357196",
+    "repo": "https://github.com/google-labs-code/stitch-skills"
+   },
+   "files": [],
+   "dependencies": [],
+   "install": "npx skills add google-labs-code/stitch-skills --skill '*'",
+   "usage": "After installing, ask your agent to use the skill by name.",
+   "license": {
+    "spdx": "Apache-2.0",
+    "class": "open-source",
+    "commercial_use": true,
+    "notes": "Apache-2.0 (LICENSE read 2026-12-02). Requires the Stitch MCP server (Google account/terms apply). SECURITY: installing an agent skill gives it instructions that run with your agent's permissions - read SKILL.md and any scripts before installing (only README and LICENSE were read in this run)."
+   },
+   "pricing": "free",
+   "cost_class": "light",
+   "cost_basis": "estimate (role); skills are text/instructions, the work they trigger may be heavy",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-license-file",
+   "applications": [
+    "Generating UI with Google Stitch"
+   ]
+  },
+  {
+   "id": "site.refero-styles",
+   "name": "Refero Styles",
+   "type": "website",
+   "category": "integrations",
+   "description": "Library of real website styles with AI-readable DESIGN.md files (colors, typography, spacing); the post claims 2,000+ styles; marked Beta on the page.",
+   "tags": [
+    "site",
+    "design-md",
+    "styles",
+    "reference",
+    "agents"
+   ],
+   "author": null,
+   "source": {
+    "post": "https://x.com/GaoShanZkk/status/2127793230221807797",
+    "site": "https://styles.refero.design"
+   },
+   "files": [],
+   "dependencies": [],
+   "install": null,
+   "usage": null,
+   "license": {
+    "spdx": "unknown",
+    "class": "unknown",
+    "commercial_use": null,
+    "notes": "Terms not reviewed. DESIGN.md files describe styles of real products owned by their companies - use them as reference, not to imitate a brand."
+   },
+   "pricing": "unknown",
+   "cost_class": "light",
+   "cost_basis": "estimate (role)",
+   "mobile_ok": null,
+   "status": "ready",
+   "origin": "third-party-reference",
+   "verification": "verified-site-reachable",
+   "applications": [
+    "Giving an agent a concrete design direction"
+   ],
+   "notes": "The '2000+' number from the post was not found on the homepage. Access/pricing not stated on the pages read."
+  },
+  {
+   "id": "site.scrolltide",
+   "name": "Scrolltide",
+   "type": "website",
+   "category": "integrations",
+   "description": "Library of scroll-driven website templates and AI prompts (170 templates and 134 components per the homepage); early-access lifetime offer $299 one-time (read 2026-12-02).",
+   "tags": [
+    "site",
+    "prompts",
+    "scroll",
+    "templates",
+    "3d",
+    "paid"
+   ],
+   "author": null,
+   "source": {
+    "post": "https://x.com/GaoShanZkk/status/2127793230221807797",
+    "site": "https://www.scrolltide.co"
+   },
+   "files": [],
+   "dependencies": [],
+   "install": null,
+   "usage": null,
+   "license": {
+    "spdx": "proprietary",
+    "class": "proprietary",
+    "commercial_use": null,
+    "notes": "Paid prompts/templates; commercial terms not reviewed."
+   },
+   "pricing": "paid",
+   "cost_class": "heavy",
+   "cost_basis": "estimate (role)",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-site-pricing-text",
+   "applications": [
+    "Cinematic landing pages (paid)"
+   ],
+   "notes": "Scroll-driven pages with 3D are heavy on low-end devices."
+  },
+  {
+   "id": "site.scroll-shaders",
+   "name": "Scroll Shaders",
+   "type": "website",
+   "category": "integrations",
+   "description": "Seamless-loop WebGL shaders and shader components (React/HTML code or MP4); homepage says 117 shaders (and 164 in another place); launch offer lifetime $239, monthly $29 (read 2026-12-02). See shader.fluid-gradient for an original lightweight alternative.",
+   "tags": [
+    "site",
+    "webgl",
+    "shaders",
+    "backgrounds",
+    "paid"
+   ],
+   "author": null,
+   "source": {
+    "post": "https://x.com/GaoShanZkk/status/2127793230221807797",
+    "site": "https://scrollshaders.com"
+   },
+   "files": [],
+   "dependencies": [],
+   "install": null,
+   "usage": null,
+   "license": {
+    "spdx": "proprietary",
+    "class": "proprietary",
+    "commercial_use": null,
+    "notes": "Paid; you may not assume reuse rights beyond the plan terms (not reviewed)."
+   },
+   "pricing": "paid",
+   "cost_class": "heavy",
+   "cost_basis": "estimate (role)",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-site-pricing-text",
+   "applications": [
+    "Shader backgrounds (paid)"
+   ],
+   "notes": "Shaders cost GPU time: prefer low render scale and pause offscreen. The post says '117 shaders / 11 styles'; the page shows both 117 and 164 shader counts."
+  },
+  {
+   "id": "site.cta-gallery",
+   "name": "CTA.gallery",
+   "type": "website",
+   "category": "integrations",
+   "description": "Gallery of call-to-action design inspiration (buttons, call-to-buy, download, forms, modals, newsletter, pricing) with a few templates.",
+   "tags": [
+    "site",
+    "inspiration",
+    "cta",
+    "ui-patterns"
+   ],
+   "author": null,
+   "source": {
+    "post": "https://x.com/GaoShanZkk/status/2127793230221807797",
+    "site": "https://www.cta.gallery"
+   },
+   "files": [],
+   "dependencies": [],
+   "install": null,
+   "usage": null,
+   "license": {
+    "spdx": "n/a",
+    "class": "unspecified",
+    "commercial_use": null,
+    "notes": "Inspiration gallery; examples belong to their authors."
+   },
+   "pricing": "free",
+   "cost_class": "light",
+   "cost_basis": "estimate (role)",
+   "mobile_ok": null,
+   "status": "ready",
+   "origin": "third-party-reference",
+   "verification": "verified-site-reachable",
+   "applications": [
+    "Reference for buttons and conversion blocks"
+   ],
+   "notes": "Pricing/access model not stated on the pages read."
+  },
+  {
+   "id": "site.footer-design",
+   "name": "Footer Design",
+   "type": "website",
+   "category": "integrations",
+   "description": "Gallery of website footer inspiration, filterable by type and style (typographic, grid, animated, dark…).",
+   "tags": [
+    "site",
+    "inspiration",
+    "footer",
+    "ui-patterns"
+   ],
+   "author": null,
+   "source": {
+    "post": "https://x.com/GaoShanZkk/status/2127793230221807797",
+    "site": "https://www.footer.design"
+   },
+   "files": [],
+   "dependencies": [],
+   "install": null,
+   "usage": null,
+   "license": {
+    "spdx": "n/a",
+    "class": "unspecified",
+    "commercial_use": null,
+    "notes": "Inspiration gallery; examples belong to their authors."
+   },
+   "pricing": "free",
+   "cost_class": "light",
+   "cost_basis": "estimate (role)",
+   "mobile_ok": null,
+   "status": "ready",
+   "origin": "third-party-reference",
+   "verification": "verified-site-reachable",
+   "applications": [
+    "Reference for footer design"
+   ],
+   "notes": "Pricing/access model not stated on the pages read."
   }
  ]
 }

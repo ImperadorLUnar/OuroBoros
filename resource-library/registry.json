@@ -2,27 +2,28 @@
   "schema_version": 1,
   "name": "resource-library",
   "generated_by": "tools/build.mjs",
-  "sources_analyzed": 16,
+  "sources_analyzed": 22,
   "counts": {
-    "color-palette": 5,
-    "color-ramp": 30,
-    "font": 24,
-    "font-pairing": 6,
-    "gradient": 10,
+    "color-palette": 8,
+    "color-ramp": 43,
+    "font": 32,
+    "font-pairing": 7,
+    "gradient": 30,
     "animation": 14,
     "effect": 2,
+    "shader": 1,
     "ui-component": 2,
     "design-system": 1,
     "tool": 9,
-    "ai-skill": 1,
+    "ai-skill": 11,
     "library": 28,
     "ui-kit": 11,
-    "website": 9,
+    "website": 14,
     "design-tool": 4,
     "ai-model": 7,
     "asset": 1
   },
-  "total": 164,
+  "total": 225,
   "resources": [
     {
       "id": "palette.volkan-clean",
@@ -1718,6 +1719,408 @@
       }
     },
     {
+      "id": "font.big-shoulders",
+      "name": "Big Shoulders (Display)",
+      "type": "font",
+      "category": "typography",
+      "description": "display condensed typeface shown as the brand font of Pump.fun. condensed display headlines (shown as the real Pump.fun typeface, body in Geist)",
+      "tags": [
+        "font",
+        "typography",
+        "display condensed",
+        "sans-serif",
+        "free",
+        "pump.fun"
+      ],
+      "author": "Patric King",
+      "source": {
+        "post": "https://x.com/ftosol/status/2127453582240915671",
+        "site": "https://fonts.google.com/specimen/Big+Shoulders+Display",
+        "brand": "Pump.fun (pump.fun)"
+      },
+      "files": [
+        "typography/fonts.json"
+      ],
+      "dependencies": [],
+      "install": "@import url(\"https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@400;500;600;700&display=swap\"); font-family:\"Big Shoulders Display\"",
+      "usage": "font-family:\"Big Shoulders Display\",sans-serif",
+      "license": {
+        "spdx": "OFL 1.1",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": ""
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "image-claim",
+      "verification": "author-claim-from-image",
+      "applications": [
+        "condensed display headlines (shown as the real Pump.fun typeface, body in Geist)"
+      ],
+      "i18n": {
+        "pt": {
+          "description": "Fonte display condensed, exibida como fonte da marca Pump.fun. Títulos condensados de exibição (exibida como a fonte real do Pump.fun, com corpo em Geist).",
+          "applications": [
+            "títulos condensados de exibição (exibida como a fonte real do Pump.fun, com corpo em Geist)"
+          ]
+        }
+      }
+    },
+    {
+      "id": "font.aeonik",
+      "name": "Aeonik",
+      "type": "font",
+      "category": "typography",
+      "description": "geometric typeface shown as the brand font of Fomo. brand typeface - paid/commercial",
+      "tags": [
+        "font",
+        "typography",
+        "geometric",
+        "sans-serif",
+        "paid-or-proprietary",
+        "fomo"
+      ],
+      "author": "M. Bloom & J. Leadbeater",
+      "source": {
+        "post": "https://x.com/ftosol/status/2127453582240915671",
+        "site": null,
+        "brand": "Fomo (fomo.family)"
+      },
+      "files": [
+        "typography/fonts.json"
+      ],
+      "dependencies": [],
+      "install": "Not downloadable. Use free alternative: font.outfit",
+      "usage": "font-family:\"Aeonik\",sans-serif",
+      "license": {
+        "spdx": "Commercial",
+        "class": "proprietary",
+        "commercial_use": false,
+        "notes": "Not licensed for use via this library."
+      },
+      "pricing": "proprietary",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "reference-only",
+      "origin": "image-claim",
+      "verification": "author-claim-from-image",
+      "free_alternative": "font.outfit",
+      "applications": [
+        "brand typeface - paid/commercial"
+      ],
+      "i18n": {
+        "pt": {
+          "description": "Fonte geometric, exibida como fonte da marca Fomo. Fonte da marca — paga/comercial.",
+          "applications": [
+            "fonte da marca — paga/comercial"
+          ],
+          "license_notes": "Sem licença para uso por esta biblioteca."
+        }
+      }
+    },
+    {
+      "id": "font.teodor",
+      "name": "Teodor",
+      "type": "font",
+      "category": "typography",
+      "description": "serif typeface shown as the brand font of Hyperliquid. brand serif - paid/commercial (body in ABC Diatype)",
+      "tags": [
+        "font",
+        "typography",
+        "serif",
+        "serif",
+        "paid-or-proprietary",
+        "hyperliquid"
+      ],
+      "author": "Martin Vácha",
+      "source": {
+        "post": "https://x.com/ftosol/status/2127453582240915671",
+        "site": null,
+        "brand": "Hyperliquid (hyperliquid.xyz)"
+      },
+      "files": [
+        "typography/fonts.json"
+      ],
+      "dependencies": [],
+      "install": "Not downloadable. Use free alternative: font.newsreader",
+      "usage": "font-family:\"Teodor\",serif",
+      "license": {
+        "spdx": "Commercial",
+        "class": "proprietary",
+        "commercial_use": false,
+        "notes": "Not licensed for use via this library."
+      },
+      "pricing": "proprietary",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "reference-only",
+      "origin": "image-claim",
+      "verification": "author-claim-from-image",
+      "free_alternative": "font.newsreader",
+      "applications": [
+        "brand serif - paid/commercial (body in ABC Diatype)"
+      ],
+      "i18n": {
+        "pt": {
+          "description": "Fonte serif, exibida como fonte da marca Hyperliquid. Serifa da marca — paga/comercial (corpo em ABC Diatype).",
+          "applications": [
+            "serifa da marca — paga/comercial (corpo em ABC Diatype)"
+          ],
+          "license_notes": "Sem licença para uso por esta biblioteca."
+        }
+      }
+    },
+    {
+      "id": "font.phantom-sans",
+      "name": "Phantom (custom sans)",
+      "type": "font",
+      "category": "typography",
+      "description": "custom typeface shown as the brand font of Phantom. brand typeface - custom, not downloadable",
+      "tags": [
+        "font",
+        "typography",
+        "custom",
+        "sans-serif",
+        "paid-or-proprietary",
+        "phantom"
+      ],
+      "author": "F37 Foundry",
+      "source": {
+        "post": "https://x.com/ftosol/status/2127453582240915671",
+        "site": null,
+        "brand": "Phantom (phantom.com)"
+      },
+      "files": [
+        "typography/fonts.json"
+      ],
+      "dependencies": [],
+      "install": "Not downloadable. Use free alternative: font.figtree",
+      "usage": "font-family:\"Phantom\",sans-serif",
+      "license": {
+        "spdx": "Proprietary",
+        "class": "proprietary",
+        "commercial_use": false,
+        "notes": "Not licensed for use via this library."
+      },
+      "pricing": "proprietary",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "reference-only",
+      "origin": "image-claim",
+      "verification": "author-claim-from-image",
+      "free_alternative": "font.figtree",
+      "applications": [
+        "brand typeface - custom, not downloadable"
+      ],
+      "i18n": {
+        "pt": {
+          "description": "Fonte custom, exibida como fonte da marca Phantom. Fonte da marca — personalizada, não baixável.",
+          "applications": [
+            "fonte da marca — personalizada, não baixável"
+          ],
+          "license_notes": "Sem licença para uso por esta biblioteca."
+        }
+      }
+    },
+    {
+      "id": "font.diatype",
+      "name": "ABC Diatype",
+      "type": "font",
+      "category": "typography",
+      "description": "grotesk typeface shown as the brand font of Solana. brand grotesk - paid/commercial",
+      "tags": [
+        "font",
+        "typography",
+        "grotesk",
+        "sans-serif",
+        "paid-or-proprietary",
+        "solana"
+      ],
+      "author": "J. Breyer & F. Harb",
+      "source": {
+        "post": "https://x.com/ftosol/status/2127453582240915671",
+        "site": null,
+        "brand": "Solana (solana.com)"
+      },
+      "files": [
+        "typography/fonts.json"
+      ],
+      "dependencies": [],
+      "install": "Not downloadable. Use free alternative: font.hanken-grotesk",
+      "usage": "font-family:\"ABC Diatype\",sans-serif",
+      "license": {
+        "spdx": "Commercial",
+        "class": "proprietary",
+        "commercial_use": false,
+        "notes": "Not licensed for use via this library."
+      },
+      "pricing": "proprietary",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "reference-only",
+      "origin": "image-claim",
+      "verification": "author-claim-from-image",
+      "free_alternative": "font.hanken-grotesk",
+      "applications": [
+        "brand grotesk - paid/commercial"
+      ],
+      "i18n": {
+        "pt": {
+          "description": "Fonte grotesk, exibida como fonte da marca Solana. Grotesca da marca — paga/comercial.",
+          "applications": [
+            "grotesca da marca — paga/comercial"
+          ],
+          "license_notes": "Sem licença para uso por esta biblioteca."
+        }
+      }
+    },
+    {
+      "id": "font.newsreader",
+      "name": "Newsreader",
+      "type": "font",
+      "category": "typography",
+      "description": "serif typeface. free stand-in named by the author for Teodor",
+      "tags": [
+        "font",
+        "typography",
+        "serif",
+        "serif",
+        "free"
+      ],
+      "author": "Production Type",
+      "source": {
+        "post": "https://x.com/ftosol/status/2127453582240915671",
+        "site": "https://fonts.google.com/specimen/Newsreader"
+      },
+      "files": [
+        "typography/fonts.json"
+      ],
+      "dependencies": [],
+      "install": "@import url(\"https://fonts.googleapis.com/css2?family=Newsreader:wght@400;500;600;700&display=swap\"); font-family:\"Newsreader\"",
+      "usage": "font-family:\"Newsreader\",serif",
+      "license": {
+        "spdx": "OFL 1.1",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": ""
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "image-claim",
+      "verification": "author-claim-from-image",
+      "applications": [
+        "free stand-in named by the author for Teodor"
+      ],
+      "i18n": {
+        "pt": {
+          "description": "Fonte serif. Alternativa gratuita indicada pelo autor para Teodor.",
+          "applications": [
+            "alternativa gratuita indicada pelo autor para Teodor"
+          ]
+        }
+      }
+    },
+    {
+      "id": "font.hanken-grotesk",
+      "name": "Hanken Grotesk",
+      "type": "font",
+      "category": "typography",
+      "description": "grotesk typeface. free stand-in named by the author for ABC Diatype (and for Teodor's body face)",
+      "tags": [
+        "font",
+        "typography",
+        "grotesk",
+        "sans-serif",
+        "free"
+      ],
+      "author": "Hanken Design Co.",
+      "source": {
+        "post": "https://x.com/ftosol/status/2127453582240915671",
+        "site": "https://fonts.google.com/specimen/Hanken+Grotesk"
+      },
+      "files": [
+        "typography/fonts.json"
+      ],
+      "dependencies": [],
+      "install": "@import url(\"https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap\"); font-family:\"Hanken Grotesk\"",
+      "usage": "font-family:\"Hanken Grotesk\",sans-serif",
+      "license": {
+        "spdx": "OFL 1.1",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": ""
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "image-claim",
+      "verification": "author-claim-from-image",
+      "applications": [
+        "free stand-in named by the author for ABC Diatype (and for Teodor's body face)"
+      ],
+      "i18n": {
+        "pt": {
+          "description": "Fonte grotesk. Alternativa gratuita indicada pelo autor para ABC Diatype (e para o corpo da Teodor).",
+          "applications": [
+            "alternativa gratuita indicada pelo autor para ABC Diatype (e para o corpo da Teodor)"
+          ]
+        }
+      }
+    },
+    {
+      "id": "font.figtree",
+      "name": "Figtree",
+      "type": "font",
+      "category": "typography",
+      "description": "geometric typeface. free stand-in named by the author for the Phantom wallet typeface",
+      "tags": [
+        "font",
+        "typography",
+        "geometric",
+        "sans-serif",
+        "free"
+      ],
+      "author": "Erik Kennedy",
+      "source": {
+        "post": "https://x.com/ftosol/status/2127453582240915671",
+        "site": "https://fonts.google.com/specimen/Figtree"
+      },
+      "files": [
+        "typography/fonts.json"
+      ],
+      "dependencies": [],
+      "install": "@import url(\"https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap\"); font-family:\"Figtree\"",
+      "usage": "font-family:\"Figtree\",sans-serif",
+      "license": {
+        "spdx": "OFL 1.1",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": ""
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "image-claim",
+      "verification": "author-claim-from-image",
+      "applications": [
+        "free stand-in named by the author for the Phantom wallet typeface"
+      ],
+      "i18n": {
+        "pt": {
+          "description": "Fonte geometric. Alternativa gratuita indicada pelo autor para a fonte da carteira Phantom.",
+          "applications": [
+            "alternativa gratuita indicada pelo autor para a fonte da carteira Phantom"
+          ]
+        }
+      }
+    },
+    {
       "id": "pair.editorial-clean",
       "name": "Editorial clean",
       "type": "font-pairing",
@@ -1954,6 +2357,46 @@
       "i18n": {
         "pt": {
           "description": "Clima de pesquisa em IA editorial usando só fontes OFL."
+        }
+      }
+    },
+    {
+      "id": "pair.crypto-display",
+      "name": "Bold condensed + Geist",
+      "type": "font-pairing",
+      "category": "typography",
+      "description": "Loud, meme-era landing pages and consumer finance; condensed headline in Big Shoulders, Geist for body (as seen on the Pump.fun card).",
+      "tags": [
+        "pairing",
+        "typography"
+      ],
+      "author": "library (original combination)",
+      "source": {},
+      "files": [
+        "typography/fonts.json"
+      ],
+      "dependencies": [
+        "font.big-shoulders",
+        "font.geist",
+        "font.jetbrains-mono"
+      ],
+      "install": "see dependencies",
+      "usage": "display=font.big-shoulders, body=font.geist, mono=font.jetbrains-mono",
+      "license": {
+        "spdx": "see dependencies",
+        "class": "mixed",
+        "commercial_use": true,
+        "notes": ""
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "original-implementation",
+      "verification": "curated",
+      "i18n": {
+        "pt": {
+          "description": "Landing pages chamativas, da era dos memes, e finanças de consumo; título condensado em Big Shoulders e Geist no corpo (como no cartão do Pump.fun)."
         }
       }
     },
@@ -3367,6 +3810,1545 @@
       }
     },
     {
+      "id": "palette.scientific-colormaps",
+      "name": "10 Scientific Colormaps (6 stops each)",
+      "type": "color-palette",
+      "category": "colors",
+      "description": "10 perceptually-uniform scientific colormaps (Magma, Inferno, Rocket, Flare, Plasma, Cividis, Viridis, Crest, Mako, Turbo) as 6-stop CSS gradients; designed to avoid the muddy grey-brown midpoint of naive gradients and to be readable with color-vision deficiency (flagged per map).",
+      "tags": [
+        "palette",
+        "gradient",
+        "colormap",
+        "data-viz",
+        "accessibility",
+        "cvd-safe",
+        "matplotlib",
+        "seaborn"
+      ],
+      "author": "@double_burger_2",
+      "source": {
+        "post": "https://x.com/double_burger_2/status/2127600726876864908"
+      },
+      "files": [
+        "colors/scientific-colormaps.json",
+        "design-tokens/tokens.css"
+      ],
+      "dependencies": [],
+      "install": "tokens.css",
+      "usage": "background: var(--cm-magma)",
+      "license": {
+        "spdx": "mixed (CC0 / BSD-3 / Apache-2.0)",
+        "class": "mixed",
+        "commercial_use": true,
+        "notes": "Per-colormap licenses are listed in each gradient.* entry. Only 6 sampled stops per map are stored (facts), not the full 256-entry tables."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "library-verified",
+      "applications": [
+        "Heat maps and charts",
+        "Dark hero backgrounds",
+        "Accessible data visualization"
+      ],
+      "i18n": {
+        "pt": {
+          "description": "10 colormaps científicos perceptualmente uniformes (Magma, Inferno, Rocket, Flare, Plasma, Cividis, Viridis, Crest, Mako, Turbo) como gradientes CSS de 6 paradas; feitos para evitar o ponto médio sujo, cinza-amarronado, de gradientes ingênuos e para serem legíveis com daltonismo (indicado em cada mapa).",
+          "applications": [
+            "Mapas de calor e gráficos",
+            "Fundos de hero escuros",
+            "Visualização de dados acessível"
+          ],
+          "license_notes": "As licenças por colormap estão em cada entrada gradient.*. Só 6 paradas amostradas por mapa são guardadas (fatos), não as tabelas completas de 256 entradas."
+        }
+      }
+    },
+    {
+      "id": "gradient.cm.magma",
+      "name": "Magma (colormap)",
+      "type": "gradient",
+      "category": "colors",
+      "description": "matplotlib colormap, CVD-safe; light to dark #FCFDBF → #FE9F6D → #DE4968 → #8C2981 → #3B0F70 → #000004; OKLCH lightness 98→5. Use: dark hero glows, heat maps.",
+      "tags": [
+        "gradient",
+        "colormap",
+        "magma",
+        "matplotlib",
+        "cvd-safe"
+      ],
+      "author": "@double_burger_2",
+      "source": {
+        "post": "https://x.com/double_burger_2/status/2127600726876864908"
+      },
+      "files": [
+        "colors/scientific-colormaps.json"
+      ],
+      "dependencies": [],
+      "install": "tokens.css",
+      "usage": "background: var(--cm-magma)",
+      "license": {
+        "spdx": "CC0-1.0",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "License label as printed in the post (CC0). The matplotlib colormaps are documented by their authors as CC0, but this was not verified from a license file in this run."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "library-verified",
+      "parent": "palette.scientific-colormaps",
+      "i18n": {
+        "pt": {
+          "description": "Colormap da família matplotlib, seguro para daltonismo; do claro ao escuro #FCFDBF → #FE9F6D → #DE4968 → #8C2981 → #3B0F70 → #000004; luminosidade OKLCH 98→5. Uso: brilhos de hero escuro, mapas de calor."
+        }
+      }
+    },
+    {
+      "id": "gradient.cm.inferno",
+      "name": "Inferno (colormap)",
+      "type": "gradient",
+      "category": "colors",
+      "description": "matplotlib colormap, CVD-safe; light to dark #FCFFA4 → #FCA50A → #DD513A → #932667 → #420A68 → #000004; OKLCH lightness 98→5. Use: high-energy visuals, dashboards.",
+      "tags": [
+        "gradient",
+        "colormap",
+        "inferno",
+        "matplotlib",
+        "cvd-safe"
+      ],
+      "author": "@double_burger_2",
+      "source": {
+        "post": "https://x.com/double_burger_2/status/2127600726876864908"
+      },
+      "files": [
+        "colors/scientific-colormaps.json"
+      ],
+      "dependencies": [],
+      "install": "tokens.css",
+      "usage": "background: var(--cm-inferno)",
+      "license": {
+        "spdx": "CC0-1.0",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "License label as printed in the post (CC0). The matplotlib colormaps are documented by their authors as CC0, but this was not verified from a license file in this run."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "library-verified",
+      "parent": "palette.scientific-colormaps",
+      "i18n": {
+        "pt": {
+          "description": "Colormap da família matplotlib, seguro para daltonismo; do claro ao escuro #FCFFA4 → #FCA50A → #DD513A → #932667 → #420A68 → #000004; luminosidade OKLCH 98→5. Uso: visuais de alta energia, dashboards."
+        }
+      }
+    },
+    {
+      "id": "gradient.cm.rocket",
+      "name": "Rocket (colormap)",
+      "type": "gradient",
+      "category": "colors",
+      "description": "seaborn colormap, CVD-safe; light to dark #FAEBDD → #F69C73 → #E83F3F → #A11A5B → #4C1D4B → #03051A; OKLCH lightness 95→13. Use: editorial posters, consumer brands.",
+      "tags": [
+        "gradient",
+        "colormap",
+        "rocket",
+        "seaborn",
+        "cvd-safe"
+      ],
+      "author": "@double_burger_2",
+      "source": {
+        "post": "https://x.com/double_burger_2/status/2127600726876864908"
+      },
+      "files": [
+        "colors/scientific-colormaps.json"
+      ],
+      "dependencies": [],
+      "install": "tokens.css",
+      "usage": "background: var(--cm-rocket)",
+      "license": {
+        "spdx": "BSD-3-Clause",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "seaborn is BSD-3-Clause (LICENSE.md read 2026-12-02); keep its copyright notice if you copy the seaborn data."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "library-verified",
+      "parent": "palette.scientific-colormaps",
+      "i18n": {
+        "pt": {
+          "description": "Colormap da família seaborn, seguro para daltonismo; do claro ao escuro #FAEBDD → #F69C73 → #E83F3F → #A11A5B → #4C1D4B → #03051A; luminosidade OKLCH 95→13. Uso: pôsteres editoriais, marcas de consumo."
+        }
+      }
+    },
+    {
+      "id": "gradient.cm.flare",
+      "name": "Flare (colormap)",
+      "type": "gradient",
+      "category": "colors",
+      "description": "seaborn colormap, CVD-safe; light to dark #EDB081 → #E77E63 → #D64F5F → #AA3A6E → #7A2E70 → #4B2362; OKLCH lightness 80→34. Use: card gradients, sunset backgrounds.",
+      "tags": [
+        "gradient",
+        "colormap",
+        "flare",
+        "seaborn",
+        "cvd-safe"
+      ],
+      "author": "@double_burger_2",
+      "source": {
+        "post": "https://x.com/double_burger_2/status/2127600726876864908"
+      },
+      "files": [
+        "colors/scientific-colormaps.json"
+      ],
+      "dependencies": [],
+      "install": "tokens.css",
+      "usage": "background: var(--cm-flare)",
+      "license": {
+        "spdx": "BSD-3-Clause",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "seaborn is BSD-3-Clause (LICENSE.md read 2026-12-02); keep its copyright notice if you copy the seaborn data."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "library-verified",
+      "parent": "palette.scientific-colormaps",
+      "i18n": {
+        "pt": {
+          "description": "Colormap da família seaborn, seguro para daltonismo; do claro ao escuro #EDB081 → #E77E63 → #D64F5F → #AA3A6E → #7A2E70 → #4B2362; luminosidade OKLCH 80→34. Uso: gradientes de cards, fundos de pôr do sol."
+        }
+      }
+    },
+    {
+      "id": "gradient.cm.plasma",
+      "name": "Plasma (colormap)",
+      "type": "gradient",
+      "category": "colors",
+      "description": "matplotlib colormap, CVD-safe; light to dark #F0F921 → #FCA636 → #E16462 → #B12A90 → #6A00A8 → #0D0887; OKLCH lightness 94→29. Use: tech launch pages, AI chart badges.",
+      "tags": [
+        "gradient",
+        "colormap",
+        "plasma",
+        "matplotlib",
+        "cvd-safe"
+      ],
+      "author": "@double_burger_2",
+      "source": {
+        "post": "https://x.com/double_burger_2/status/2127600726876864908"
+      },
+      "files": [
+        "colors/scientific-colormaps.json"
+      ],
+      "dependencies": [],
+      "install": "tokens.css",
+      "usage": "background: var(--cm-plasma)",
+      "license": {
+        "spdx": "CC0-1.0",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "License label as printed in the post (CC0). The matplotlib colormaps are documented by their authors as CC0, but this was not verified from a license file in this run."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "library-verified",
+      "parent": "palette.scientific-colormaps",
+      "i18n": {
+        "pt": {
+          "description": "Colormap da família matplotlib, seguro para daltonismo; do claro ao escuro #F0F921 → #FCA636 → #E16462 → #B12A90 → #6A00A8 → #0D0887; luminosidade OKLCH 94→29. Uso: páginas de lançamento tech, selos de gráficos de IA."
+        }
+      }
+    },
+    {
+      "id": "gradient.cm.cividis",
+      "name": "Cividis (colormap)",
+      "type": "gradient",
+      "category": "colors",
+      "description": "pnnl / mpl colormap, designed for 100% color-vision-deficiency readability; light to dark #FEE838 → #C8B866 → #948E77 → #666970 → #35456C → #00224E; OKLCH lightness 92→26. Use: financial dashboards, accessible charts.",
+      "tags": [
+        "gradient",
+        "colormap",
+        "cividis",
+        "pnnl",
+        "cvd-safe"
+      ],
+      "author": "@double_burger_2",
+      "source": {
+        "post": "https://x.com/double_burger_2/status/2127600726876864908"
+      },
+      "files": [
+        "colors/scientific-colormaps.json"
+      ],
+      "dependencies": [],
+      "install": "tokens.css",
+      "usage": "background: var(--cm-cividis)",
+      "license": {
+        "spdx": "CC0-1.0",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "License label as printed in the post (CC0). The matplotlib colormaps are documented by their authors as CC0, but this was not verified from a license file in this run."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "library-verified",
+      "parent": "palette.scientific-colormaps",
+      "i18n": {
+        "pt": {
+          "description": "Colormap da família pnnl / mpl, feito para leitura 100% acessível a daltonismo; do claro ao escuro #FEE838 → #C8B866 → #948E77 → #666970 → #35456C → #00224E; luminosidade OKLCH 92→26. Uso: dashboards financeiros, gráficos acessíveis."
+        }
+      }
+    },
+    {
+      "id": "gradient.cm.viridis",
+      "name": "Viridis (colormap)",
+      "type": "gradient",
+      "category": "colors",
+      "description": "matplotlib colormap, matplotlib default #1, CVD-safe; light to dark #FDE725 → #7AD151 → #22A884 → #2A788E → #414487 → #440154; OKLCH lightness 92→29. Use: data visualization default, SaaS metrics.",
+      "tags": [
+        "gradient",
+        "colormap",
+        "viridis",
+        "matplotlib",
+        "cvd-safe"
+      ],
+      "author": "@double_burger_2",
+      "source": {
+        "post": "https://x.com/double_burger_2/status/2127600726876864908"
+      },
+      "files": [
+        "colors/scientific-colormaps.json"
+      ],
+      "dependencies": [],
+      "install": "tokens.css",
+      "usage": "background: var(--cm-viridis)",
+      "license": {
+        "spdx": "CC0-1.0",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "License label as printed in the post (CC0). The matplotlib colormaps are documented by their authors as CC0, but this was not verified from a license file in this run."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "library-verified",
+      "parent": "palette.scientific-colormaps",
+      "i18n": {
+        "pt": {
+          "description": "Colormap da família matplotlib, padrão nº 1 do matplotlib, seguro para daltonismo; do claro ao escuro #FDE725 → #7AD151 → #22A884 → #2A788E → #414487 → #440154; luminosidade OKLCH 92→29. Uso: padrão de visualização de dados, métricas SaaS."
+        }
+      }
+    },
+    {
+      "id": "gradient.cm.crest",
+      "name": "Crest (colormap)",
+      "type": "gradient",
+      "category": "colors",
+      "description": "seaborn colormap, CVD-safe; light to dark #A5CD90 → #6DB290 → #44948F → #24768B → #215584 → #2C3172; OKLCH lightness 80→35. Use: health/medical UI, calm data panels.",
+      "tags": [
+        "gradient",
+        "colormap",
+        "crest",
+        "seaborn",
+        "cvd-safe"
+      ],
+      "author": "@double_burger_2",
+      "source": {
+        "post": "https://x.com/double_burger_2/status/2127600726876864908"
+      },
+      "files": [
+        "colors/scientific-colormaps.json"
+      ],
+      "dependencies": [],
+      "install": "tokens.css",
+      "usage": "background: var(--cm-crest)",
+      "license": {
+        "spdx": "BSD-3-Clause",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "seaborn is BSD-3-Clause (LICENSE.md read 2026-12-02); keep its copyright notice if you copy the seaborn data."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "library-verified",
+      "parent": "palette.scientific-colormaps",
+      "i18n": {
+        "pt": {
+          "description": "Colormap da família seaborn, seguro para daltonismo; do claro ao escuro #A5CD90 → #6DB290 → #44948F → #24768B → #215584 → #2C3172; luminosidade OKLCH 80→35. Uso: UI de saúde/medicina, painéis de dados calmos."
+        }
+      }
+    },
+    {
+      "id": "gradient.cm.mako",
+      "name": "Mako (colormap)",
+      "type": "gradient",
+      "category": "colors",
+      "description": "seaborn colormap, CVD-safe; light to dark #DEF5E5 → #60CEAC → #3497A9 → #395D9C → #382A54 → #0B0405; OKLCH lightness 95→12. Use: developer-tool dark backgrounds, terminals.",
+      "tags": [
+        "gradient",
+        "colormap",
+        "mako",
+        "seaborn",
+        "cvd-safe"
+      ],
+      "author": "@double_burger_2",
+      "source": {
+        "post": "https://x.com/double_burger_2/status/2127600726876864908"
+      },
+      "files": [
+        "colors/scientific-colormaps.json"
+      ],
+      "dependencies": [],
+      "install": "tokens.css",
+      "usage": "background: var(--cm-mako)",
+      "license": {
+        "spdx": "BSD-3-Clause",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "seaborn is BSD-3-Clause (LICENSE.md read 2026-12-02); keep its copyright notice if you copy the seaborn data."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "library-verified",
+      "parent": "palette.scientific-colormaps",
+      "i18n": {
+        "pt": {
+          "description": "Colormap da família seaborn, seguro para daltonismo; do claro ao escuro #DEF5E5 → #60CEAC → #3497A9 → #395D9C → #382A54 → #0B0405; luminosidade OKLCH 95→12. Uso: fundos escuros para ferramentas de desenvolvedor, terminais."
+        }
+      }
+    },
+    {
+      "id": "gradient.cm.turbo",
+      "name": "Turbo (colormap)",
+      "type": "gradient",
+      "category": "colors",
+      "description": "google ai colormap, rainbow (not CVD-safe); light to dark #30123B → #3E9BFE → #46F884 → #E1DD37 → #F05B12 → #7A0403; OKLCH lightness 25→37. Use: depth maps, replacement for the old 'jet' rainbow.",
+      "tags": [
+        "gradient",
+        "colormap",
+        "turbo",
+        "google ai",
+        "rainbow"
+      ],
+      "author": "@double_burger_2",
+      "source": {
+        "post": "https://x.com/double_burger_2/status/2127600726876864908"
+      },
+      "files": [
+        "colors/scientific-colormaps.json"
+      ],
+      "dependencies": [],
+      "install": "tokens.css",
+      "usage": "background: var(--cm-turbo)",
+      "license": {
+        "spdx": "Apache-2.0",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "License as printed in the post (Google AI Turbo colormap, Apache-2.0); not verified from a license file in this run. Keep the notice if you redistribute it."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "library-verified",
+      "parent": "palette.scientific-colormaps",
+      "i18n": {
+        "pt": {
+          "description": "Colormap da família google ai, arco-íris (não é seguro para daltonismo); do claro ao escuro #30123B → #3E9BFE → #46F884 → #E1DD37 → #F05B12 → #7A0403; luminosidade OKLCH 25→37. Uso: mapas de profundidade, substituto do antigo arco-íris 'jet'."
+        }
+      }
+    },
+    {
+      "id": "palette.metal-gradients",
+      "name": "Metal Gradient Library (10 gradients, 4 stops)",
+      "type": "color-palette",
+      "category": "colors",
+      "description": "10 metal-inspired vertical gradients (Stainless, Zirconium, Bismuth, Antimony, Mercury, Rhodium, Cobalt, Vanadium, Cupronickel, Corten Steel), 4 stops each at 0/33/67/100% with printed RGB and CMYK.",
+      "tags": [
+        "palette",
+        "gradient",
+        "metal",
+        "backgrounds",
+        "neutral"
+      ],
+      "author": "@aecyydesign",
+      "source": {
+        "post": "https://x.com/aecyydesign/status/2127751578828370121"
+      },
+      "files": [
+        "colors/metal-gradients.json",
+        "design-tokens/tokens.css"
+      ],
+      "dependencies": [],
+      "install": "tokens.css",
+      "usage": "background: var(--metal-stainless)",
+      "license": {
+        "spdx": "unspecified",
+        "class": "unspecified",
+        "commercial_use": null,
+        "notes": "No license stated by the author. Color values are facts shown in a public post; keep attribution and treat as inspiration."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "pixel-cross-checked",
+      "applications": [
+        "Premium product pages",
+        "Buttons and badges with a metallic feel",
+        "Dark/light hero backgrounds"
+      ],
+      "i18n": {
+        "pt": {
+          "description": "10 gradientes verticais inspirados em metais (Stainless, Zirconium, Bismuth, Antimony, Mercury, Rhodium, Cobalt, Vanadium, Cupronickel, Corten Steel), 4 paradas cada em 0/33/67/100% com RGB e CMYK impressos.",
+          "applications": [
+            "Páginas de produto premium",
+            "Botões e selos com ar metálico",
+            "Fundos de hero escuros/claros"
+          ],
+          "license_notes": "Nenhuma licença declarada pelo autor. Os valores de cor são fatos exibidos em uma publicação pública; mantenha a atribuição e trate como inspiração."
+        }
+      }
+    },
+    {
+      "id": "gradient.metal.stainless",
+      "name": "Stainless (metal gradient)",
+      "type": "gradient",
+      "category": "colors",
+      "description": "Vertical metal gradient #EEF0F1 → #D6DADC → #AAB0B3 → #3A4043 at 0/33/67/100%.",
+      "tags": [
+        "gradient",
+        "metal",
+        "stainless"
+      ],
+      "author": "@aecyydesign",
+      "source": {
+        "post": "https://x.com/aecyydesign/status/2127751578828370121"
+      },
+      "files": [
+        "colors/metal-gradients.json"
+      ],
+      "dependencies": [],
+      "install": "tokens.css",
+      "usage": "background: var(--metal-stainless)",
+      "license": {
+        "spdx": "unspecified",
+        "class": "unspecified",
+        "commercial_use": null,
+        "notes": "No license stated by the author. Color values are facts shown in a public post; keep attribution and treat as inspiration."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "pixel-cross-checked",
+      "parent": "palette.metal-gradients",
+      "i18n": {
+        "pt": {
+          "description": "Gradiente vertical metálico #EEF0F1 → #D6DADC → #AAB0B3 → #3A4043 em 0/33/67/100%."
+        }
+      }
+    },
+    {
+      "id": "gradient.metal.zirconium",
+      "name": "Zirconium (metal gradient)",
+      "type": "gradient",
+      "category": "colors",
+      "description": "Vertical metal gradient #F5F1EA → #EAE4DA → #D0C8BB → #5E574D at 0/33/67/100%.",
+      "tags": [
+        "gradient",
+        "metal",
+        "zirconium"
+      ],
+      "author": "@aecyydesign",
+      "source": {
+        "post": "https://x.com/aecyydesign/status/2127751578828370121"
+      },
+      "files": [
+        "colors/metal-gradients.json"
+      ],
+      "dependencies": [],
+      "install": "tokens.css",
+      "usage": "background: var(--metal-zirconium)",
+      "license": {
+        "spdx": "unspecified",
+        "class": "unspecified",
+        "commercial_use": null,
+        "notes": "No license stated by the author. Color values are facts shown in a public post; keep attribution and treat as inspiration."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "pixel-cross-checked",
+      "parent": "palette.metal-gradients",
+      "i18n": {
+        "pt": {
+          "description": "Gradiente vertical metálico #F5F1EA → #EAE4DA → #D0C8BB → #5E574D em 0/33/67/100%."
+        }
+      }
+    },
+    {
+      "id": "gradient.metal.bismuth",
+      "name": "Bismuth (metal gradient)",
+      "type": "gradient",
+      "category": "colors",
+      "description": "Vertical metal gradient #E9E1E3 → #C1B3B8 → #86757B → #42353A at 0/33/67/100%.",
+      "tags": [
+        "gradient",
+        "metal",
+        "bismuth"
+      ],
+      "author": "@aecyydesign",
+      "source": {
+        "post": "https://x.com/aecyydesign/status/2127751578828370121"
+      },
+      "files": [
+        "colors/metal-gradients.json"
+      ],
+      "dependencies": [],
+      "install": "tokens.css",
+      "usage": "background: var(--metal-bismuth)",
+      "license": {
+        "spdx": "unspecified",
+        "class": "unspecified",
+        "commercial_use": null,
+        "notes": "No license stated by the author. Color values are facts shown in a public post; keep attribution and treat as inspiration."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "pixel-cross-checked",
+      "parent": "palette.metal-gradients",
+      "i18n": {
+        "pt": {
+          "description": "Gradiente vertical metálico #E9E1E3 → #C1B3B8 → #86757B → #42353A em 0/33/67/100%."
+        }
+      }
+    },
+    {
+      "id": "gradient.metal.antimony",
+      "name": "Antimony (metal gradient)",
+      "type": "gradient",
+      "category": "colors",
+      "description": "Vertical metal gradient #EEF3F8 → #D5DFE9 → #68737F → #323A44 at 0/33/67/100%.",
+      "tags": [
+        "gradient",
+        "metal",
+        "antimony"
+      ],
+      "author": "@aecyydesign",
+      "source": {
+        "post": "https://x.com/aecyydesign/status/2127751578828370121"
+      },
+      "files": [
+        "colors/metal-gradients.json"
+      ],
+      "dependencies": [],
+      "install": "tokens.css",
+      "usage": "background: var(--metal-antimony)",
+      "license": {
+        "spdx": "unspecified",
+        "class": "unspecified",
+        "commercial_use": null,
+        "notes": "No license stated by the author. Color values are facts shown in a public post; keep attribution and treat as inspiration."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "pixel-cross-checked",
+      "parent": "palette.metal-gradients",
+      "i18n": {
+        "pt": {
+          "description": "Gradiente vertical metálico #EEF3F8 → #D5DFE9 → #68737F → #323A44 em 0/33/67/100%."
+        }
+      }
+    },
+    {
+      "id": "gradient.metal.mercury",
+      "name": "Mercury (metal gradient)",
+      "type": "gradient",
+      "category": "colors",
+      "description": "Vertical metal gradient #FFFFFF → #E4E6E8 → #3B3E42 → #0D0E10 at 0/33/67/100%.",
+      "tags": [
+        "gradient",
+        "metal",
+        "mercury"
+      ],
+      "author": "@aecyydesign",
+      "source": {
+        "post": "https://x.com/aecyydesign/status/2127751578828370121"
+      },
+      "files": [
+        "colors/metal-gradients.json"
+      ],
+      "dependencies": [],
+      "install": "tokens.css",
+      "usage": "background: var(--metal-mercury)",
+      "license": {
+        "spdx": "unspecified",
+        "class": "unspecified",
+        "commercial_use": null,
+        "notes": "No license stated by the author. Color values are facts shown in a public post; keep attribution and treat as inspiration."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "pixel-cross-checked",
+      "parent": "palette.metal-gradients",
+      "i18n": {
+        "pt": {
+          "description": "Gradiente vertical metálico #FFFFFF → #E4E6E8 → #3B3E42 → #0D0E10 em 0/33/67/100%."
+        }
+      }
+    },
+    {
+      "id": "gradient.metal.rhodium",
+      "name": "Rhodium (metal gradient)",
+      "type": "gradient",
+      "category": "colors",
+      "description": "Vertical metal gradient #FBFCFD → #DDE1E5 → #8E959C → #2E3338 at 0/33/67/100%.",
+      "tags": [
+        "gradient",
+        "metal",
+        "rhodium"
+      ],
+      "author": "@aecyydesign",
+      "source": {
+        "post": "https://x.com/aecyydesign/status/2127751578828370121"
+      },
+      "files": [
+        "colors/metal-gradients.json"
+      ],
+      "dependencies": [],
+      "install": "tokens.css",
+      "usage": "background: var(--metal-rhodium)",
+      "license": {
+        "spdx": "unspecified",
+        "class": "unspecified",
+        "commercial_use": null,
+        "notes": "No license stated by the author. Color values are facts shown in a public post; keep attribution and treat as inspiration."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "pixel-cross-checked",
+      "parent": "palette.metal-gradients",
+      "i18n": {
+        "pt": {
+          "description": "Gradiente vertical metálico #FBFCFD → #DDE1E5 → #8E959C → #2E3338 em 0/33/67/100%."
+        }
+      }
+    },
+    {
+      "id": "gradient.metal.cobalt",
+      "name": "Cobalt (metal gradient)",
+      "type": "gradient",
+      "category": "colors",
+      "description": "Vertical metal gradient #DDE2EB → #A3AEC2 → #5D6981 → #20283A at 0/33/67/100%.",
+      "tags": [
+        "gradient",
+        "metal",
+        "cobalt"
+      ],
+      "author": "@aecyydesign",
+      "source": {
+        "post": "https://x.com/aecyydesign/status/2127751578828370121"
+      },
+      "files": [
+        "colors/metal-gradients.json"
+      ],
+      "dependencies": [],
+      "install": "tokens.css",
+      "usage": "background: var(--metal-cobalt)",
+      "license": {
+        "spdx": "unspecified",
+        "class": "unspecified",
+        "commercial_use": null,
+        "notes": "No license stated by the author. Color values are facts shown in a public post; keep attribution and treat as inspiration."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "pixel-cross-checked",
+      "parent": "palette.metal-gradients",
+      "i18n": {
+        "pt": {
+          "description": "Gradiente vertical metálico #DDE2EB → #A3AEC2 → #5D6981 → #20283A em 0/33/67/100%."
+        }
+      }
+    },
+    {
+      "id": "gradient.metal.vanadium",
+      "name": "Vanadium (metal gradient)",
+      "type": "gradient",
+      "category": "colors",
+      "description": "Vertical metal gradient #D6DFDC → #99A7A2 → #55625D → #1D2523 at 0/33/67/100%.",
+      "tags": [
+        "gradient",
+        "metal",
+        "vanadium"
+      ],
+      "author": "@aecyydesign",
+      "source": {
+        "post": "https://x.com/aecyydesign/status/2127751578828370121"
+      },
+      "files": [
+        "colors/metal-gradients.json"
+      ],
+      "dependencies": [],
+      "install": "tokens.css",
+      "usage": "background: var(--metal-vanadium)",
+      "license": {
+        "spdx": "unspecified",
+        "class": "unspecified",
+        "commercial_use": null,
+        "notes": "No license stated by the author. Color values are facts shown in a public post; keep attribution and treat as inspiration."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "pixel-cross-checked",
+      "parent": "palette.metal-gradients",
+      "i18n": {
+        "pt": {
+          "description": "Gradiente vertical metálico #D6DFDC → #99A7A2 → #55625D → #1D2523 em 0/33/67/100%."
+        }
+      }
+    },
+    {
+      "id": "gradient.metal.cupronickel",
+      "name": "Cupronickel (metal gradient)",
+      "type": "gradient",
+      "category": "colors",
+      "description": "Vertical metal gradient #F1E7E2 → #D2BFB5 → #9D867A → #54423A at 0/33/67/100%.",
+      "tags": [
+        "gradient",
+        "metal",
+        "cupronickel"
+      ],
+      "author": "@aecyydesign",
+      "source": {
+        "post": "https://x.com/aecyydesign/status/2127751578828370121"
+      },
+      "files": [
+        "colors/metal-gradients.json"
+      ],
+      "dependencies": [],
+      "install": "tokens.css",
+      "usage": "background: var(--metal-cupronickel)",
+      "license": {
+        "spdx": "unspecified",
+        "class": "unspecified",
+        "commercial_use": null,
+        "notes": "No license stated by the author. Color values are facts shown in a public post; keep attribution and treat as inspiration."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "pixel-cross-checked",
+      "parent": "palette.metal-gradients",
+      "i18n": {
+        "pt": {
+          "description": "Gradiente vertical metálico #F1E7E2 → #D2BFB5 → #9D867A → #54423A em 0/33/67/100%."
+        }
+      }
+    },
+    {
+      "id": "gradient.metal.corten-steel",
+      "name": "Corten Steel (metal gradient)",
+      "type": "gradient",
+      "category": "colors",
+      "description": "Vertical metal gradient #D8BBA4 → #A6735A → #6A402B → #2A170E at 0/33/67/100%.",
+      "tags": [
+        "gradient",
+        "metal",
+        "corten-steel"
+      ],
+      "author": "@aecyydesign",
+      "source": {
+        "post": "https://x.com/aecyydesign/status/2127751578828370121"
+      },
+      "files": [
+        "colors/metal-gradients.json"
+      ],
+      "dependencies": [],
+      "install": "tokens.css",
+      "usage": "background: var(--metal-corten-steel)",
+      "license": {
+        "spdx": "unspecified",
+        "class": "unspecified",
+        "commercial_use": null,
+        "notes": "No license stated by the author. Color values are facts shown in a public post; keep attribution and treat as inspiration."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "pixel-cross-checked",
+      "parent": "palette.metal-gradients",
+      "i18n": {
+        "pt": {
+          "description": "Gradiente vertical metálico #D8BBA4 → #A6735A → #6A402B → #2A170E em 0/33/67/100%."
+        }
+      }
+    },
+    {
+      "id": "palette.monablizuiux",
+      "name": "Palettes with Outfit (13 unique of 24 claimed)",
+      "type": "color-palette",
+      "category": "colors",
+      "description": "13 color ramps (Ruby, Coral, Peach, Amber, Jade, Aqua, Sky, Ocean, Indigo, Violet, Rose, Blush, Crimson), 50-900 each, shown with Outfit. The post promises 24; 13 unique ramps were present in its images.",
+      "tags": [
+        "palette",
+        "colors",
+        "ramps",
+        "outfit"
+      ],
+      "author": "@MONABLIZUIUX",
+      "source": {
+        "post": "https://x.com/MONABLIZUIUX/status/2127852566788640992"
+      },
+      "files": [
+        "colors/monablizuiux-palettes.json",
+        "design-tokens/tokens.css"
+      ],
+      "dependencies": [
+        "font.outfit"
+      ],
+      "install": "tokens.css",
+      "usage": "var(--mz-ocean-500)",
+      "license": {
+        "spdx": "unspecified",
+        "class": "unspecified",
+        "commercial_use": null,
+        "notes": "No license stated by the author. Color values are facts shown in a public post; keep attribution and treat as inspiration."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "pixel-cross-checked",
+      "notes": "One of the 16 images is the same card as the \"Sea Glass 07/10\" of @UxDamini_ (palette.damini-font-color) and 2 images repeat other cards; they are not counted here. Base colors of 10 ramps equal Tailwind CSS default shades (see each ramp).",
+      "applications": [
+        "Brand color starting points",
+        "Pairing with Outfit"
+      ],
+      "i18n": {
+        "pt": {
+          "description": "13 rampas de cor (Ruby, Coral, Peach, Amber, Jade, Aqua, Sky, Ocean, Indigo, Violet, Rose, Blush, Crimson), 50-900 cada, exibidas com a Outfit. A publicação promete 24; 13 rampas únicas apareceram nas imagens.",
+          "applications": [
+            "Pontos de partida para cores de marca",
+            "Combinar com a Outfit"
+          ],
+          "notes": "Uma das 16 imagens é o mesmo cartão do \"Sea Glass 07/10\" do @UxDamini_ (palette.damini-font-color) e 2 imagens repetem outros cartões; elas não são contadas aqui. As cores base de 10 rampas são iguais a tons padrão do Tailwind CSS (veja cada rampa).",
+          "license_notes": "Nenhuma licença declarada pelo autor. Os valores de cor são fatos exibidos em uma publicação pública; mantenha a atribuição e trate como inspiração."
+        }
+      }
+    },
+    {
+      "id": "color.monablizuiux.ruby",
+      "name": "Ruby ramp (card 01/24)",
+      "type": "color-ramp",
+      "category": "colors",
+      "description": "Ruby ramp, base 500 = #EB2A4A. Custom base color (not a Tailwind default).",
+      "tags": [
+        "color",
+        "ruby",
+        "ramp"
+      ],
+      "author": "@MONABLIZUIUX",
+      "source": {
+        "post": "https://x.com/MONABLIZUIUX/status/2127852566788640992"
+      },
+      "files": [
+        "colors/monablizuiux-palettes.json"
+      ],
+      "dependencies": [
+        "font.outfit"
+      ],
+      "install": "tokens.css",
+      "usage": "var(--mz-ruby-500)",
+      "license": {
+        "spdx": "unspecified",
+        "class": "unspecified",
+        "commercial_use": null,
+        "notes": "No license stated by the author. Color values are facts shown in a public post; keep attribution and treat as inspiration."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "pixel-cross-checked",
+      "parent": "palette.monablizuiux",
+      "i18n": {
+        "pt": {
+          "description": "Rampa Ruby, base 500 = #EB2A4A. Cor base própria (não é um padrão do Tailwind)."
+        }
+      }
+    },
+    {
+      "id": "color.monablizuiux.coral",
+      "name": "Coral ramp (card 02/24)",
+      "type": "color-ramp",
+      "category": "colors",
+      "description": "Coral ramp, base 500 = #FF6B4A. Custom base color (not a Tailwind default).",
+      "tags": [
+        "color",
+        "coral",
+        "ramp"
+      ],
+      "author": "@MONABLIZUIUX",
+      "source": {
+        "post": "https://x.com/MONABLIZUIUX/status/2127852566788640992"
+      },
+      "files": [
+        "colors/monablizuiux-palettes.json"
+      ],
+      "dependencies": [
+        "font.outfit"
+      ],
+      "install": "tokens.css",
+      "usage": "var(--mz-coral-500)",
+      "license": {
+        "spdx": "unspecified",
+        "class": "unspecified",
+        "commercial_use": null,
+        "notes": "No license stated by the author. Color values are facts shown in a public post; keep attribution and treat as inspiration."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "pixel-cross-checked",
+      "parent": "palette.monablizuiux",
+      "i18n": {
+        "pt": {
+          "description": "Rampa Coral, base 500 = #FF6B4A. Cor base própria (não é um padrão do Tailwind)."
+        }
+      }
+    },
+    {
+      "id": "color.monablizuiux.peach",
+      "name": "Peach ramp (card 03/24)",
+      "type": "color-ramp",
+      "category": "colors",
+      "description": "Peach ramp, base 500 = #FF9E6B. Custom base color (not a Tailwind default).",
+      "tags": [
+        "color",
+        "peach",
+        "ramp"
+      ],
+      "author": "@MONABLIZUIUX",
+      "source": {
+        "post": "https://x.com/MONABLIZUIUX/status/2127852566788640992"
+      },
+      "files": [
+        "colors/monablizuiux-palettes.json"
+      ],
+      "dependencies": [
+        "font.outfit"
+      ],
+      "install": "tokens.css",
+      "usage": "var(--mz-peach-500)",
+      "license": {
+        "spdx": "unspecified",
+        "class": "unspecified",
+        "commercial_use": null,
+        "notes": "No license stated by the author. Color values are facts shown in a public post; keep attribution and treat as inspiration."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "pixel-cross-checked",
+      "parent": "palette.monablizuiux",
+      "i18n": {
+        "pt": {
+          "description": "Rampa Peach, base 500 = #FF9E6B. Cor base própria (não é um padrão do Tailwind)."
+        }
+      }
+    },
+    {
+      "id": "color.monablizuiux.amber",
+      "name": "Amber ramp (card 04/24)",
+      "type": "color-ramp",
+      "category": "colors",
+      "description": "Amber ramp, base 500 = #F59E0B. The base color equals Tailwind CSS \"amber-500\"; the other steps are custom.",
+      "tags": [
+        "color",
+        "amber",
+        "ramp",
+        "tailwind-base"
+      ],
+      "author": "@MONABLIZUIUX",
+      "source": {
+        "post": "https://x.com/MONABLIZUIUX/status/2127852566788640992"
+      },
+      "files": [
+        "colors/monablizuiux-palettes.json"
+      ],
+      "dependencies": [
+        "font.outfit"
+      ],
+      "install": "tokens.css",
+      "usage": "var(--mz-amber-500)",
+      "license": {
+        "spdx": "unspecified",
+        "class": "unspecified",
+        "commercial_use": null,
+        "notes": "No license stated by the author. Color values are facts shown in a public post; keep attribution and treat as inspiration."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "pixel-cross-checked",
+      "parent": "palette.monablizuiux",
+      "i18n": {
+        "pt": {
+          "description": "Rampa Amber, base 500 = #F59E0B. A cor base é igual ao \"amber-500\" do Tailwind CSS; os demais passos são próprios."
+        }
+      }
+    },
+    {
+      "id": "color.monablizuiux.jade",
+      "name": "Jade ramp (card 09/24)",
+      "type": "color-ramp",
+      "category": "colors",
+      "description": "Jade ramp, base 500 = #0D9488. The base color equals Tailwind CSS \"teal-600\"; the other steps are custom.",
+      "tags": [
+        "color",
+        "jade",
+        "ramp",
+        "tailwind-base"
+      ],
+      "author": "@MONABLIZUIUX",
+      "source": {
+        "post": "https://x.com/MONABLIZUIUX/status/2127852566788640992"
+      },
+      "files": [
+        "colors/monablizuiux-palettes.json"
+      ],
+      "dependencies": [
+        "font.outfit"
+      ],
+      "install": "tokens.css",
+      "usage": "var(--mz-jade-500)",
+      "license": {
+        "spdx": "unspecified",
+        "class": "unspecified",
+        "commercial_use": null,
+        "notes": "No license stated by the author. Color values are facts shown in a public post; keep attribution and treat as inspiration."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "pixel-cross-checked",
+      "parent": "palette.monablizuiux",
+      "i18n": {
+        "pt": {
+          "description": "Rampa Jade, base 500 = #0D9488. A cor base é igual ao \"teal-600\" do Tailwind CSS; os demais passos são próprios."
+        }
+      }
+    },
+    {
+      "id": "color.monablizuiux.aqua",
+      "name": "Aqua ramp (card 10/24)",
+      "type": "color-ramp",
+      "category": "colors",
+      "description": "Aqua ramp, base 500 = #06B6D4. The base color equals Tailwind CSS \"cyan-500\"; the other steps are custom.",
+      "tags": [
+        "color",
+        "aqua",
+        "ramp",
+        "tailwind-base"
+      ],
+      "author": "@MONABLIZUIUX",
+      "source": {
+        "post": "https://x.com/MONABLIZUIUX/status/2127852566788640992"
+      },
+      "files": [
+        "colors/monablizuiux-palettes.json"
+      ],
+      "dependencies": [
+        "font.outfit"
+      ],
+      "install": "tokens.css",
+      "usage": "var(--mz-aqua-500)",
+      "license": {
+        "spdx": "unspecified",
+        "class": "unspecified",
+        "commercial_use": null,
+        "notes": "No license stated by the author. Color values are facts shown in a public post; keep attribution and treat as inspiration."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "pixel-cross-checked",
+      "parent": "palette.monablizuiux",
+      "i18n": {
+        "pt": {
+          "description": "Rampa Aqua, base 500 = #06B6D4. A cor base é igual ao \"cyan-500\" do Tailwind CSS; os demais passos são próprios."
+        }
+      }
+    },
+    {
+      "id": "color.monablizuiux.sky",
+      "name": "Sky ramp (card 11/24)",
+      "type": "color-ramp",
+      "category": "colors",
+      "description": "Sky ramp, base 500 = #0EA5E9. The base color equals Tailwind CSS \"sky-500\"; the other steps are custom.",
+      "tags": [
+        "color",
+        "sky",
+        "ramp",
+        "tailwind-base"
+      ],
+      "author": "@MONABLIZUIUX",
+      "source": {
+        "post": "https://x.com/MONABLIZUIUX/status/2127852566788640992"
+      },
+      "files": [
+        "colors/monablizuiux-palettes.json"
+      ],
+      "dependencies": [
+        "font.outfit"
+      ],
+      "install": "tokens.css",
+      "usage": "var(--mz-sky-500)",
+      "license": {
+        "spdx": "unspecified",
+        "class": "unspecified",
+        "commercial_use": null,
+        "notes": "No license stated by the author. Color values are facts shown in a public post; keep attribution and treat as inspiration."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "pixel-cross-checked",
+      "parent": "palette.monablizuiux",
+      "i18n": {
+        "pt": {
+          "description": "Rampa Sky, base 500 = #0EA5E9. A cor base é igual ao \"sky-500\" do Tailwind CSS; os demais passos são próprios."
+        }
+      }
+    },
+    {
+      "id": "color.monablizuiux.ocean",
+      "name": "Ocean ramp (card 12/24)",
+      "type": "color-ramp",
+      "category": "colors",
+      "description": "Ocean ramp, base 500 = #2563EB. The base color equals Tailwind CSS \"blue-600\"; the other steps are custom.",
+      "tags": [
+        "color",
+        "ocean",
+        "ramp",
+        "tailwind-base"
+      ],
+      "author": "@MONABLIZUIUX",
+      "source": {
+        "post": "https://x.com/MONABLIZUIUX/status/2127852566788640992"
+      },
+      "files": [
+        "colors/monablizuiux-palettes.json"
+      ],
+      "dependencies": [
+        "font.outfit"
+      ],
+      "install": "tokens.css",
+      "usage": "var(--mz-ocean-500)",
+      "license": {
+        "spdx": "unspecified",
+        "class": "unspecified",
+        "commercial_use": null,
+        "notes": "No license stated by the author. Color values are facts shown in a public post; keep attribution and treat as inspiration."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "pixel-cross-checked",
+      "parent": "palette.monablizuiux",
+      "i18n": {
+        "pt": {
+          "description": "Rampa Ocean, base 500 = #2563EB. A cor base é igual ao \"blue-600\" do Tailwind CSS; os demais passos são próprios."
+        }
+      }
+    },
+    {
+      "id": "color.monablizuiux.indigo",
+      "name": "Indigo ramp (card 13/24)",
+      "type": "color-ramp",
+      "category": "colors",
+      "description": "Indigo ramp, base 500 = #4F46E5. The base color equals Tailwind CSS \"indigo-600\"; the other steps are custom.",
+      "tags": [
+        "color",
+        "indigo",
+        "ramp",
+        "tailwind-base"
+      ],
+      "author": "@MONABLIZUIUX",
+      "source": {
+        "post": "https://x.com/MONABLIZUIUX/status/2127852566788640992"
+      },
+      "files": [
+        "colors/monablizuiux-palettes.json"
+      ],
+      "dependencies": [
+        "font.outfit"
+      ],
+      "install": "tokens.css",
+      "usage": "var(--mz-indigo-500)",
+      "license": {
+        "spdx": "unspecified",
+        "class": "unspecified",
+        "commercial_use": null,
+        "notes": "No license stated by the author. Color values are facts shown in a public post; keep attribution and treat as inspiration."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "pixel-cross-checked",
+      "parent": "palette.monablizuiux",
+      "i18n": {
+        "pt": {
+          "description": "Rampa Indigo, base 500 = #4F46E5. A cor base é igual ao \"indigo-600\" do Tailwind CSS; os demais passos são próprios."
+        }
+      }
+    },
+    {
+      "id": "color.monablizuiux.violet",
+      "name": "Violet ramp (card 14/24)",
+      "type": "color-ramp",
+      "category": "colors",
+      "description": "Violet ramp, base 500 = #7C3AED. The base color equals Tailwind CSS \"violet-600\"; the other steps are custom.",
+      "tags": [
+        "color",
+        "violet",
+        "ramp",
+        "tailwind-base"
+      ],
+      "author": "@MONABLIZUIUX",
+      "source": {
+        "post": "https://x.com/MONABLIZUIUX/status/2127852566788640992"
+      },
+      "files": [
+        "colors/monablizuiux-palettes.json"
+      ],
+      "dependencies": [
+        "font.outfit"
+      ],
+      "install": "tokens.css",
+      "usage": "var(--mz-violet-500)",
+      "license": {
+        "spdx": "unspecified",
+        "class": "unspecified",
+        "commercial_use": null,
+        "notes": "No license stated by the author. Color values are facts shown in a public post; keep attribution and treat as inspiration."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "pixel-cross-checked",
+      "parent": "palette.monablizuiux",
+      "i18n": {
+        "pt": {
+          "description": "Rampa Violet, base 500 = #7C3AED. A cor base é igual ao \"violet-600\" do Tailwind CSS; os demais passos são próprios."
+        }
+      }
+    },
+    {
+      "id": "color.monablizuiux.rose",
+      "name": "Rose ramp (card 17/24)",
+      "type": "color-ramp",
+      "category": "colors",
+      "description": "Rose ramp, base 500 = #EC4899. The base color equals Tailwind CSS \"pink-500\"; the other steps are custom.",
+      "tags": [
+        "color",
+        "rose",
+        "ramp",
+        "tailwind-base"
+      ],
+      "author": "@MONABLIZUIUX",
+      "source": {
+        "post": "https://x.com/MONABLIZUIUX/status/2127852566788640992"
+      },
+      "files": [
+        "colors/monablizuiux-palettes.json"
+      ],
+      "dependencies": [
+        "font.outfit"
+      ],
+      "install": "tokens.css",
+      "usage": "var(--mz-rose-500)",
+      "license": {
+        "spdx": "unspecified",
+        "class": "unspecified",
+        "commercial_use": null,
+        "notes": "No license stated by the author. Color values are facts shown in a public post; keep attribution and treat as inspiration."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "pixel-cross-checked",
+      "parent": "palette.monablizuiux",
+      "i18n": {
+        "pt": {
+          "description": "Rampa Rose, base 500 = #EC4899. A cor base é igual ao \"pink-500\" do Tailwind CSS; os demais passos são próprios."
+        }
+      }
+    },
+    {
+      "id": "color.monablizuiux.blush",
+      "name": "Blush ramp (card 18/24)",
+      "type": "color-ramp",
+      "category": "colors",
+      "description": "Blush ramp, base 500 = #F43F5E. The base color equals Tailwind CSS \"rose-500\"; the other steps are custom.",
+      "tags": [
+        "color",
+        "blush",
+        "ramp",
+        "tailwind-base"
+      ],
+      "author": "@MONABLIZUIUX",
+      "source": {
+        "post": "https://x.com/MONABLIZUIUX/status/2127852566788640992"
+      },
+      "files": [
+        "colors/monablizuiux-palettes.json"
+      ],
+      "dependencies": [
+        "font.outfit"
+      ],
+      "install": "tokens.css",
+      "usage": "var(--mz-blush-500)",
+      "license": {
+        "spdx": "unspecified",
+        "class": "unspecified",
+        "commercial_use": null,
+        "notes": "No license stated by the author. Color values are facts shown in a public post; keep attribution and treat as inspiration."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "pixel-cross-checked",
+      "parent": "palette.monablizuiux",
+      "i18n": {
+        "pt": {
+          "description": "Rampa Blush, base 500 = #F43F5E. A cor base é igual ao \"rose-500\" do Tailwind CSS; os demais passos são próprios."
+        }
+      }
+    },
+    {
+      "id": "color.monablizuiux.crimson",
+      "name": "Crimson ramp (card 19/24)",
+      "type": "color-ramp",
+      "category": "colors",
+      "description": "Crimson ramp, base 500 = #DC2626. The base color equals Tailwind CSS \"red-600\"; the other steps are custom.",
+      "tags": [
+        "color",
+        "crimson",
+        "ramp",
+        "tailwind-base"
+      ],
+      "author": "@MONABLIZUIUX",
+      "source": {
+        "post": "https://x.com/MONABLIZUIUX/status/2127852566788640992"
+      },
+      "files": [
+        "colors/monablizuiux-palettes.json"
+      ],
+      "dependencies": [
+        "font.outfit"
+      ],
+      "install": "tokens.css",
+      "usage": "var(--mz-crimson-500)",
+      "license": {
+        "spdx": "unspecified",
+        "class": "unspecified",
+        "commercial_use": null,
+        "notes": "No license stated by the author. Color values are facts shown in a public post; keep attribution and treat as inspiration."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "mobile_ok": true,
+      "status": "ready",
+      "origin": "transcribed-from-image",
+      "verification": "pixel-cross-checked",
+      "parent": "palette.monablizuiux",
+      "i18n": {
+        "pt": {
+          "description": "Rampa Crimson, base 500 = #DC2626. A cor base é igual ao \"red-600\" do Tailwind CSS; os demais passos são próprios."
+        }
+      }
+    },
+    {
       "id": "anim.tabs-sliding",
       "name": "Sliding tab indicator",
       "type": "animation",
@@ -4256,6 +6238,65 @@
             "Fundos de hero",
             "Cards",
             "Telas de login"
+          ],
+          "license_notes": "Implementação original desta biblioteca (MIT, veja licenses/LICENSES.md)"
+        }
+      }
+    },
+    {
+      "id": "shader.fluid-gradient",
+      "name": "Fluid gradient shader (WebGL)",
+      "type": "shader",
+      "category": "shaders",
+      "description": "Domain-warped noise gradient on a WebGL canvas with 4 color uniforms. Built for weak devices: renders at a fraction of the size, caps FPS, pauses when hidden or offscreen, draws one frame under reduced motion and falls back to a CSS gradient without WebGL.",
+      "tags": [
+        "shader",
+        "css",
+        "webgl",
+        "shader",
+        "gradient",
+        "background",
+        "noise",
+        "low-power"
+      ],
+      "author": "library (original)",
+      "source": {
+        "inspired_by": "Animated shader-background libraries (e.g. the paid Scroll Shaders cited in a post); original code and original shader",
+        "post": "https://x.com/GaoShanZkk/status/2127793230221807797"
+      },
+      "files": [
+        "shaders/fluid-gradient/recipe.css",
+        "shaders/fluid-gradient/recipe.js",
+        "shaders/fluid-gradient/demo.html"
+      ],
+      "dependencies": [],
+      "install": "copy shaders/fluid-gradient/recipe.css (+ recipe.js if present) into your project",
+      "usage": "Add the markup from demo.html; css uses var() with fallbacks so it works without tokens.css.",
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "Original implementation by this library (MIT, see licenses/LICENSES.md)"
+      },
+      "pricing": "free",
+      "cost_class": "moderate",
+      "mobile_ok": true,
+      "reduced_motion": true,
+      "status": "ready",
+      "origin": "original-implementation",
+      "verification": "tested-in-chromium",
+      "applications": [
+        "Hero backgrounds",
+        "Login/landing screens",
+        "Cards with live gradients"
+      ],
+      "i18n": {
+        "pt": {
+          "description": "Gradiente de ruído com distorção de domínio em um canvas WebGL com 4 cores uniformes. Feito para dispositivos fracos: renderiza em fração do tamanho, limita o FPS, pausa quando oculto ou fora da tela, desenha um único quadro com movimento reduzido e usa um gradiente CSS se não houver WebGL.",
+          "applications": [
+            "Fundos de hero",
+            "Telas de login/landing",
+            "Cards com gradientes vivos"
           ],
           "license_notes": "Implementação original desta biblioteca (MIT, veja licenses/LICENSES.md)"
         }
@@ -6453,7 +8494,8 @@
     {
       "source": {
         "post": "https://x.com/viktoroddy/status/2127568531659330044",
-        "site": "https://www.fontshare.com"
+        "site": "https://www.fontshare.com",
+        "also_cited_in": []
       },
       "dependencies": [],
       "files": [],
@@ -8022,6 +10064,740 @@
           ],
           "license_notes": "A publicação convida ao uso, mas não declara licença, e os arquivos não foram obtidos. Uma resposta na thread (citação) afirma que várias imagens mostram a costa leste dos EUA, não a Califórnia — não verificado.",
           "notes": "Só a imagem 1 de 20 foi vista (uma ponte estilo Golden Gate em halftone laranja). Obtenha os arquivos pelo link do autor antes de usar e confirme a licença com o autor."
+        }
+      }
+    },
+    {
+      "source": {
+        "post": "https://x.com/BenjaminUIX/status/2127296828081357196",
+        "repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "ai-skill.ui-ux-pro-max",
+      "name": "UI UX Pro Max",
+      "type": "ai-skill",
+      "category": "ai-skills",
+      "description": "Agent skill that provides design intelligence (styles, palettes, typography, guidance) for professional UI/UX across platforms and frameworks.",
+      "tags": [
+        "agent-skill",
+        "claude-code",
+        "ui-ux",
+        "design-system"
+      ],
+      "author": "nextlevelbuilder",
+      "install": "/plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill   # then /plugin install ui-ux-pro-max@ui-ux-pro-max-skill",
+      "usage": "After installing, ask your agent to use the skill by name.",
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "MIT (LICENSE read 2026-12-02). SECURITY: installing an agent skill gives it instructions that run with your agent's permissions - read SKILL.md and any scripts before installing (only README and LICENSE were read in this run)."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "cost_basis": "estimate (role); skills are text/instructions, the work they trigger may be heavy",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-license-file",
+      "applications": [
+        "Design guidance for any stack"
+      ],
+      "i18n": {
+        "pt": {
+          "description": "Skill de agente que fornece inteligência de design (estilos, paletas, tipografia, orientação) para UI/UX profissional em várias plataformas e frameworks.",
+          "applications": [
+            "Orientação de design para qualquer stack"
+          ],
+          "license_notes": "MIT (LICENSE lida em 2026-12-02). SEGURANÇA: instalar uma skill de agente dá a ela instruções que rodam com as permissões do seu agente; leia o SKILL.md e os scripts antes de instalar (nesta rodada só o README e a LICENSE foram lidos)."
+        }
+      }
+    },
+    {
+      "source": {
+        "post": "https://x.com/BenjaminUIX/status/2127296828081357196",
+        "repo": "https://github.com/Leonxlnx/taste-skill"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "ai-skill.taste-skill",
+      "name": "taste-skill",
+      "type": "ai-skill",
+      "category": "ai-skills",
+      "description": "Agent skill for non-generic web design ('design-taste-frontend'); README lists sponsors.",
+      "tags": [
+        "agent-skill",
+        "claude-code",
+        "design-taste",
+        "anti-slop",
+        "frontend"
+      ],
+      "author": "Leonxlnx",
+      "install": "npx skills add https://github.com/Leonxlnx/taste-skill --skill \"design-taste-frontend\"",
+      "usage": "After installing, ask your agent to use the skill by name.",
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "MIT (LICENSE read 2026-12-02). SECURITY: installing an agent skill gives it instructions that run with your agent's permissions - read SKILL.md and any scripts before installing (only README and LICENSE were read in this run)."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "cost_basis": "estimate (role); skills are text/instructions, the work they trigger may be heavy",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-license-file",
+      "applications": [
+        "Making generated UI look less generic"
+      ],
+      "i18n": {
+        "pt": {
+          "description": "Skill de agente para web design não genérico ('design-taste-frontend'); o README lista patrocinadores.",
+          "applications": [
+            "Deixar a UI gerada menos genérica"
+          ],
+          "license_notes": "MIT (LICENSE lida em 2026-12-02). SEGURANÇA: instalar uma skill de agente dá a ela instruções que rodam com as permissões do seu agente; leia o SKILL.md e os scripts antes de instalar (nesta rodada só o README e a LICENSE foram lidos)."
+        }
+      }
+    },
+    {
+      "source": {
+        "post": "https://x.com/BenjaminUIX/status/2127296828081357196",
+        "repo": "https://github.com/tt-a1i/archify"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "ai-skill.archify",
+      "name": "Archify",
+      "type": "ai-skill",
+      "category": "ai-skills",
+      "description": "Agent skills that turn ideas, plans and PRs into interactive visuals/diagrams (skills 'archify' and 'archify-pr'); README says free and open source, with third-party paid services run by others.",
+      "tags": [
+        "agent-skill",
+        "claude-code",
+        "diagrams",
+        "visualization"
+      ],
+      "author": "tt-a1i",
+      "install": "npx -y skills@latest add https://archify.si --skill archify --skill archify-pr --agent <agent>",
+      "usage": "After installing, ask your agent to use the skill by name.",
+      "license": {
+        "spdx": "Apache-2.0",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "Apache-2.0 (LICENSE read 2026-12-02). The README states that third-party online services and paid plans are operated by other providers and are not Archify. SECURITY: installing an agent skill gives it instructions that run with your agent's permissions - read SKILL.md and any scripts before installing (only README and LICENSE were read in this run)."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "cost_basis": "estimate (role); skills are text/instructions, the work they trigger may be heavy",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-license-file",
+      "applications": [
+        "Architecture and flow diagrams"
+      ],
+      "i18n": {
+        "pt": {
+          "description": "Skills de agente que transformam ideias, planos e PRs em visuais/diagramas interativos (skills 'archify' e 'archify-pr'); o README diz gratuito e de código aberto, com serviços online e planos pagos de terceiros operados por outros.",
+          "applications": [
+            "Diagramas de arquitetura e fluxo"
+          ],
+          "license_notes": "Apache-2.0 (LICENSE lida em 2026-12-02). O README afirma que serviços online e planos pagos de terceiros são operados por outros provedores e não são o Archify. SEGURANÇA: instalar uma skill de agente dá a ela instruções que rodam com as permissões do seu agente; leia o SKILL.md e os scripts antes de instalar (nesta rodada só o README e a LICENSE foram lidos)."
+        }
+      }
+    },
+    {
+      "source": {
+        "post": "https://x.com/BenjaminUIX/status/2127296828081357196",
+        "repo": "https://github.com/cathrynlavery/diagram-design"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "ai-skill.diagram-design",
+      "name": "diagram-design",
+      "type": "ai-skill",
+      "category": "ai-skills",
+      "description": "Agent skill that draws diagrams as one self-contained HTML + SVG file in your brand; 54 diagram types (the post says 45 editorial styles), no shadows, no Mermaid.",
+      "tags": [
+        "agent-skill",
+        "claude-code",
+        "diagrams",
+        "svg",
+        "html"
+      ],
+      "author": "cathrynlavery",
+      "install": "npx skills add cathrynlavery/diagram-design",
+      "usage": "After installing, ask your agent to use the skill by name.",
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "MIT (LICENSE read 2026-12-02). SECURITY: installing an agent skill gives it instructions that run with your agent's permissions - read SKILL.md and any scripts before installing (only README and LICENSE were read in this run)."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "cost_basis": "estimate (role); skills are text/instructions, the work they trigger may be heavy",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-license-file",
+      "applications": [
+        "Branded diagrams for docs and decks"
+      ],
+      "notes": "The post says '45 editorial diagram styles'; the README says 54 diagram types - the count changed between the post and today.",
+      "i18n": {
+        "pt": {
+          "description": "Skill de agente que desenha diagramas como um único arquivo HTML + SVG na sua marca; 54 tipos de diagrama (a publicação diz 45 estilos editoriais), sem sombras, sem Mermaid.",
+          "applications": [
+            "Diagramas com a sua marca para docs e apresentações"
+          ],
+          "notes": "A publicação diz '45 estilos editoriais de diagrama'; o README diz 54 tipos de diagrama: a contagem mudou entre a publicação e hoje.",
+          "license_notes": "MIT (LICENSE lida em 2026-12-02). SEGURANÇA: instalar uma skill de agente dá a ela instruções que rodam com as permissões do seu agente; leia o SKILL.md e os scripts antes de instalar (nesta rodada só o README e a LICENSE foram lidos)."
+        }
+      }
+    },
+    {
+      "source": {
+        "post": "https://x.com/BenjaminUIX/status/2127296828081357196",
+        "repo": "https://github.com/Nutlope/hallmark"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "ai-skill.hallmark",
+      "name": "Hallmark",
+      "type": "ai-skill",
+      "category": "ai-skills",
+      "description": "Design skill for Claude Code, Codex, Cursor and OpenCode that 'refuses to look AI-generated': fifty themes, redesign and audit modes, 755 openly licensed photos credited on the page (per README); by Together AI.",
+      "tags": [
+        "agent-skill",
+        "claude-code",
+        "anti-slop",
+        "themes",
+        "audit"
+      ],
+      "author": "Nutlope",
+      "install": "npx skills add nutlope/hallmark -g   # README also asks for: npm i -g puppeteer-core",
+      "usage": "After installing, ask your agent to use the skill by name.",
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "MIT (LICENSE read 2026-12-02). Photos inserted into pages are 'openly licensed' per the README - check each photo's license and credit before shipping. SECURITY: installing an agent skill gives it instructions that run with your agent's permissions - read SKILL.md and any scripts before installing (only README and LICENSE were read in this run)."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "cost_basis": "estimate (role); skills are text/instructions, the work they trigger may be heavy",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-license-file",
+      "applications": [
+        "Distinctive themes, redesign and audit"
+      ],
+      "notes": "README mentions a global npm install of puppeteer-core: that is third-party code installed globally - review first.",
+      "i18n": {
+        "pt": {
+          "description": "Skill de design para Claude Code, Codex, Cursor e OpenCode que 'se recusa a parecer gerada por IA': cinquenta temas, modos de redesenho e auditoria, 755 fotos de licença aberta com crédito na página (segundo o README); da Together AI.",
+          "applications": [
+            "Temas distintos, redesenho e auditoria"
+          ],
+          "notes": "O README menciona uma instalação global do puppeteer-core via npm: é código de terceiros instalado globalmente; revise antes.",
+          "license_notes": "MIT (LICENSE lida em 2026-12-02). As fotos inseridas nas páginas têm 'licença aberta' segundo o README: confira a licença e o crédito de cada foto antes de publicar. SEGURANÇA: instalar uma skill de agente dá a ela instruções que rodam com as permissões do seu agente; leia o SKILL.md e os scripts antes de instalar (nesta rodada só o README e a LICENSE foram lidos)."
+        }
+      }
+    },
+    {
+      "source": {
+        "post": "https://x.com/BenjaminUIX/status/2127296828081357196",
+        "repo": "https://github.com/JCodesMore/ai-website-cloner-template"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "ai-skill.website-cloner",
+      "name": "AI Website Cloner Template",
+      "type": "ai-skill",
+      "category": "ai-skills",
+      "description": "Template that lets a coding agent recreate any website from a URL as a clean Next.js app (best with Claude Code + Opus 5.5 per README).",
+      "tags": [
+        "agent-skill",
+        "claude-code",
+        "cloning",
+        "nextjs",
+        "template"
+      ],
+      "author": "JCodesMore",
+      "install": "Use the GitHub template (see README); no install command found",
+      "usage": "After installing, ask your agent to use the skill by name.",
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "MIT (LICENSE read 2026-12-02). LEGAL: cloning a site you do not own can infringe copyright, trademarks and terms of service. Use only on your own sites or with permission; the library does NOT recommend using it to copy third-party designs. SECURITY: installing an agent skill gives it instructions that run with your agent's permissions - read SKILL.md and any scripts before installing (only README and LICENSE were read in this run)."
+      },
+      "pricing": "free",
+      "cost_class": "moderate",
+      "cost_basis": "estimate (role); skills are text/instructions, the work they trigger may be heavy",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-license-file",
+      "applications": [
+        "Rebuilding your own legacy site as Next.js"
+      ],
+      "i18n": {
+        "pt": {
+          "description": "Template que permite a um agente de código recriar qualquer site a partir de uma URL como um app Next.js limpo (melhor com Claude Code + Opus 5.5, segundo o README).",
+          "applications": [
+            "Reconstruir seu próprio site legado em Next.js"
+          ],
+          "license_notes": "MIT (LICENSE lida em 2026-12-02). JURÍDICO: clonar um site que não é seu pode infringir direitos autorais, marcas e termos de serviço. Use só em sites seus ou com permissão; esta biblioteca NÃO recomenda usá-lo para copiar designs de terceiros. SEGURANÇA: instalar uma skill de agente dá a ela instruções que rodam com as permissões do seu agente; leia o SKILL.md e os scripts antes de instalar (nesta rodada só o README e a LICENSE foram lidos)."
+        }
+      }
+    },
+    {
+      "source": {
+        "post": "https://x.com/BenjaminUIX/status/2127296828081357196",
+        "repo": "https://github.com/zarazhangrui/frontend-slides"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "ai-skill.frontend-slides",
+      "name": "Frontend Slides",
+      "type": "ai-skill",
+      "category": "ai-skills",
+      "description": "Coding-agent skill that creates HTML presentations from scratch or by converting PowerPoint files; packaged as a Claude Code plugin.",
+      "tags": [
+        "agent-skill",
+        "claude-code",
+        "slides",
+        "html",
+        "presentations"
+      ],
+      "author": "zarazhangrui",
+      "install": "/plugin marketplace add https://github.com/zarazhangrui/frontend-slides   # then /plugin install frontend-slides@frontend-slides",
+      "usage": "After installing, ask your agent to use the skill by name.",
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "MIT (LICENSE read 2026-12-02). SECURITY: installing an agent skill gives it instructions that run with your agent's permissions - read SKILL.md and any scripts before installing (only README and LICENSE were read in this run)."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "cost_basis": "estimate (role); skills are text/instructions, the work they trigger may be heavy",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-license-file",
+      "applications": [
+        "HTML slide decks"
+      ],
+      "i18n": {
+        "pt": {
+          "description": "Skill de agente de código que cria apresentações em HTML do zero ou convertendo arquivos PowerPoint; empacotada como plugin do Claude Code.",
+          "applications": [
+            "Apresentações em slides HTML"
+          ],
+          "license_notes": "MIT (LICENSE lida em 2026-12-02). SEGURANÇA: instalar uma skill de agente dá a ela instruções que rodam com as permissões do seu agente; leia o SKILL.md e os scripts antes de instalar (nesta rodada só o README e a LICENSE foram lidos)."
+        }
+      }
+    },
+    {
+      "source": {
+        "post": "https://x.com/BenjaminUIX/status/2127296828081357196",
+        "repo": "https://github.com/jakubkrehel/skills"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "ai-skill.krehel-skills",
+      "name": "Jakub Krehel's skills",
+      "type": "ai-skill",
+      "category": "ai-skills",
+      "description": "Collection of agent skills covering UI, motion, typography, colors, accessibility, layout and product writing, from the author of the interfaces.dev design-engineering magazine.",
+      "tags": [
+        "agent-skill",
+        "claude-code",
+        "motion",
+        "typography",
+        "accessibility",
+        "ui"
+      ],
+      "author": "jakubkrehel",
+      "install": "npx skills add jakubkrehel/skills",
+      "usage": "After installing, ask your agent to use the skill by name.",
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "MIT (LICENSE read 2026-12-02). SECURITY: installing an agent skill gives it instructions that run with your agent's permissions - read SKILL.md and any scripts before installing (only README and LICENSE were read in this run)."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "cost_basis": "estimate (role); skills are text/instructions, the work they trigger may be heavy",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-license-file",
+      "applications": [
+        "Polishing interface details"
+      ],
+      "i18n": {
+        "pt": {
+          "description": "Coleção de skills de agente que cobre UI, movimento, tipografia, cores, acessibilidade, layout e escrita de produto, do autor da revista de design engineering interfaces.dev.",
+          "applications": [
+            "Polir detalhes de interface"
+          ],
+          "license_notes": "MIT (LICENSE lida em 2026-12-02). SEGURANÇA: instalar uma skill de agente dá a ela instruções que rodam com as permissões do seu agente; leia o SKILL.md e os scripts antes de instalar (nesta rodada só o README e a LICENSE foram lidos)."
+        }
+      }
+    },
+    {
+      "source": {
+        "post": "https://x.com/BenjaminUIX/status/2127296828081357196",
+        "repo": "https://github.com/oso95/scroll-world"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "ai-skill.scroll-world",
+      "name": "scroll-world",
+      "type": "ai-skill",
+      "category": "ai-skills",
+      "description": "Agent skill that builds an immersive scroll-scrubbed 'fly-through' landing page for any industry or brand.",
+      "tags": [
+        "agent-skill",
+        "claude-code",
+        "scroll",
+        "landing-page",
+        "3d"
+      ],
+      "author": "oso95",
+      "install": "/plugin marketplace add oso95/scroll-world   # or: npx skills add oso95/scroll-world",
+      "usage": "After installing, ask your agent to use the skill by name.",
+      "license": {
+        "spdx": "MIT",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "MIT (LICENSE read 2026-12-02). SECURITY: installing an agent skill gives it instructions that run with your agent's permissions - read SKILL.md and any scripts before installing (only README and LICENSE were read in this run)."
+      },
+      "pricing": "free",
+      "cost_class": "heavy",
+      "cost_basis": "estimate (role); skills are text/instructions, the work they trigger may be heavy",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-license-file",
+      "applications": [
+        "Cinematic scroll landing pages"
+      ],
+      "notes": "Scroll-scrubbed video/3D pages are heavy on low-end phones: provide a static fallback.",
+      "i18n": {
+        "pt": {
+          "description": "Skill de agente que constrói uma landing page imersiva de 'voo pelo mundo' controlada pela rolagem, para qualquer setor ou marca.",
+          "applications": [
+            "Landing pages cinematográficas com scroll"
+          ],
+          "notes": "Páginas com vídeo/3D controlados por scroll são pesadas em celulares fracos: ofereça um fallback estático.",
+          "license_notes": "MIT (LICENSE lida em 2026-12-02). SEGURANÇA: instalar uma skill de agente dá a ela instruções que rodam com as permissões do seu agente; leia o SKILL.md e os scripts antes de instalar (nesta rodada só o README e a LICENSE foram lidos)."
+        }
+      }
+    },
+    {
+      "source": {
+        "post": "https://x.com/BenjaminUIX/status/2127296828081357196",
+        "repo": "https://github.com/google-labs-code/stitch-skills"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "ai-skill.stitch-skills",
+      "name": "Stitch Skills (Google Labs)",
+      "type": "ai-skill",
+      "category": "ai-skills",
+      "description": "Collection of agent skills and plugins for Google Stitch, following the Agent Skills open standard; requires the Stitch MCP server.",
+      "tags": [
+        "agent-skill",
+        "claude-code",
+        "google-stitch",
+        "mcp",
+        "design"
+      ],
+      "author": "google-labs-code",
+      "install": "npx skills add google-labs-code/stitch-skills --skill '*'",
+      "usage": "After installing, ask your agent to use the skill by name.",
+      "license": {
+        "spdx": "Apache-2.0",
+        "class": "open-source",
+        "commercial_use": true,
+        "notes": "Apache-2.0 (LICENSE read 2026-12-02). Requires the Stitch MCP server (Google account/terms apply). SECURITY: installing an agent skill gives it instructions that run with your agent's permissions - read SKILL.md and any scripts before installing (only README and LICENSE were read in this run)."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "cost_basis": "estimate (role); skills are text/instructions, the work they trigger may be heavy",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-license-file",
+      "applications": [
+        "Generating UI with Google Stitch"
+      ],
+      "i18n": {
+        "pt": {
+          "description": "Coleção de skills e plugins de agente para o Google Stitch, seguindo o padrão aberto Agent Skills; exige o servidor MCP do Stitch.",
+          "applications": [
+            "Gerar UI com o Google Stitch"
+          ],
+          "license_notes": "Apache-2.0 (LICENSE lida em 2026-12-02). Exige o servidor MCP do Stitch (valem a conta e os termos do Google). SEGURANÇA: instalar uma skill de agente dá a ela instruções que rodam com as permissões do seu agente; leia o SKILL.md e os scripts antes de instalar (nesta rodada só o README e a LICENSE foram lidos)."
+        }
+      }
+    },
+    {
+      "source": {
+        "post": "https://x.com/GaoShanZkk/status/2127793230221807797",
+        "site": "https://styles.refero.design"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "site.refero-styles",
+      "name": "Refero Styles",
+      "type": "website",
+      "category": "integrations",
+      "description": "Library of real website styles with AI-readable DESIGN.md files (colors, typography, spacing); the post claims 2,000+ styles; marked Beta on the page.",
+      "tags": [
+        "site",
+        "design-md",
+        "styles",
+        "reference",
+        "agents"
+      ],
+      "author": null,
+      "install": null,
+      "usage": null,
+      "license": {
+        "spdx": "unknown",
+        "class": "unknown",
+        "commercial_use": null,
+        "notes": "Terms not reviewed. DESIGN.md files describe styles of real products owned by their companies - use them as reference, not to imitate a brand."
+      },
+      "pricing": "unknown",
+      "cost_class": "light",
+      "cost_basis": "estimate (role)",
+      "mobile_ok": null,
+      "status": "ready",
+      "origin": "third-party-reference",
+      "verification": "verified-site-reachable",
+      "applications": [
+        "Giving an agent a concrete design direction"
+      ],
+      "notes": "The '2000+' number from the post was not found on the homepage. Access/pricing not stated on the pages read.",
+      "i18n": {
+        "pt": {
+          "description": "Biblioteca de estilos de sites reais com arquivos DESIGN.md legíveis por IA (cores, tipografia, espaçamento); a publicação afirma 2.000+ estilos; marcado como Beta na página.",
+          "applications": [
+            "Dar a um agente uma direção de design concreta"
+          ],
+          "notes": "O número '2000+' da publicação não foi encontrado na página inicial. Acesso/preço não informados nas páginas lidas.",
+          "license_notes": "Termos não revisados. Os DESIGN.md descrevem estilos de produtos reais pertencentes às suas empresas: use como referência, não para imitar uma marca."
+        }
+      }
+    },
+    {
+      "source": {
+        "post": "https://x.com/GaoShanZkk/status/2127793230221807797",
+        "site": "https://www.scrolltide.co"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "site.scrolltide",
+      "name": "Scrolltide",
+      "type": "website",
+      "category": "integrations",
+      "description": "Library of scroll-driven website templates and AI prompts (170 templates and 134 components per the homepage); early-access lifetime offer $299 one-time (read 2026-12-02).",
+      "tags": [
+        "site",
+        "prompts",
+        "scroll",
+        "templates",
+        "3d",
+        "paid"
+      ],
+      "author": null,
+      "install": null,
+      "usage": null,
+      "license": {
+        "spdx": "proprietary",
+        "class": "proprietary",
+        "commercial_use": null,
+        "notes": "Paid prompts/templates; commercial terms not reviewed."
+      },
+      "pricing": "paid",
+      "cost_class": "heavy",
+      "cost_basis": "estimate (role)",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-site-pricing-text",
+      "applications": [
+        "Cinematic landing pages (paid)"
+      ],
+      "notes": "Scroll-driven pages with 3D are heavy on low-end devices.",
+      "i18n": {
+        "pt": {
+          "description": "Biblioteca de templates de sites controlados por scroll e prompts de IA (170 templates e 134 componentes segundo a página inicial); oferta de acesso antecipado vitalício de US$ 299 uma vez (lido em 2026-12-02).",
+          "applications": [
+            "Landing pages cinematográficas (pago)"
+          ],
+          "notes": "Páginas controladas por scroll com 3D são pesadas em dispositivos fracos.",
+          "license_notes": "Prompts/templates pagos; termos comerciais não revisados."
+        }
+      }
+    },
+    {
+      "source": {
+        "post": "https://x.com/GaoShanZkk/status/2127793230221807797",
+        "site": "https://scrollshaders.com"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "site.scroll-shaders",
+      "name": "Scroll Shaders",
+      "type": "website",
+      "category": "integrations",
+      "description": "Seamless-loop WebGL shaders and shader components (React/HTML code or MP4); homepage says 117 shaders (and 164 in another place); launch offer lifetime $239, monthly $29 (read 2026-12-02). See shader.fluid-gradient for an original lightweight alternative.",
+      "tags": [
+        "site",
+        "webgl",
+        "shaders",
+        "backgrounds",
+        "paid"
+      ],
+      "author": null,
+      "install": null,
+      "usage": null,
+      "license": {
+        "spdx": "proprietary",
+        "class": "proprietary",
+        "commercial_use": null,
+        "notes": "Paid; you may not assume reuse rights beyond the plan terms (not reviewed)."
+      },
+      "pricing": "paid",
+      "cost_class": "heavy",
+      "cost_basis": "estimate (role)",
+      "mobile_ok": null,
+      "status": "needs-setup",
+      "origin": "third-party-reference",
+      "verification": "verified-site-pricing-text",
+      "applications": [
+        "Shader backgrounds (paid)"
+      ],
+      "notes": "Shaders cost GPU time: prefer low render scale and pause offscreen. The post says '117 shaders / 11 styles'; the page shows both 117 and 164 shader counts.",
+      "i18n": {
+        "pt": {
+          "description": "Shaders WebGL em loop contínuo e componentes de shader (código React/HTML ou MP4); a página inicial diz 117 shaders (e 164 em outro ponto); oferta de lançamento vitalícia US$ 239, mensal US$ 29 (lido em 2026-12-02). Veja shader.fluid-gradient para uma alternativa original e leve.",
+          "applications": [
+            "Fundos de shader (pago)"
+          ],
+          "notes": "Shaders custam tempo de GPU: prefira escala de renderização baixa e pause fora da tela. A publicação diz '117 shaders / 11 estilos'; a página mostra tanto 117 quanto 164.",
+          "license_notes": "Pago; não presuma direitos de reuso além dos termos do plano (não revisados)."
+        }
+      }
+    },
+    {
+      "source": {
+        "post": "https://x.com/GaoShanZkk/status/2127793230221807797",
+        "site": "https://www.cta.gallery"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "site.cta-gallery",
+      "name": "CTA.gallery",
+      "type": "website",
+      "category": "integrations",
+      "description": "Gallery of call-to-action design inspiration (buttons, call-to-buy, download, forms, modals, newsletter, pricing) with a few templates.",
+      "tags": [
+        "site",
+        "inspiration",
+        "cta",
+        "ui-patterns"
+      ],
+      "author": null,
+      "install": null,
+      "usage": null,
+      "license": {
+        "spdx": "n/a",
+        "class": "unspecified",
+        "commercial_use": null,
+        "notes": "Inspiration gallery; examples belong to their authors."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "cost_basis": "estimate (role)",
+      "mobile_ok": null,
+      "status": "ready",
+      "origin": "third-party-reference",
+      "verification": "verified-site-reachable",
+      "applications": [
+        "Reference for buttons and conversion blocks"
+      ],
+      "notes": "Pricing/access model not stated on the pages read.",
+      "i18n": {
+        "pt": {
+          "description": "Galeria de inspiração de chamadas para ação (botões, compra, download, formulários, modais, newsletter, preços) com alguns templates.",
+          "applications": [
+            "Referência para botões e blocos de conversão"
+          ],
+          "notes": "Modelo de preço/acesso não informado nas páginas lidas.",
+          "license_notes": "Galeria de inspiração; os exemplos pertencem aos seus autores."
+        }
+      }
+    },
+    {
+      "source": {
+        "post": "https://x.com/GaoShanZkk/status/2127793230221807797",
+        "site": "https://www.footer.design"
+      },
+      "dependencies": [],
+      "files": [],
+      "id": "site.footer-design",
+      "name": "Footer Design",
+      "type": "website",
+      "category": "integrations",
+      "description": "Gallery of website footer inspiration, filterable by type and style (typographic, grid, animated, dark…).",
+      "tags": [
+        "site",
+        "inspiration",
+        "footer",
+        "ui-patterns"
+      ],
+      "author": null,
+      "install": null,
+      "usage": null,
+      "license": {
+        "spdx": "n/a",
+        "class": "unspecified",
+        "commercial_use": null,
+        "notes": "Inspiration gallery; examples belong to their authors."
+      },
+      "pricing": "free",
+      "cost_class": "light",
+      "cost_basis": "estimate (role)",
+      "mobile_ok": null,
+      "status": "ready",
+      "origin": "third-party-reference",
+      "verification": "verified-site-reachable",
+      "applications": [
+        "Reference for footer design"
+      ],
+      "notes": "Pricing/access model not stated on the pages read.",
+      "i18n": {
+        "pt": {
+          "description": "Galeria de inspiração de rodapés de sites, filtrável por tipo e estilo (tipográfico, grade, animado, escuro…).",
+          "applications": [
+            "Referência para design de rodapé"
+          ],
+          "notes": "Modelo de preço/acesso não informado nas páginas lidas.",
+          "license_notes": "Galeria de inspiração; os exemplos pertencem aos seus autores."
         }
       }
     }

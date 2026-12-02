@@ -23,11 +23,11 @@ n_pub = len(pubs)
 TYPE_GROUPS = [
     ('Cores e gradientes', ['color-palette', 'color-ramp', 'gradient'], 'Paletas, rampas 50–900 com HEX/RGB/HSL/OKLCH e gradientes com paradas HEX.'),
     ('Tipografia', ['font', 'font-pairing'], 'Fontes (OFL, ITF FFL e fontes de marca só como referência) e combinações prontas.'),
-    ('Movimento e efeitos (originais)', ['animation', 'effect'], 'Receitas de CSS/JS escritas do zero, com fallback para movimento reduzido.'),
+    ('Movimento, efeitos e shader (originais)', ['animation', 'effect', 'shader'], 'Receitas de CSS/JS e um shader WebGL escritos do zero, com fallback para movimento reduzido.'),
     ('Componentes e sistemas (originais)', ['ui-component', 'design-system'], 'Dois componentes e o sistema de tokens claro/escuro.'),
     ('Bibliotecas de terceiros', ['library'], 'Pacotes npm listados com licença e tamanho estimado. Não são copiados: instale no projeto.'),
     ('Kits de UI e sites', ['ui-kit', 'website', 'design-tool'], 'Kits de componentes, sites de referência e ferramentas de design. Muitos têm camada paga.'),
-    ('Ferramentas, skills e modelos de IA', ['tool', 'ai-skill', 'ai-model', 'asset'], 'Ferramentas de linha de comando, skills de agentes, modelos e um ativo referenciado (sem arquivos).'),
+    ('Ferramentas, skills de agentes e modelos de IA', ['tool', 'ai-skill', 'ai-model', 'asset'], 'Ferramentas de linha de comando, 11 skills de agentes (instruções que rodam com as permissões do seu agente), modelos e um ativo referenciado (sem arquivos).'),
 ]
 
 def pub_rows():
@@ -94,10 +94,10 @@ html_doc = f"""<!doctype html>
 <style>{CSS}</style></head><body>
 
 <section class="cover">
-  <div class="kicker">Guia completo · versão 3</div>
+  <div class="kicker">Guia completo · versão 4</div>
   <h1>Biblioteca de Recursos de Design e Desenvolvimento Web</h1>
   <p class="sub">Um acervo organizado de paletas, fontes, animações, componentes, bibliotecas e ferramentas, com licenças conferidas, exemplos testados e instruções para pessoas e agentes de IA.</p>
-  <div class="meta">Catálogo com {n} entradas · {n_pub} publicações analisadas · 1º de dezembro de 2026<br>
+  <div class="meta">Catálogo com {n} entradas · {n_pub} publicações analisadas · 2 de dezembro de 2026<br>
   Pasta: <code>resource-library/</code> · Branch: <code>ccr-ba73fa26-u774hg</code><br>
   Documento gerado a partir dos dados do repositório. Os números deste guia vêm de <code>registry.json</code> e <code>sources/publications.json</code>.</div>
 </section>
@@ -162,7 +162,9 @@ html_doc = f"""<!doctype html>
 <ul>
   <li><strong>14 receitas de movimento e interação</strong> (<code>animations/</code>): abas deslizantes, toast, dropdown, modal, toggle, acordeão, skeleton, tremor de erro, check de sucesso, números animados, troca de texto, tilt 3D, bottom sheet e carrossel com scroll-snap.</li>
   <li><strong>2 efeitos</strong> (<code>effects/</code>): <code>halftone</code> (converte qualquer imagem em pontos) e <code>mesh-gradient</code> (fundo de gradiente em malha, com modo estático).</li>
+  <li><strong>1 shader WebGL</strong> (<code>shaders/</code>): <code>fluid-gradient</code>, um gradiente fluido que renderiza em fração do tamanho, limita o FPS, pausa fora da tela, desenha um único quadro com movimento reduzido e cai para um gradiente CSS sem WebGL.</li>
   <li><strong>2 componentes</strong> (<code>ui-components/</code>): cartão de rampa de cor e cartão de espécime de fonte.</li>
+  <li><strong>Cores e gradientes transcritos</strong>: 8 paletas, 43 rampas e 30 gradientes (incluindo 10 colormaps científicos verificados contra matplotlib e seaborn).</li>
   <li><strong>Sistema de tokens</strong> (<code>design-tokens/</code>): variáveis CSS claras e escuras, papéis semânticos com contraste WCAG verificado, escalas de espaçamento, raio, movimento e sombra, e preset do Tailwind.</li>
   <li><strong>Catálogo web</strong> (<code>catalog/</code>) e <strong>ferramentas</strong> (<code>tools/</code>), além de skill para agentes (<code>ai-skills/</code>).</li>
 </ul>
@@ -231,8 +233,9 @@ html_doc = f"""<!doctype html>
 ├── colors/                            fontes das paletas (JSON)
 │   ├── volkan-clean-palette.json · arklink-palette.json
 │   ├── abu-gradients.json · yassine-gradient-palettes.json
-│   └── damini-font-color-pairs.json
-├── typography/fonts.json              24 fontes + combinações
+│   ├── damini-font-color-pairs.json · scientific-colormaps.json
+│   └── metal-gradients.json · monablizuiux-palettes.json
+├── typography/fonts.json              32 fontes + combinações
 ├── design-tokens/                     tokens (gerados) e semantic.json (escrito à mão)
 │   ├── tokens.css · fonts.css · tokens.json · tokens.dtcg.json
 │   ├── tailwind.preset.cjs · palettes.generated.json
@@ -240,6 +243,7 @@ html_doc = f"""<!doctype html>
 ├── animations/                        14 receitas originais (recipe.css, recipe.js, demo.html)
 │   └── recipes.json
 ├── effects/                           2 efeitos originais (halftone, mesh-gradient)
+├── shaders/                           1 shader WebGL original (fluid-gradient)
 ├── ui-components/                     color-ramp-card, font-specimen-card, components.json
 ├── systems/                           notas sobre sistemas de design
 ├── integrations/
@@ -258,7 +262,7 @@ html_doc = f"""<!doctype html>
 │   └── RESOURCE-LIBRARY-GUIDE.pdf     este guia
 ├── tools/                             build.mjs · test.mjs · browser-test.cjs · lookup.mjs
 │                                      verify-swatches.py · color.mjs
-├── shaders/ 3d-models/ icons/ assets/ templates/   (vazias, reservadas)
+├── 3d-models/ icons/ assets/ templates/   (vazias, reservadas)
 </pre>
 <h3>Arquivos que não devem ser editados à mão</h3>
 <p><code>registry.json</code>, <code>design-tokens/tokens.css</code> e demais arquivos de <code>design-tokens/</code> (exceto <code>semantic.json</code>), <code>catalog/data*.js</code> e <code>design-tokens/dist/</code> são <strong>gerados</strong>. Edite as fontes (JSON em <code>colors/</code>, <code>typography/</code>, <code>animations/</code>, <code>integrations/external.json</code>, <code>i18n/pt.json</code> e <code>design-tokens/semantic.json</code>) e rode <code>node tools/build.mjs</code>.</p>
@@ -288,7 +292,7 @@ html_doc = f"""<!doctype html>
 .botao {{ background: var(--accent); color: var(--accent-ink); border-radius: var(--radius-pill); }}
 .hero  {{ background: var(--grad-ember-glow); }}           /* gradiente abu */
 .card  {{ background: var(--yg-mint-breeze-100); }}       /* rampa Yassine */</pre>
-<p>Papéis semânticos disponíveis: <code>--bg</code>, <code>--surface</code>, <code>--surface-2</code>, <code>--surface-3</code>, <code>--border</code>, <code>--ink</code>, <code>--ink-muted</code>, <code>--accent</code>, <code>--accent-ink</code>, <code>--accent-2</code>, <code>--success</code>, <code>--warning</code>, <code>--danger</code>, <code>--info</code>. Nomes das rampas: <code>--v-*</code> (Volkan), <code>--ark-*</code> (Arklink), <code>--yg-*</code> (Yassine), <code>--dm-*</code> (Damini), <code>--grad-*</code> (abu).</p>
+<p>Papéis semânticos disponíveis: <code>--bg</code>, <code>--surface</code>, <code>--surface-2</code>, <code>--surface-3</code>, <code>--border</code>, <code>--ink</code>, <code>--ink-muted</code>, <code>--accent</code>, <code>--accent-ink</code>, <code>--accent-2</code>, <code>--success</code>, <code>--warning</code>, <code>--danger</code>, <code>--info</code>. Nomes das rampas: <code>--v-*</code> (Volkan), <code>--ark-*</code> (Arklink), <code>--yg-*</code> (Yassine), <code>--dm-*</code> (Damini), <code>--grad-*</code> (abu), <code>--cm-*</code> (colormaps), <code>--metal-*</code> (metais), <code>--mz-*</code> (MONABLIZUIUX).</p>
 <h3>5.4 Usar com Tailwind CSS</h3>
 <pre>// tailwind.config.js
 module.exports = {{
@@ -329,8 +333,8 @@ module.exports = {{
 <h2>6. Comandos</h2>
 <p>Todos os comandos rodam a partir da pasta <code>resource-library/</code>. Requisitos: Node.js 18 ou superior; Python 3 com Pillow (apenas para a verificação de cores); Playwright com Chromium (apenas para os testes de navegador).</p>
 {cmd('Gerar os arquivos a partir das fontes', ['node tools/build.mjs'], 'Regenera registry.json, design tokens, dados do catálogo e os arquivos de dados divididos. Pode ser rodado várias vezes com o mesmo resultado.')}
-{cmd('Testes estáticos', ['node tools/test.mjs'], 'Verifica paletas contra o OKLCH impresso, contraste WCAG dos papéis semânticos, integridade do registro, licenças, saída do Style Dictionary, traduções e tamanho dos dados. Sai com código 1 se algo falhar. Última execução: 5.654 verificações, todas aprovadas.')}
-{cmd('Testes de navegador', ['node tools/browser-test.cjs', 'node tools/browser-test.cjs --shots pasta/capturas'], 'Abre o catálogo no Chromium, testa busca, filtros, favoritos, tema, idioma, cada demo ao vivo, leitor de tela (aria), reduced motion e largura de celular de 360 px. Com --shots, salva capturas. Última execução: 63 verificações, todas aprovadas.')}
+{cmd('Testes estáticos', ['node tools/test.mjs'], 'Verifica paletas contra o OKLCH impresso, contraste WCAG dos papéis semânticos, integridade do registro, licenças, saída do Style Dictionary, traduções e tamanho dos dados. Sai com código 1 se algo falhar. Última execução: 7.533 verificações, todas aprovadas.')}
+{cmd('Testes de navegador', ['node tools/browser-test.cjs', 'node tools/browser-test.cjs --shots pasta/capturas'], 'Abre o catálogo no Chromium, testa busca, filtros, favoritos, tema, idioma, cada demo ao vivo, leitor de tela (aria), reduced motion e largura de celular de 360 px. Com --shots, salva capturas. Última execução: 75 verificações, todas aprovadas.')}
 {cmd('Consultar o registro', [
   'node tools/lookup.mjs --q "abas"                       # busca por texto',
   'node tools/lookup.mjs --q "abas" --lang pt             # busca e resultados em português',
@@ -341,8 +345,9 @@ module.exports = {{
   'Filtros: --q, --type, --category, --tag, --cost, --status, --commercial, --id, --deps, --json, --lang.')}
 {cmd('Conferir cores transcritas contra as imagens originais', [
   'python3 -I tools/verify-swatches.py pasta/com/imagens/baixadas',
-  '# arquivos esperados: abu_uiuxdesign_N.jpg, YassineZaanouni_N.jpg, UxDamini__N.jpg'],
-  'As imagens das publicações não ficam no repositório. Baixe-as pelo espelho público da publicação e aponte a pasta. Última execução: 250 valores, 0 divergências.')}
+  '# arquivos esperados: abu_uiuxdesign_N.jpg, YassineZaanouni_N.jpg, UxDamini__N.jpg,',
+  '#                     aecyydesign_N.jpg, MONABLIZUIUX_N.jpg'],
+  'As imagens das publicações não ficam no repositório. Baixe-as pelo espelho público da publicação e aponte a pasta. Última execução: 420 valores, 0 divergências.')}
 {cmd('Style Dictionary (opcional)', [
   'cd integrations/style-dictionary',
   'npm install --ignore-scripts',
@@ -384,7 +389,11 @@ module.exports = {{
 <p><code>tool.unslop-anything</code> (MIT) lê o código e aponta padrões como gradiente roxo e cartões aninhados. É somente leitura se você usar o modo <code>detect</code>. Ele encontrou um problema real de acessibilidade num demo desta biblioteca, que foi corrigido.</p>
 <h3>7.10 Produção de vídeo e 3D (com cuidado)</h3>
 <p>Há referências para Remotion, GSAP, Three.js, FFmpeg, Whisper e modelos de geração de imagem e vídeo. Essas entradas são <strong>referências com custo alto</strong>: exigem GPU, conta, instalação ou licença própria. Antes de usar, leia a seção 8.</p>
-<h3>7.11 Pedir uma nova fonte de pesquisa</h3>
+<h3>7.11 Gradiente vivo sem pesar no celular</h3>
+<p><code>shader.fluid-gradient</code> usa WebGL com qualidade ajustável (<code>quality</code> 0,3 a 1), limite de FPS, pausa quando a aba ou o elemento saem de vista e um quadro único com movimento reduzido. Sem WebGL, cai para um gradiente CSS. É uma alternativa original e leve às bibliotecas pagas de shaders.</p>
+<h3>7.12 Gradientes seguros para daltonismo</h3>
+<p>Os 10 colormaps (<code>--cm-*</code>) foram feitos para leitura uniforme e, em sua maioria, para daltonismo. Use Viridis, Cividis, Magma ou Mako em gráficos e fundos de dados. Evite o Turbo (arco-íris) quando a acessibilidade importar.</p>
+<h3>7.13 Pedir uma nova fonte de pesquisa</h3>
 <p>Coloque o link em <code>sources/inbox.json</code> (ou use <strong>+ Adicionar fonte</strong> no catálogo) e peça ao agente para processar a fila. O fluxo está descrito na seção 11.</p>
 </section>
 
@@ -404,9 +413,12 @@ module.exports = {{
   <tr><td>Paletas (Volkan, Arklink, abu, Yassine, Damini)</td><td>Os autores não declaram licença. Valores de cor são fatos, mas mantenha a atribuição. A identidade da marca Arklink não deve ser imitada.</td></tr>
   <tr><td>Halftone de 20 imagens da Califórnia</td><td>Não obtidas, sem licença declarada. Não estão na biblioteca.</td></tr>
   <tr><td>yt-dlp</td><td>A ferramenta é de domínio público, mas baixar conteúdo de terceiros pode violar termos e direitos. Não recomendado para material de referência de outros autores.</td></tr>
+  <tr><td>Skills de agentes de terceiros (10 do @BenjaminUIX)</td><td>São instruções que rodam com as permissões do seu agente: leia o SKILL.md e os scripts antes de instalar. O "AI Website Cloner" pode violar direitos autorais se usado em sites de outras pessoas.</td></tr>
+  <tr><td>Colormaps científicos</td><td>Rótulos CC0, BSD-3 e Apache-2.0 vêm da publicação; só o BSD-3 do seaborn foi confirmado em arquivo de licença.</td></tr>
+  <tr><td>Scrolltide, Scroll Shaders</td><td>Pagos; não presuma direito de reuso além do plano.</td></tr>
   <tr><td>Blender MCP</td><td>Executa Python arbitrário dentro do Blender. Salve o trabalho antes e não habilite em máquina com arquivos sensíveis sem isolamento.</td></tr>
 </table>
-<div class="box warn"><strong>Esta biblioteca não é um parecer jurídico.</strong> As leituras de licença foram feitas em 1º de dezembro de 2026, a partir de arquivos LICENSE, campos do npm e páginas públicas. Licenças e preços mudam. Para uso comercial relevante, confirme no fornecedor.</div>
+<div class="box warn"><strong>Esta biblioteca não é um parecer jurídico.</strong> As leituras de licença foram feitas em 1º e 2 de dezembro de 2026, a partir de arquivos LICENSE, campos do npm e páginas públicas. Licenças e preços mudam. Para uso comercial relevante, confirme no fornecedor.</div>
 </section>
 
 <section class="section">
@@ -414,14 +426,14 @@ module.exports = {{
 <p>O catálogo foi medido com o Lighthouse (versão 13.6) no Chromium, servido localmente, com emulação de celular e de computador.</p>
 <table>
   <tr><th>Medição (celular, simulado)</th><th class="num">EN</th><th class="num">PT</th></tr>
-  <tr><td>Desempenho</td><td class="num">97</td><td class="num">96</td></tr>
+  <tr><td>Desempenho</td><td class="num">95</td><td class="num">94</td></tr>
   <tr><td>Acessibilidade</td><td class="num">100</td><td class="num">100</td></tr>
   <tr><td>Boas práticas</td><td class="num">100</td><td class="num">100</td></tr>
   <tr><td>SEO</td><td class="num">100</td><td class="num">100</td></tr>
-  <tr><td>First Contentful Paint · TBT · CLS</td><td class="num">2,2 s · 0 ms · 0,001</td><td class="num">2,3 s · 0 ms · 0</td></tr>
+  <tr><td>First Contentful Paint · TBT · CLS</td><td class="num">2,4 s · 0 ms · 0,002</td><td class="num">2,4 s · 40 ms · 0,014</td></tr>
 </table>
 <h3>Como os dados foram divididos</h3>
-<p>Para abrir rápido em celulares fracos, o catálogo carrega três arquivos sob demanda: <code>data.js</code> (cerca de 135 KB, só o necessário para a grade), <code>data-detail.js</code> (cerca de 212 KB, quando um painel é aberto) e <code>data-pt.js</code> (cerca de 51 KB, só com o português). Um teste mantém o primeiro arquivo abaixo de 200 KB.</p>
+<p>Para abrir rápido em celulares fracos, o catálogo carrega três arquivos sob demanda: <code>data.js</code> (cerca de 159 KB, só o necessário para a grade), <code>data-detail.js</code> (cerca de 340 KB, quando um painel é aberto) e <code>data-pt.js</code> (cerca de 71 KB, só com o português). Um teste mantém o primeiro arquivo abaixo de 200 KB. Com {n} cards, o desempenho no celular ficou um pouco abaixo da rodada anterior (97/96): o custo cresce com o tamanho do catálogo.</p>
 <h3>Regras para o seu projeto</h3>
 <ul>
   <li>Prefira <code>cost_class: light</code>. Animações devem usar apenas <code>transform</code> e <code>opacity</code>.</li>
@@ -435,18 +447,20 @@ module.exports = {{
 
 <section class="section">
 <h2>10. Verificação e testes</h2>
-<p>A biblioteca tem três camadas de verificação. Nenhuma funcionalidade foi declarada concluída sem ser executada.</p>
+<p>A biblioteca tem três camadas de verificação (mais comparações com fontes oficiais quando elas existem). Nenhuma funcionalidade foi declarada concluída sem ser executada.</p>
 <table>
   <tr><th>Camada</th><th>O que cobre</th><th class="num">Resultado</th></tr>
-  <tr><td>Estática (<code>test.mjs</code>)</td><td>Paletas vs. OKLCH impresso, monotonia, contraste WCAG, registro, dependências, arquivos, licenças, traduções, Style Dictionary, tamanho dos dados</td><td class="num">5.654 aprovadas</td></tr>
-  <tr><td>Navegador (<code>browser-test.cjs</code>)</td><td>Catálogo, cada demo ao vivo, idioma, favoritos, tema, acessibilidade, celular de 360 px, reduced motion</td><td class="num">63 aprovadas</td></tr>
-  <tr><td>Imagens (<code>verify-swatches.py</code>)</td><td>250 valores de cor conferidos contra os pixels das imagens originais</td><td class="num">0 divergências</td></tr>
+  <tr><td>Estática (<code>test.mjs</code>)</td><td>Paletas vs. OKLCH impresso, monotonia, contraste WCAG, registro, dependências, arquivos, licenças, traduções, Style Dictionary, tamanho dos dados</td><td class="num">7.533 aprovadas</td></tr>
+  <tr><td>Navegador (<code>browser-test.cjs</code>)</td><td>Catálogo, cada demo ao vivo, idioma, favoritos, tema, acessibilidade, celular de 360 px, reduced motion</td><td class="num">75 aprovadas</td></tr>
+  <tr><td>Imagens (<code>verify-swatches.py</code>)</td><td>420 valores de cor conferidos contra os pixels das imagens originais</td><td class="num">0 divergências</td></tr>
 </table>
 <h3>Como as cores foram conferidas</h3>
 <ul>
   <li>Hex lidos de imagens foram amostrados pixel a pixel. Gradientes: cada parada foi encontrada ao longo do gradiente. Rampas: amostragem no centro de cada uma das 10 faixas.</li>
   <li>Para rampas com OKLCH impresso, a luminosidade, a cromaticidade e o matiz do passo base foram recalculados e batem com o impresso.</li>
-  <li>Quatro rampas do Damini são idênticas às rampas padrão do Tailwind CSS (versão 3.4.19), e uma é igual à Indigo do Volkan. Elas foram marcadas como equivalentes, não tratadas como novas.</li>
+  <li>Quatro rampas do Damini são idênticas às rampas padrão do Tailwind CSS (versão 3.4.19), e uma é igual à Indigo do Volkan. Elas foram marcadas como equivalentes, não tratadas como novas. Em outra publicação, a cor base de 10 de 13 rampas também coincide com tons do Tailwind.</li>
+  <li>Os 10 colormaps científicos foram comparados com as bibliotecas oficiais (matplotlib e seaborn): 59 de 60 paradas idênticas; a diferença era uma leitura errada de imagem de baixa resolução, corrigida.</li>
+  <li>Uma publicação prometia 24 paletas e continha 13 únicas, um cartão copiado de outro autor e 2 repetições. Isso foi registrado, não escondido.</li>
 </ul>
 <h3>O que os testes não cobrem</h3>
 <ul>
@@ -481,8 +495,10 @@ module.exports = {{
   <li><strong>Gradientes:</strong> as paradas são espaçadas uniformemente, porque as imagens não informam posições. É uma estimativa.</li>
   <li><strong>Vídeos das publicações</strong> não foram decodificados. Respostas e comentários não são legíveis pelo espelho usado.</li>
   <li><strong>Publicações citadas</strong> dentro de outras (por exemplo, um artigo do X citado) não foram analisadas.</li>
-  <li><strong>Pastas vazias:</strong> <code>shaders/</code>, <code>3d-models/</code>, <code>icons/</code>, <code>assets/</code> e <code>templates/</code> estão reservadas. Recursos desses tipos citados nas publicações foram só referenciados.</li>
-  <li><strong>Preços</strong> foram lidos em 1º de dezembro de 2026. Alguns não puderam ser extraídos (ex.: Pro de BoardUI, Kobra, beUI, Bencho e MotionSites Studio).</li>
+  <li><strong>Pastas vazias:</strong> <code>3d-models/</code>, <code>icons/</code>, <code>assets/</code> e <code>templates/</code> estão reservadas. Recursos desses tipos citados nas publicações foram só referenciados. A pasta <code>shaders/</code> tem um único shader original.</li>
+  <li><strong>Shader:</strong> testado no Chromium com renderização por software; o comportamento em GPUs reais e em navegadores de celular não foi testado.</li>
+  <li><strong>Skills de agentes de terceiros:</strong> só README e LICENSE foram lidos; nenhum SKILL.md ou script foi revisado e nada foi instalado.</li>
+  <li><strong>Preços</strong> foram lidos em 1º e 2 de dezembro de 2026. Alguns não puderam ser extraídos (ex.: Pro de BoardUI, Kobra, beUI, Bencho e MotionSites Studio).</li>
   <li><strong>Números de tamanho e custo de terceiros</strong> são estimativas a partir do npm.</li>
   <li><strong>A página de uma das publicações</strong> cita oito papéis de agente cujas pastas não foram verificadas individualmente.</li>
   <li><strong>O pacote npm do transitions.dev</strong> (0.3.0) é diferente do código revisado do repositório (0.5.0).</li>
@@ -553,7 +569,7 @@ module.exports = {{
   <tr><td><code>i18n/pt.json</code></td><td>Traduções manuais para português.</td></tr>
   <tr><td><code>examples/landing.html</code></td><td>Exemplo completo de página.</td></tr>
 </table>
-<p class="small">Gerado a partir do repositório em 1º de dezembro de 2026. Para atualizar este guia depois de mudanças: python3 tools/build-guide.py && node tools/print-guide.cjs.</p>
+<p class="small">Gerado a partir do repositório em 2 de dezembro de 2026. Para atualizar este guia depois de mudanças: python3 tools/build-guide.py && node tools/print-guide.cjs.</p>
 </section>
 
 </body></html>

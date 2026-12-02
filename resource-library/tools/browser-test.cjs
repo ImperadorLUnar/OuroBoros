@@ -75,6 +75,19 @@ const ok = (c, m) => { if (c) pass++; else { fail++; bad.push(m); } };
   const ptIds = await page.evaluate(() => window.__catalog.list().map(r => r.id)); let openedPt = 0; for (const id of ptIds) { await page.evaluate(i => window.__catalog.open(i), id); if ((await page.locator('#dBody .kv').count()) === 1) openedPt++; } ok(openedPt === ptIds.length, `all ${ptIds.length} drawers open in Portuguese (${openedPt})`);
   await page.keyboard.press('Escape'); await page.click('[data-lang=en]'); await page.waitForTimeout(200); ok((await page.locator('#favOnly').innerText()).includes('Favorites') && await page.getAttribute('html', 'lang') === 'en', 'switching back to English works');
   { const p2 = await ctx.newPage(); await p2.goto(URL + '?lang=pt'); await p2.waitForSelector('.card'); ok(await p2.getAttribute('html', 'lang') === 'pt-BR', '?lang=pt URL parameter forces Portuguese'); await p2.close(); }
+  f = await frameOf('shader.fluid-gradient'); await page.waitForTimeout(600); ok(await f.evaluate(() => window.__shader.supported === true), 'WebGL shader is supported in Chromium');
+  const px1 = await f.evaluate(() => window.__shader.sample()); ok(px1 && px1[3] === 255 && (px1[0] + px1[1] + px1[2]) > 60, 'shader renders non-black pixels: ' + px1);
+  await f.click('[data-mood=cool]'); const px2 = await f.evaluate(() => window.__shader.sample()); ok(JSON.stringify(px1) !== JSON.stringify(px2), 'shader colors change with the mood buttons');
+  const w1 = await f.locator('canvas').evaluate(c => c.width); await f.selectOption('#q', '0.3'); const w2 = await f.locator('canvas').evaluate(c => c.width); ok(w2 < w1, `low quality renders fewer pixels (${w1} -> ${w2})`);
+  await f.check('#pp'); const tA = await f.evaluate(() => window.__shader.sample().join()); await page.waitForTimeout(300); const tB = await f.evaluate(() => window.__shader.sample().join()); ok(tA === tB, 'paused shader keeps the same frame');
+  // new palettes / gradients
+  await page.evaluate(() => window.__catalog.open('palette.scientific-colormaps')); ok(await page.locator('#dBody .ramp').count() === 10, 'colormaps drawer shows 10 gradients');
+  await page.evaluate(() => window.__catalog.open('gradient.cm.viridis')); ok((await page.locator('#dBody .ramp__step').first().innerText()).includes('FDE725'), 'viridis first stop = FDE725');
+  await page.evaluate(() => window.__catalog.open('palette.metal-gradients')); ok(await page.locator('#dBody .ramp').count() === 10, 'metal gradients drawer shows 10 gradients');
+  await page.evaluate(() => window.__catalog.open('gradient.metal.stainless')); ok((await page.locator('#dBody .ramp__step').nth(3).innerText()).includes('3A4043'), 'stainless last stop = 3A4043');
+  await page.evaluate(() => window.__catalog.open('palette.monablizuiux')); ok(await page.locator('#dBody .ramp').count() === 13, 'monablizuiux drawer shows 13 ramps');
+  await page.evaluate(() => window.__catalog.open('color.monablizuiux.ocean')); ok((await page.locator('#dBody .ramp__step').nth(5).innerText()).includes('2563EB'), 'ocean 500 = 2563EB');
+  await page.keyboard.press('Escape'); await page.waitForTimeout(250); await page.check('#f-type-shader'); ok(await page.locator('.card').count() === 1, 'type filter shader = 1'); await page.click('#reset');
   f = await frameOf('ui.color-ramp-card'); ok(await f.locator('.ramp__step').count() === 10, 'ramp component renders 10 steps');
   f = await frameOf('ui.font-specimen-card'); ok(await f.locator('.spec__name').innerText() === 'Inter', 'specimen component renders');
   // palette copy

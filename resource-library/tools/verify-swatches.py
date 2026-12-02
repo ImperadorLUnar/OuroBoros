@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Cross-check transcribed colors against the ORIGINAL post images (not stored in this repo).
+"""(Run 4 adds: aecyydesign_N.jpg metal gradients, MONABLIZUIUX_N.jpg ramps.)
+Cross-check transcribed colors against the ORIGINAL post images (not stored in this repo).
 Usage: python3 -I tools/verify-swatches.py <images_dir>   (files named <handle>_<n>.jpg, as downloaded from the posts)
  - abu_uiuxdesign_N.jpg : 5 stops must appear along the vertical gradient (top/bottom exact within tolerance)
  - YassineZaanouni_N.jpg / UxDamini__N.jpg : the 10 equal-height ramp bands at the bottom of each card, sampled at their centers (x=4)
@@ -41,5 +42,30 @@ def main(img_dir):
             n += 10; tot, f = best
             if any(dist(a, hx(b)) > 5 for a, b in zip(pool[f], ramp['hex'])):
                 bad += 1; print('MISMATCH ramp', ramp['name'], f, [(a, b) for a, b in zip(pool[f], ramp['hex']) if dist(a, hx(b)) > 5][:3])
+
+    # --- run 4: metal gradients (@aecyydesign) - each of the 4 stops must appear along the gradient column
+    mg = json.load(open(f'{ROOT}/colors/metal-gradients.json'))['gradients']
+    for i, g in enumerate(mg, 1):
+        f = f'{img_dir}/aecyydesign_{i}.jpg'
+        if not os.path.exists(f): continue
+        im = Image.open(f).convert('RGB'); w, h = im.size
+        col = [im.getpixel((int(w * .975), y)) for y in range(int(h * .005), int(h * .995))]   # right margin: free of the 'Sampled' strip, reaches the 100% end
+        for s_ in g['stops']:
+            n += 1; d = min(dist(c, hx(s_)) for c in col)
+            if d > 10: bad += 1; print('MISMATCH metal', g['name'], s_, 'nearest diff', d)
+    # --- run 4: MONABLIZUIUX ramps (480x2400 cards, 10 bands of 192 px starting at y=480)
+    mo = json.load(open(f'{ROOT}/colors/monablizuiux-palettes.json'))['ramps']
+    pool = {}
+    for f in sorted(os.listdir(img_dir)):
+        if not f.startswith('MONABLIZUIUX_'): continue
+        im = Image.open(f'{img_dir}/{f}').convert('RGB'); w, h = im.size
+        if (w, h) != (480, 2400): continue
+        pool[f] = [im.getpixel((4, int(480 + 192 * (k + .5)))) for k in range(10)]
+    for r in mo:
+        if not pool: break
+        tot, f = min((sum(dist(a, hx(b)) for a, b in zip(rows, r['hex'])), f) for f, rows in pool.items())
+        n += 10
+        if any(dist(a, hx(b)) > 6 for a, b in zip(pool[f], r['hex'])):
+            bad += 1; print('MISMATCH monablizuiux ramp', r['name'], f, [(a, b) for a, b in zip(pool[f], r['hex']) if dist(a, hx(b)) > 6][:3])
     print(f'checked {n} swatch values; mismatching items: {bad}'); return bad
 if __name__ == '__main__': sys.exit(1 if main(sys.argv[1]) else 0)

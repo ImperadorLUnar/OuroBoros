@@ -299,6 +299,107 @@
     "tool.scenario-blender"
    ],
    "limits": "Repo/README checked; the 8 role folders and the video were not verified. The service it connects to is paid (Creative Units)."
+  },
+  {
+   "id": "src.benjaminuix.2127296828081357196",
+   "author": "@BenjaminUIX",
+   "url": "https://x.com/BenjaminUIX/status/2127296828081357196",
+   "posted": "2026-11-30",
+   "type": "text (10 GitHub repo links) + 1 video",
+   "accessed": true,
+   "summary": "'Top 10 Claude design skills, ranked by GitHub stars': UI UX Pro Max, taste-skill, Archify, diagram-design, Hallmark, AI Website Cloner Template, Frontend Slides, Jakub Krehel's skills, scroll-world, Stitch Skills.",
+   "resources": [
+    "ai-skill.ui-ux-pro-max",
+    "ai-skill.taste-skill",
+    "ai-skill.archify",
+    "ai-skill.diagram-design",
+    "ai-skill.hallmark",
+    "ai-skill.website-cloner",
+    "ai-skill.frontend-slides",
+    "ai-skill.krehel-skills",
+    "ai-skill.scroll-world",
+    "ai-skill.stitch-skills"
+   ],
+   "limits": "Licenses and README read (8 MIT, 2 Apache-2.0); the 'ranked by stars' claim could not be verified (GitHub API blocked); SKILL.md files and scripts were not read; none installed. Video not decoded."
+  },
+  {
+   "id": "src.gaoshanzkk.2127793230221807797",
+   "author": "@GaoShanZkk",
+   "url": "https://x.com/GaoShanZkk/status/2127793230221807797",
+   "posted": "2026-12-01",
+   "type": "text in Chinese (5 site links) + 1 video",
+   "accessed": true,
+   "summary": "5 design-reference sites: Refero Styles (DESIGN.md library), Scrolltide (cinematic prompts/3D/scroll), Scroll Shaders (117 WebGL shaders), CTA Gallery, Footer Design.",
+   "resources": [
+    "site.refero-styles",
+    "site.scrolltide",
+    "site.scroll-shaders",
+    "site.cta-gallery",
+    "site.footer-design",
+    "shader.fluid-gradient"
+   ],
+   "limits": "Homepage text and pricing pages read; claims such as '2000+ styles' were not found on the pages; paid content not accessed. Original shader written instead of copying any shader. Video not decoded."
+  },
+  {
+   "id": "src.monablizuiux.2127852566788640992",
+   "author": "@MONABLIZUIUX",
+   "url": "https://x.com/MONABLIZUIUX/status/2127852566788640992",
+   "posted": "2026-12-01",
+   "type": "image-carousel (16 images) in a thread",
+   "accessed": true,
+   "summary": "'24 color palettes that will make your designs look expensive': ramps 50-900 with the font Outfit; thread (only the first post was readable).",
+   "resources": [
+    "palette.monablizuiux"
+   ],
+   "limits": "Only 13 unique ramps among the 16 images; one image equals a card of @UxDamini_ (Sea Glass) and 2 are repeats; the other 11 palettes of the 24 are in thread replies that the mirror does not return. Base colors of 10 ramps equal Tailwind defaults."
+  },
+  {
+   "id": "src.aecyydesign.2127751578828370121",
+   "author": "@aecyydesign",
+   "url": "https://x.com/aecyydesign/status/2127751578828370121",
+   "posted": "2026-12-01",
+   "type": "image-carousel (10 images)",
+   "accessed": true,
+   "summary": "'metal_gradient_library_2': 10 metal gradients (Stainless, Zirconium, Bismuth, Antimony, Mercury, Rhodium, Cobalt, Vanadium, Cupronickel, Corten Steel) with HEX/RGB/CMYK at 0/33/67/100%.",
+   "resources": [
+    "palette.metal-gradients"
+   ],
+   "limits": "The title says 'library 2': volume 1 was not part of the post. No license stated."
+  },
+  {
+   "id": "src.double_burger_2.2127600726876864908",
+   "author": "@double_burger_2",
+   "url": "https://x.com/double_burger_2/status/2127600726876864908",
+   "posted": "2026-12-01",
+   "type": "text in Chinese + image-carousel (10 images)",
+   "accessed": true,
+   "summary": "10 'authoritative open-source gradients from science and engineering' (matplotlib, seaborn, Google Turbo): 6 official sample stops, CSS gradient, OKLCH lightness curve and use hints; the text says naive AI gradients get a muddy grey-brown midpoint.",
+   "resources": [
+    "palette.scientific-colormaps"
+   ],
+   "limits": "Stops verified against matplotlib 3.11.2 and seaborn 0.13.2 (59/60 identical, 1 misread fixed). Chinese captions in the images were read at low resolution and only paraphrased as short use hints. CC0 and Apache-2.0 labels not verified from license files."
+  },
+  {
+   "id": "src.ftosol.2127453582240915671",
+   "author": "@ftosol",
+   "url": "https://x.com/ftosol/status/2127453582240915671",
+   "posted": "2026-11-30",
+   "type": "image-carousel (6 images)",
+   "accessed": true,
+   "summary": "6 fonts behind crypto brands: Big Shoulders (Pump.fun), Aeonik (Fomo), Teodor + ABC Diatype (Hyperliquid), Phantom custom (Phantom), Inter (Polymarket), ABC Diatype (Solana), each with designer, foundry, license, 4-color brand palette and a free stand-in.",
+   "resources": [
+    "font.big-shoulders",
+    "font.aeonik",
+    "font.teodor",
+    "font.phantom-sans",
+    "font.diatype",
+    "font.newsreader",
+    "font.hanken-grotesk",
+    "font.figtree",
+    "font.inter",
+    "pair.crypto-display"
+   ],
+   "limits": "Brand-font attributions are the author's claims, not verified; brand palettes read from small labels. 4 of the 6 are paid or proprietary (reference-only)."
   }
  ],
  "inaccessible": [
@@ -312,6 +413,11 @@
    "url": "https://x.com/0xKaveh/status/2127621414236692902?a=hZmRv6QUAJokC2O_2Fk&s=19",
    "same_as": "src.0xkaveh.2127621414236692902",
    "note": "Submitted again on 2026-12-01 with a different tracking query; same status id - skipped, nothing re-added."
+  },
+  {
+   "url": "https://x.com/RealMarvelX/status/2127765950774550834",
+   "same_as": "src.viktoroddy.2127568531659330044",
+   "note": "Same 7 sites in the same order as @viktoroddy's post (MotionSites, 60fps, MotionSites Studio, Retouche, Curated Design, Fontshare, Spline); skipped on 2026-12-02, nothing re-added."
   }
  ]
 }

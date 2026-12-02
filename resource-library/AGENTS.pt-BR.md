@@ -31,6 +31,8 @@ Ou abra `catalog/index.html` (estático) e use o seletor **EN | PT**.
 | "use a combinação tipográfica Z" | `pair.*` → `dependencies` são ids de fontes → trechos `install`. |
 | "landing page profissional" | `system.clean-product` (+ `examples/landing.html`). |
 | "um fundo com gradiente / halftone" | `gradient.abu.*`, `fx.mesh-gradient`, `fx.halftone` (originais; as 20 imagens halftone de terceiros NÃO estão na biblioteca). |
+| "gradiente vivo em celular fraco" | `shader.fluid-gradient`: use `quality` 0,3-0,5 e `fps` 24-30; pausa fora da tela, desenha 1 quadro com movimento reduzido e cai para CSS sem WebGL. Sem WebGL, prefira `fx.mesh-gradient` com `data-static`. |
+| "gradientes para visualização de dados/acessíveis" | `palette.scientific-colormaps` (`--cm-*`): mapas seguros para daltonismo; evite o Turbo (arco-íris) quando a acessibilidade importar. |
 | "só animações para dispositivos fracos" | `--cost light` e `mobile_ok: true`; evite `moderate`/`heavy`. Prefira as alternativas originais (`alternative_to`): `anim.bottom-sheet` no lugar de `lib.vaul`, `anim.scroll-snap-carousel` no lugar de `lib.swiper`. |
 | "preciso de tabela/formulário/editor/carrossel…" | `lookup --type library --q <termo>`. Entradas `lib.*` de terceiros: instale no projeto de destino; confira licença e `alternative_to`. |
 | "audite minha UI contra o visual genérico de IA" | `tool.unslop-anything` (MIT). Detector somente leitura: `npx unslop-anything detect <caminho> --platform web`. |
@@ -52,7 +54,10 @@ Ou abra `catalog/index.html` (estático) e use o seletor **EN | PT**.
 Siga `documentation/ADDING-SOURCES.pt-BR.md`: investigar → extrair → verificar → implementar (código original se a licença não for permissiva) → arquivos de dados → `node tools/build.mjs` → `node tools/test.mjs` → atualizar `sources/publications.json`. **Evite duplicatas** (`lookup --q <nome>`; compare URL da publicação, repositório e valores hex; confira se uma rampa já existe, p. ex. igual ao Tailwind). Não apague entradas; marque `status: "deprecated"` + `notes`.
 **Toda entrada nova precisa de tradução PT** (`i18n/pt.json` para texto manual; os testes falham se faltar).
 
+## 5.1 Skills de agentes de terceiros
+Entradas `ai-skill.*` de terceiros são instruções que rodam com as permissões do agente: leia o SKILL.md e os scripts antes de instalar, nunca instale sem autorização do usuário e avise sobre a nota JURÍDICA do `ai-skill.website-cloner` (clonar sites de outras pessoas).
+
 ## 6. Convenções
 - `registry.json`, `design-tokens/{tokens.css,tokens.json,tokens.dtcg.json,palettes.generated.json,fonts.css,tailwind.preset.cjs,dist/}` e `catalog/data.js` são **gerados**: edite as fontes e rode o build.
-- IDs: `palette.*`, `color.<paleta>.<rampa>`, `gradient.*`, `font.*`, `pair.*`, `anim.*`, `fx.*`, `ui.*`, `system.*`, `tool.*`, `ai-skill.*`, `lib.*`, `kit.*`, `site.*`, `model.*`, `asset.*`.
+- IDs: `palette.*`, `color.<paleta>.<rampa>`, `gradient.*`, `font.*`, `pair.*`, `anim.*`, `fx.*`, `shader.*`, `ui.*`, `system.*`, `tool.*`, `ai-skill.*`, `lib.*`, `kit.*`, `site.*`, `model.*`, `asset.*`.
 - Sem dependências de runtime. Node ≥ 18.

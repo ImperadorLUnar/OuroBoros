@@ -73,7 +73,14 @@
    "free": true,
    "source_url": "https://fonts.google.com/specimen/Geist",
    "provider": "google-fonts",
-   "role": "product UI, dashboards"
+   "role": "product UI, dashboards",
+   "also_used_by": [
+    {
+     "brand": "Pump.fun",
+     "domain": "pump.fun",
+     "note": "body text in Geist on the Pump.fun card (author claim)"
+    }
+   ]
   },
   {
    "id": "font.satoshi",
@@ -146,7 +153,20 @@
    "free": true,
    "source_url": "https://fonts.google.com/specimen/Inter",
    "provider": "google-fonts",
-   "role": "body text and UI, universal fallback"
+   "role": "body text and UI, universal fallback",
+   "also_used_by": [
+    {
+     "brand": "Polymarket",
+     "domain": "polymarket.com",
+     "palette": [
+      "2E5CFF",
+      "23272D",
+      "F4F5F7",
+      "FDC503"
+     ],
+     "note": "card says 'Set in Inter, the real thing' (author claim)"
+    }
+   ]
   },
   {
    "id": "font.cursor-gothic",
@@ -497,7 +517,8 @@
    "role": "free stand-in named by the author for Google Sans Flex and ALT Mistral",
    "stand_in_for": [
     "font.google-sans-flex",
-    "font.alt-mistral"
+    "font.alt-mistral",
+    "font.aeonik"
    ]
   },
   {
@@ -663,6 +684,243 @@
    "source_url": "https://fonts.google.com/specimen/Sora",
    "provider": "google-fonts",
    "role": "named in a font+color card (see palette.damini-font-color)"
+  },
+  {
+   "id": "font.big-shoulders",
+   "name": "Big Shoulders (Display)",
+   "family": "Big Shoulders Display",
+   "generic": "sans-serif",
+   "classification": "display condensed",
+   "post": "ftosol",
+   "brand": "Pump.fun",
+   "brand_domain": "pump.fun",
+   "designer": "Patric King",
+   "foundry": "Google Fonts",
+   "styles": "Variable 100-900",
+   "license": "OFL 1.1",
+   "license_class": "open-source",
+   "commercial_use": true,
+   "free": true,
+   "source_url": "https://fonts.google.com/specimen/Big+Shoulders+Display",
+   "provider": "google-fonts",
+   "brand_palette": [
+    "66FF99",
+    "0E0F11",
+    "FF6680",
+    "EBEBEB"
+   ],
+   "role": "condensed display headlines (shown as the real Pump.fun typeface, body in Geist)",
+   "weights": [
+    100,
+    200,
+    300,
+    400,
+    500,
+    600,
+    700,
+    800,
+    900
+   ]
+  },
+  {
+   "id": "font.aeonik",
+   "name": "Aeonik",
+   "family": "Aeonik",
+   "generic": "sans-serif",
+   "classification": "geometric",
+   "post": "ftosol",
+   "brand": "Fomo",
+   "brand_domain": "fomo.family",
+   "designer": "M. Bloom & J. Leadbeater",
+   "foundry": "CoType Foundry",
+   "styles": "On site: 500, 700",
+   "license": "Commercial",
+   "license_class": "proprietary",
+   "commercial_use": false,
+   "free": false,
+   "source_url": null,
+   "provider": null,
+   "brand_palette": [
+    "516AF6",
+    "060510",
+    "12111A",
+    "F7F7F7"
+   ],
+   "role": "brand typeface - paid/commercial",
+   "free_alternative": "font.outfit"
+  },
+  {
+   "id": "font.teodor",
+   "name": "Teodor",
+   "family": "Teodor",
+   "generic": "serif",
+   "classification": "serif",
+   "post": "ftosol",
+   "brand": "Hyperliquid",
+   "brand_domain": "hyperliquid.xyz",
+   "designer": "Martin Vácha",
+   "foundry": "Displaay Type Foundry",
+   "styles": "On site: Light 300",
+   "license": "Commercial",
+   "license_class": "proprietary",
+   "commercial_use": false,
+   "free": false,
+   "source_url": null,
+   "provider": null,
+   "brand_palette": [
+    "97FCE3",
+    "03211C",
+    "0F3933",
+    "F8F9F9"
+   ],
+   "role": "brand serif - paid/commercial (body in ABC Diatype)",
+   "free_alternative": "font.newsreader"
+  },
+  {
+   "id": "font.phantom-sans",
+   "name": "Phantom (custom sans)",
+   "family": "Phantom",
+   "generic": "sans-serif",
+   "classification": "custom",
+   "post": "ftosol",
+   "brand": "Phantom",
+   "brand_domain": "phantom.com",
+   "designer": "F37 Foundry",
+   "foundry": "Custom cut of F37 Zagma",
+   "styles": "On site: 300, 400",
+   "license": "Proprietary",
+   "license_class": "proprietary",
+   "commercial_use": false,
+   "free": false,
+   "source_url": null,
+   "provider": null,
+   "brand_palette": [
+    "A89FF2",
+    "3C315B",
+    "E2DFFE",
+    "FFFDF8"
+   ],
+   "role": "brand typeface - custom, not downloadable",
+   "free_alternative": "font.figtree"
+  },
+  {
+   "id": "font.diatype",
+   "name": "ABC Diatype",
+   "family": "ABC Diatype",
+   "generic": "sans-serif",
+   "classification": "grotesk",
+   "post": "ftosol",
+   "brand": "Solana",
+   "brand_domain": "solana.com",
+   "designer": "J. Breyer & F. Harb",
+   "foundry": "Dinamo",
+   "styles": "On site: 300, 400, 500",
+   "license": "Commercial",
+   "license_class": "proprietary",
+   "commercial_use": false,
+   "free": false,
+   "source_url": null,
+   "provider": null,
+   "brand_palette": [
+    "9945FF",
+    "14F195",
+    "0D0C11",
+    "FFFFFF"
+   ],
+   "role": "brand grotesk - paid/commercial",
+   "free_alternative": "font.hanken-grotesk"
+  },
+  {
+   "id": "font.newsreader",
+   "name": "Newsreader",
+   "family": "Newsreader",
+   "generic": "serif",
+   "classification": "serif",
+   "post": "ftosol",
+   "designer": "Production Type",
+   "foundry": "Google Fonts",
+   "styles": "Variable 200-800 + italic",
+   "license": "OFL 1.1",
+   "license_class": "open-source",
+   "commercial_use": true,
+   "free": true,
+   "source_url": "https://fonts.google.com/specimen/Newsreader",
+   "provider": "google-fonts",
+   "role": "free stand-in named by the author for Teodor",
+   "weights": [
+    200,
+    300,
+    400,
+    500,
+    600,
+    700,
+    800
+   ],
+   "stand_in_for": [
+    "font.teodor"
+   ]
+  },
+  {
+   "id": "font.hanken-grotesk",
+   "name": "Hanken Grotesk",
+   "family": "Hanken Grotesk",
+   "generic": "sans-serif",
+   "classification": "grotesk",
+   "post": "ftosol",
+   "designer": "Hanken Design Co.",
+   "foundry": "Google Fonts",
+   "styles": "Variable 100-900",
+   "license": "OFL 1.1",
+   "license_class": "open-source",
+   "commercial_use": true,
+   "free": true,
+   "source_url": "https://fonts.google.com/specimen/Hanken+Grotesk",
+   "provider": "google-fonts",
+   "role": "free stand-in named by the author for ABC Diatype (and for Teodor's body face)",
+   "weights": [
+    100,
+    200,
+    300,
+    400,
+    500,
+    600,
+    700,
+    800,
+    900
+   ],
+   "stand_in_for": [
+    "font.diatype"
+   ]
+  },
+  {
+   "id": "font.figtree",
+   "name": "Figtree",
+   "family": "Figtree",
+   "generic": "sans-serif",
+   "classification": "geometric",
+   "post": "ftosol",
+   "designer": "Erik Kennedy",
+   "foundry": "Google Fonts",
+   "styles": "Variable 300-900",
+   "license": "OFL 1.1",
+   "license_class": "open-source",
+   "commercial_use": true,
+   "free": true,
+   "source_url": "https://fonts.google.com/specimen/Figtree",
+   "provider": "google-fonts",
+   "role": "free stand-in named by the author for the Phantom wallet typeface",
+   "weights": [
+    300,
+    400,
+    500,
+    600,
+    700,
+    800,
+    900
+   ],
+   "stand_in_for": [
+    "font.phantom-sans"
+   ]
   }
  ],
  "pairings": [
@@ -713,6 +971,14 @@
    "body": "font.inter",
    "mono": "font.jetbrains-mono",
    "use": "Editorial AI-research feel using only OFL fonts."
+  },
+  {
+   "id": "pair.crypto-display",
+   "name": "Bold condensed + Geist",
+   "display": "font.big-shoulders",
+   "body": "font.geist",
+   "mono": "font.jetbrains-mono",
+   "use": "Loud, meme-era landing pages and consumer finance; condensed headline in Big Shoulders, Geist for body (as seen on the Pump.fun card)."
   }
  ]
 }

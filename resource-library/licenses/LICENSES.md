@@ -42,4 +42,15 @@ MIT (see `../LICENSE`): `animations/*`, `ui-components/*`, `catalog/*`, `tools/*
 | React Bits | MIT + Commons Clause | free to use in products; you may not sell the software itself |
 | Aceternity UI, 21st.dev, HorizonX, animations.dev, Codrops | proprietary / per-item / paid | check per item |
 
+### Added in run 4 (2026-12-02) - all referenced, none vendored
+| Resource group | License / terms | Notes |
+|---|---|---|
+| Scientific colormaps (Magma, Inferno, Plasma, Viridis, Cividis, Turbo, Rocket, Flare, Crest, Mako) | labels printed in the post: CC0 (matplotlib/PNNL), BSD-3 (seaborn), Apache-2.0 (Google Turbo) | seaborn's BSD-3 was confirmed in its LICENSE; CC0 and Apache-2.0 labels were NOT verified from license files in this run; only 6 sample stops per map are stored |
+| Metal gradients (@aecyydesign), MONABLIZUIUX ramps | none stated | colors are facts; 10 MONABLIZUIUX bases equal Tailwind CSS default shades (Tailwind is MIT) |
+| Crypto-brand fonts: Aeonik, Teodor, ABC Diatype, Phantom | commercial / proprietary | `reference-only`, free stand-ins provided (Outfit, Newsreader, Hanken Grotesk, Figtree - OFL) |
+| Big Shoulders (Display) | OFL 1.1 | free, Google Fonts |
+| 10 agent skills from @BenjaminUIX (UI UX Pro Max, taste-skill, Archify, diagram-design, Hallmark, AI Website Cloner Template, Frontend Slides, Krehel's skills, scroll-world, Stitch Skills) | 8 MIT, 2 Apache-2.0 (Archify, Stitch Skills) | skills run with your agent's permissions - review SKILL.md first; the website cloner can infringe others' copyright; Stitch Skills needs the Stitch MCP server |
+| Scrolltide, Scroll Shaders | proprietary, paid (lifetime $299 and $239 offers seen 2026-12-02) | do not assume reuse rights beyond the plan |
+| Refero Styles, CTA Gallery, Footer Design | inspiration galleries; access model not stated | content belongs to its authors |
+
 Rule of thumb for agents: if `license.commercial_use` is not `true`, ask the user before using a resource in a commercial project.

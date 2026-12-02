@@ -1,0 +1,5 @@
+/* Original - WebGL fluid gradient background. The canvas fills its container; the container background is the fallback
+   when WebGL is unavailable. Pair with the JS controller (pause offscreen/hidden, low-power quality, reduced motion). */
+.m-shader{position:relative;overflow:hidden;isolation:isolate;background:var(--m-fallback,linear-gradient(135deg,#ffc6a8,#8333ea))}
+.m-shader>canvas{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:-1}
+.m-shader[data-fallback]>canvas{display:none}

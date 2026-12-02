@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Static test-suite for the library (no deps). Exit code 1 on any failure.
 import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url'; import crypto from 'node:crypto'; import { execFileSync } from 'node:child_process';
-import { hexToOklch, contrast, luminance } from './color.mjs';
+import { hexToOklch, hexToRgb, contrast, luminance } from './color.mjs';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const rj = p => JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8'));
 let pass = 0, fail = 0; const failures = [];
@@ -127,6 +127,38 @@ for (const id of ['model.hunyuan3d-2', 'lib.remotion', 'model.flux', 'lib.gsap',
   ok(Object.keys(ptm).length === reg.resources.length, 'data-pt.js must cover every entry');
   for (const r of reg.resources) { const c = core.list.find(x => x.id === r.id), d = det.registry.resources.find(x => x.id === r.id); ok(c && d, `${r.id}: missing in catalog chunks`); if (!c || !d) continue; ok(c.name === r.name && c.description === r.description && c.status === r.status, `${r.id}: list chunk out of date`); ok(d.install === r.install && JSON.stringify(d.files) === JSON.stringify(r.files), `${r.id}: detail chunk out of date`); ok(!('i18n' in d) && !('install' in c), `${r.id}: chunks must keep PT out of detail and install out of list`); }
   ok(fs.statSync(path.join(ROOT, 'catalog/data.js')).size < 200000, 'catalog/data.js (first-paint payload) must stay under 200 KB');
+}
+
+// 12. run-4 data: scientific colormaps, metal gradients, MONABLIZUIUX ramps, crypto fonts, agent skills, shader
+{
+  const cm = rj('colors/scientific-colormaps.json'), mg = rj('colors/metal-gradients.json'), mo = rj('colors/monablizuiux-palettes.json');
+  ok(cm.gradients.length === 10 && mg.gradients.length === 10 && mo.ramps.length === 13, 'expected 10 colormaps, 10 metal gradients, 13 MONABLIZUIUX ramps');
+  for (const g of cm.gradients) {
+    ok(g.stops.length === 6 && g.stops.every(h => HEX.test(h)), `colormap ${g.token}: 6 valid stops`);
+    ok(['CC0', 'BSD-3', 'Apache-2.0'].includes(g.license_printed), `colormap ${g.token}: unexpected license label`);
+    ok(approx(hexToOklch(g.stops[0]).L * 100, g.oklch_L_start, 2.5), `colormap ${g.token}: first stop L ${(hexToOklch(g.stops[0]).L * 100).toFixed(1)} vs printed ${g.oklch_L_start}`);
+    ok(approx(hexToOklch(g.stops[5]).L * 100, g.oklch_L_end, 2.5), `colormap ${g.token}: last stop L ${(hexToOklch(g.stops[5]).L * 100).toFixed(1)} vs printed ${g.oklch_L_end}`);
+    if (g.token !== 'turbo') { const L = g.stops.map(h => hexToOklch(h).L); ok(L.every((v, i) => i === 0 || v < L[i - 1]), `colormap ${g.token}: lightness must decrease light->dark`); }
+  }
+  for (const g of mg.gradients) {
+    ok(g.stops.length === 4 && g.positions.join() === '0,33,67,100', `metal ${g.token}: 4 stops at 0/33/67/100`);
+    g.stops.forEach((h, i) => { const [r, gg, b] = hexToRgb(h); ok(r === g.rgb_printed[i][0] && gg === g.rgb_printed[i][1] && b === g.rgb_printed[i][2], `metal ${g.token} stop ${i}: HEX ${h} != printed RGB ${g.rgb_printed[i]}`); });
+    const L = g.stops.map(h => hexToOklch(h).L); ok(L.every((v, i) => i === 0 || v < L[i - 1]), `metal ${g.token}: lightness must decrease top->bottom`);
+  }
+  const TWB = { 'amber-500': 'F59E0B', 'teal-600': '0D9488', 'cyan-500': '06B6D4', 'sky-500': '0EA5E9', 'blue-600': '2563EB', 'indigo-600': '4F46E5', 'violet-600': '7C3AED', 'pink-500': 'EC4899', 'rose-500': 'F43F5E', 'red-600': 'DC2626' };  // checked against tailwindcss 3.4.19
+  for (const r of mo.ramps) {
+    ok(r.hex.length === 10 && r.hex.every(h => HEX.test(h)), `mona ${r.token}: 10 valid hex`);
+    ok(r.hex[5] === r.base_printed && r.base_printed === r.hex[mo.steps.indexOf(r.base)], `mona ${r.token}: base 500 mismatch`);
+    const L = r.hex.map(h => hexToOklch(h).L); ok(L.every((v, i) => i === 0 || v < L[i - 1]), `mona ${r.token}: lightness not decreasing (transcription error?)`);
+    if (r.base_equals_tailwind) ok(TWB[r.base_equals_tailwind] === r.base_printed, `mona ${r.token}: claims Tailwind ${r.base_equals_tailwind} but hex differs`);
+  }
+  const byId = new Map(reg.resources.map(r => [r.id, r]));
+  for (const id of ['font.aeonik', 'font.teodor', 'font.phantom-sans', 'font.diatype']) ok(byId.get(id)?.status === 'reference-only' && byId.get(id).free_alternative, `${id}: paid/proprietary font must be reference-only with a free alternative`);
+  for (const id of ['font.big-shoulders', 'font.newsreader', 'font.hanken-grotesk', 'font.figtree']) ok(byId.get(id)?.status === 'ready' && byId.get(id).license.spdx === 'OFL 1.1', `${id}: free OFL font expected`);
+  for (const r of reg.resources.filter(x => x.type === 'ai-skill' && x.origin === 'third-party-reference' && x.id !== 'ai-skill.transitions-dev')) { ok(/SECURITY/.test(r.license.notes), `${r.id}: agent skills need the SECURITY note`); ok(r.files.length === 0, `${r.id}: must not be vendored`); }
+  ok(/LEGAL/.test(byId.get('ai-skill.website-cloner').license.notes), 'website-cloner must carry the LEGAL warning');
+  const sh = byId.get('shader.fluid-gradient'); ok(sh && sh.type === 'shader' && fs.readFileSync(path.join(ROOT, 'shaders/fluid-gradient/recipe.js'), 'utf8').includes('prefers-reduced-motion'), 'shader must honour prefers-reduced-motion in JS');
+  ok(fs.readFileSync(path.join(ROOT, 'shaders/fluid-gradient/recipe.js'), 'utf8').includes('visibilitychange') && fs.readFileSync(path.join(ROOT, 'shaders/fluid-gradient/recipe.js'), 'utf8').includes('IntersectionObserver'), 'shader must pause when hidden/offscreen');
 }
 
 console.log(`tests: ${pass} passed, ${fail} failed`); failures.forEach(f => console.log(' ✗', f)); process.exit(fail ? 1 : 0);

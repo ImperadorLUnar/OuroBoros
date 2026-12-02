@@ -2,16 +2,16 @@
 
 A persistent, reusable, agent-readable library of design, UI/UX and web-development resources collected from public posts, plus original implementations and a live visual catalog. It lives **outside your projects** and never touches them.
 
-> Current content: 16 analysed X posts → **164 catalog entries** (5 palettes / 30 color ramps / 10 gradients, 24 fonts, 6 pairings, 14 animation recipes + 2 effects (all original), 2 UI components, 1 design system, plus third-party libraries, UI kits, sites, tools and AI models that are referenced, not copied). See `documentation/REPORT.md`. **Português:** [README.pt-BR.md](README.pt-BR.md).
+> Current content: 22 analysed X posts → **225 catalog entries** (8 palettes / 43 color ramps / 30 gradients, 32 fonts, 7 pairings, 14 animation recipes + 2 effects + 1 WebGL shader (all original), 2 UI components, 1 design system, plus third-party libraries, UI kits, agent skills, sites, tools and AI models that are referenced, not copied). See `documentation/REPORT.md`. **Português:** [README.pt-BR.md](README.pt-BR.md).
 
 ## Language (EN / PT-BR)
-The catalog has an **EN | PT** switch in the header (remembered in the browser; `catalog/index.html?lang=pt` forces Portuguese). The UI and **all 164 descriptions, applications and license notes** are translated. `registry.json` keeps English as the main text and Portuguese in each entry's `i18n.pt`; the source of manual translations is `i18n/pt.json` (tests fail if an entry lacks a translation). CLI: `node tools/lookup.mjs --q tabs --lang pt`. Docs in Portuguese: `README.pt-BR.md`, `AGENTS.pt-BR.md`, `documentation/ADDING-SOURCES.pt-BR.md`.
+The catalog has an **EN | PT** switch in the header (remembered in the browser; `catalog/index.html?lang=pt` forces Portuguese). The UI and **all 225 descriptions, applications and license notes** are translated. `registry.json` keeps English as the main text and Portuguese in each entry's `i18n.pt`; the source of manual translations is `i18n/pt.json` (tests fail if an entry lacks a translation). CLI: `node tools/lookup.mjs --q tabs --lang pt`. Docs in Portuguese: `README.pt-BR.md`, `AGENTS.pt-BR.md`, `documentation/ADDING-SOURCES.pt-BR.md`.
 
 ## Quick start
 ```bash
 node tools/build.mjs          # regenerate registry.json, design tokens, catalog data
-node tools/test.mjs           # 5,600+ static checks
-node tools/browser-test.cjs   # 60+ Chromium checks: catalog, every live demo, EN/PT switch (needs Playwright)
+node tools/test.mjs           # 7,500+ static checks
+node tools/browser-test.cjs   # 75 Chromium checks: catalog, every live demo (incl. the WebGL shader), EN/PT switch (needs Playwright)
 node tools/lookup.mjs --q tabs
 open catalog/index.html       # or serve statically: python3 -m http.server -d . 8080
 ```
@@ -21,8 +21,8 @@ open catalog/index.html       # or serve statically: python3 -m http.server -d .
 |---|---|
 | `registry.json` | **Catalog of everything** (id, type, category, tags, deps, files, license, usage, status…). Generated. |
 | `AGENTS.md` | Instructions for AI agents - read first. |
-| `colors/` | Palette sources: Volkan, Arklink, abu gradients, Yassine gradient ramps, Damini font+color pairs. |
-| `typography/` | `fonts.json` (24 fonts + pairings). |
+| `colors/` | Palette sources: Volkan, Arklink, abu gradients, Yassine ramps, Damini font+color pairs, scientific colormaps, metal gradients, MONABLIZUIUX ramps. |
+| `typography/` | `fonts.json` (32 fonts + pairings). |
 | `design-tokens/` | Generated `tokens.css` (light/dark), `fonts.css`, `tokens.json`, `tokens.dtcg.json` (strict DTCG), `tailwind.preset.cjs`, computed `palettes.generated.json`, `dist/sd/` (Style Dictionary CSS/SCSS/JS); hand-written `semantic.json`. |
 | `effects/` | 2 **original** effects: `halftone` (canvas + CSS), `mesh-gradient`. |
 | `animations/` | 14 **original** motion/interaction recipes (`recipe.css`, `recipe.js`, `demo.html`) + `recipes.json`. |
@@ -36,7 +36,8 @@ open catalog/index.html       # or serve statically: python3 -m http.server -d .
 | `tools/` | `build.mjs`, `test.mjs`, `browser-test.cjs`, `lookup.mjs`, `verify-swatches.py`, `color.mjs`. |
 | `licenses/` | License summary per resource class. |
 | `i18n/` | `pt.json` - Portuguese translations of registry entries. |
-| `shaders/ 3d-models/ icons/ assets/ templates/` | Reserved - no original resources of these kinds yet (third-party ones are only referenced in the registry). |
+| `shaders/` | 1 **original** WebGL shader: `fluid-gradient` (low-power friendly). |
+| `3d-models/ icons/ assets/ templates/` | Reserved - no original resources of these kinds yet (third-party ones are only referenced in the registry). |
 
 ## Use in another project (without copying everything)
 ```html

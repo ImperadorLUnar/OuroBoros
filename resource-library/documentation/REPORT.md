@@ -112,3 +112,47 @@
 
 ## Performance note (run 3)
 Adding 70 entries + Portuguese texts made the single `catalog/data.js` grow to 322 KB and the first Lighthouse pass dropped to **performance 87** (mobile). Fix: the payload is now split - `data.js` (135 KB: list fields, palettes, fonts), `data-detail.js` (212 KB: full entries + demo sources, loaded when the first detail drawer opens) and `data-pt.js` (51 KB, loaded only when Portuguese is active). Final mobile Lighthouse: **EN 97 / PT 96 performance, 100 accessibility, 100 best-practices, 100 SEO** (FCP 2.2-2.3 s on simulated slow 4G, TBT 0 ms, CLS ≤ 0.001). A test keeps `data.js` under 200 KB and verifies the three chunks stay consistent with `registry.json` (5,600+ static checks in total).
+
+
+---
+
+# Run 4 - 2026-12-02 (7 links: 6 new + 1 duplicate)
+
+## Input
+| Post | Content | Result |
+|---|---|---|
+| @BenjaminUIX | 10 Claude design skills (GitHub) | 10 `ai-skill.*` entries (8 MIT, 2 Apache-2.0); not installed |
+| @GaoShanZkk | 5 sites (Refero Styles, Scrolltide, Scroll Shaders, CTA Gallery, Footer Design) | 5 `site.*` entries + original `shader.fluid-gradient` |
+| @MONABLIZUIUX | "24 palettes" thread, 16 images | **13 unique ramps** registered; 1 image is a copy of @UxDamini_'s Sea Glass card and 2 are repeats (flagged, not counted) |
+| @aecyydesign | "metal_gradient_library_2", 10 images | 10 metal gradients (4 stops each) |
+| @double_burger_2 | 10 scientific colormaps | 10 gradients, verified against matplotlib/seaborn |
+| @ftosol | 6 fonts of crypto brands | 8 font entries (4 paid/proprietary reference-only + 4 free OFL) |
+| @RealMarvelX | same 7 sites as @viktoroddy | **duplicate**, skipped |
+
+## Numbers (cumulative)
+- Posts analysed: **22**. Registry: **225 entries** (was 164): +61.
+- Status: 136 ready · 75 needs-setup · 14 reference-only. Cost: 189 light · 16 moderate · 20 heavy.
+- New original code: **`shader.fluid-gradient`** (WebGL, ~3 KB, no dependencies). The `shaders/` folder is no longer empty.
+
+## Verification
+- **Pixel check:** `tools/verify-swatches.py` over all image sets: **420 swatch values, 0 mismatches** (new: metal gradients and MONABLIZUIUX bands).
+- **Colormaps vs. official libraries:** 59 of 60 stops identical to matplotlib 3.11.2 / seaborn 0.13.2; the single difference was a misread of a low-resolution image (Crest 0%: read `A5CD98`, library `A5CD90`), fixed to the library value. 9 of 10 maps are drawn light→dark in the images, i.e. reversed relative to the libraries. OKLCH lightness of the end stops matches the printed values (tolerance 2.5).
+- **Tailwind:** the base color of 10 of the 13 MONABLIZUIUX ramps equals a Tailwind CSS default shade (checked against tailwindcss 3.4.19); Ruby, Coral and Peach are custom; none of the complete ramps equals Tailwind's.
+- **Printed RGB vs HEX** of every metal-gradient stop is asserted by `tools/test.mjs`.
+- Licenses: seaborn BSD-3 confirmed from its LICENSE; **CC0 (matplotlib maps) and Apache-2.0 (Turbo) are only the labels printed in the post** - the CC0 text found in the matplotlib wheel belongs to a JS polyfill, not to the colormaps.
+
+## Claims in the posts that did not hold up
+- @MONABLIZUIUX promises 24 palettes: 13 unique were visible; a card is identical to another author's.
+- @BenjaminUIX "ranked by GitHub stars": not verifiable (GitHub API blocked); @cathrynlavery's diagram-design says "45 editorial styles" in the post but the README now says 54 diagram types.
+- @GaoShanZkk "2000+ styles" (Refero) was not found on the page; Scroll Shaders shows both 117 and 164 shader counts.
+
+## Tests (all passing)
+`tools/test.mjs` **7533 checks** (new: colormap OKLCH ends, metal RGB/HEX, MONABLIZUIUX ramps and Tailwind claims, paid fonts reference-only, SECURITY/LEGAL notes on skills, shader pauses offscreen and honours reduced motion); `tools/browser-test.cjs` **75 checks** (new: shader renders non-black pixels, changes with colors and quality, pauses; new palettes; `shader` filter). Lighthouse (mobile, simulated): **EN 95 / PT 94 performance, 100/100/100** after moving the computed rgb/hsl/oklch values out of the first-paint chunk (`data.js` 159 KB, `data-detail.js` 340 KB, `data-pt.js` 71 KB); performance is a little lower than in run 3 (97/96) because the grid now has 225 cards.
+
+## Not done / limits
+- The 10 skills and 5 sites were catalogued from LICENSE/README/homepage text only; SKILL.md files and scripts were **not read** and nothing was installed.
+- Brand-font attributions (crypto brands) are the author's claims; brand palettes were read from small labels.
+- Crest's low-resolution text and the Chinese captions on the colormap images were read approximately; only the short use hints are paraphrased.
+- Tailwind equality checks were made with tailwindcss 3.4.19 in a scratch folder, not inside the library.
+- The WebGL shader was tested in headless Chromium with software rendering (SwiftShader); real-GPU and mobile-browser behaviour was not tested.
+- The other 11 of MONABLIZUIUX's 24 palettes are in thread replies that the public mirror does not return.
