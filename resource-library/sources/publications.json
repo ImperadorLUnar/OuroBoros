@@ -1,0 +1,589 @@
+{
+ "analyzed_at": "2026-12-01",
+ "method": "Post text, media and metadata read through the public fxtwitter mirror API (api.fxtwitter.com). Images downloaded and read; swatch colors cross-checked against sampled pixels. Linked sites/repos fetched read-only (git clone --depth 1, npm registry metadata). No logins were used. Reply threads were NOT readable through the mirror (only reply counts), so author replies/comments are unverified.",
+ "publications": [
+  {
+   "id": "src.0xkaveh.2127621414236692902",
+   "author": "@0xKaveh",
+   "url": "https://x.com/0xKaveh/status/2127621414236692902",
+   "posted": "2026-12-01",
+   "type": "image-carousel (10 images)",
+   "accessed": true,
+   "summary": "Specimen cards for 10 typefaces said to be used by AI brands (Cursor, OpenAI, Anthropic, Gemini, Grok, Perplexity, Mistral, Midjourney, ElevenLabs, Hugging Face), each with designer, foundry, license, brand palette (4 hex) and a free stand-in font.",
+   "resources": [
+    "font.cursor-gothic",
+    "font.openai-sans",
+    "font.anthropic-serif",
+    "font.google-sans-flex",
+    "font.universal-sans",
+    "font.pplx-sans",
+    "font.alt-mistral",
+    "font.jetbrains-mono",
+    "font.waldenburg",
+    "font.source-sans",
+    "font.inter-tight",
+    "font.outfit",
+    "font.albert-sans",
+    "font.source-serif-4"
+   ],
+   "limits": "Brand-font attributions are the author's claims; not independently verified. 8 of 10 fonts are proprietary/not downloadable - only free stand-ins are usable. No external link in the post."
+  },
+  {
+   "id": "src.rammcodes.2127403800659181964",
+   "author": "@rammcodes",
+   "url": "https://x.com/rammcodes/status/2127403800659181964",
+   "posted": "2026-11-30",
+   "type": "text + 1 image (GitHub README screenshot)",
+   "accessed": true,
+   "summary": "Announces 'Unslop Anything', an agent skill (by erkamyaman, creator of Rust Anything) that detects and fixes generic AI-looking UI/UX; 33 detector rules; works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Copilot.",
+   "resources": [
+    "tool.unslop-anything",
+    "tool.rust-anything"
+   ],
+   "limits": "Verified against npm registry and the GitHub repo (cloned read-only). Rust Anything was only mentioned, not investigated."
+  },
+  {
+   "id": "src.jakubantalik.2127062528018485509",
+   "author": "@Jakubantalik",
+   "url": "https://x.com/Jakubantalik/status/2127062528018485509",
+   "posted": "2026-11-29",
+   "type": "text + 1 video",
+   "accessed": true,
+   "summary": "Transitions.dev: a single source of truth for UI motion for coding agents; 48+ UI transitions, usable as skill or library with Claude Code, Codex or Cursor.",
+   "resources": [
+    "tool.transitions-dev",
+    "ai-skill.transitions-dev"
+   ],
+   "limits": "Video not decoded (no frame extraction performed); site + public GitHub repo + license + pricing page read instead. Pro recipes are paid and were not accessed."
+  },
+  {
+   "id": "src.athrix_codes.2127262050686841286",
+   "author": "@athrix_codes",
+   "url": "https://x.com/athrix_codes/status/2127262050686841286",
+   "posted": "2026-11-30",
+   "type": "image-carousel (6 images)",
+   "accessed": true,
+   "summary": "Six font specimen cards: Instrument Serif, General Sans, Geist, Satoshi, Cal Sans, Inter - with designer, style count and license printed.",
+   "resources": [
+    "font.instrument-serif",
+    "font.general-sans",
+    "font.geist",
+    "font.satoshi",
+    "font.cal-sans",
+    "font.inter",
+    "pair.editorial-clean",
+    "pair.product-ui"
+   ],
+   "limits": "Card backgrounds visually match the Volkan palette bases (paper, stone, graphite, indigo, coral, sage) - likely the same design system (ESTIMATE, not stated by the author)."
+  },
+  {
+   "id": "src.designbyaron.2127125848528417237",
+   "author": "@designbyaron",
+   "url": "https://x.com/designbyaron/status/2127125848528417237",
+   "posted": "2026-11-29",
+   "type": "image-carousel (9 images)",
+   "accessed": true,
+   "summary": "Brand color palette for 'Arklink' with 9 named colors (Paper, Glass, Stone, Sodium, Lichen, Patina, Moss, Graphite, Carbon), each with a full 50-900 ramp, RGB and CMYK.",
+   "resources": [
+    "palette.arklink"
+   ],
+   "limits": "Palette only; the Arklink brand and its identity are the property of its owners."
+  },
+  {
+   "id": "src.volkanakielle.2127090722142892328",
+   "author": "@volkanakielle",
+   "url": "https://x.com/volkanakielle/status/2127090722142892328",
+   "posted": "2026-11-29",
+   "type": "image-carousel (10 images)",
+   "accessed": true,
+   "summary": "'A clean product starts with a clean palette': 10 color ramps (Paper, Stone, Slate, Graphite, Indigo, Sky, Coral, Amber, Sage, Crimson), each with 50-900 steps, HEX/RGB/OKLCH and WCAG contrast badges for the base.",
+   "resources": [
+    "palette.volkan-clean"
+   ],
+   "limits": "No linked file or site; values transcribed from the images."
+  },
+  {
+   "id": "src.e1genqq.2127528652258820434",
+   "author": "@e1genqq",
+   "url": "https://x.com/e1genqq/status/2127528652258820434",
+   "posted": "2026-11-30",
+   "type": "text (21 GitHub repo links) + 1 video",
+   "accessed": true,
+   "summary": "'UI/UX design studio in 100% free 21 repos': Excalidraw, GrapesJS, Style Dictionary, UnoCSS, Mantine, Chakra UI, React Aria, Base UI, daisyUI, React Hook Form, TanStack Table/Virtual, Uppy, Vaul, Swiper, React Spring, Phosphor, Tiptap, React Flow, Testing Library, Lighthouse.",
+   "resources": [
+    "lib.excalidraw",
+    "lib.grapesjs",
+    "lib.style-dictionary",
+    "lib.unocss",
+    "lib.mantine",
+    "lib.chakra-ui",
+    "lib.react-aria",
+    "lib.base-ui",
+    "lib.daisyui",
+    "lib.react-hook-form",
+    "lib.tanstack-table",
+    "lib.tanstack-virtual",
+    "lib.uppy",
+    "lib.vaul",
+    "lib.swiper",
+    "lib.react-spring",
+    "lib.phosphor",
+    "lib.tiptap",
+    "lib.react-flow",
+    "lib.testing-library",
+    "lib.lighthouse"
+   ],
+   "limits": "All 21 repos checked via npm registry + raw LICENSE (GitHub API is blocked by the proxy, so stars/issues were not read). Video not decoded. The post quotes an earlier article by the same author (x.com/i/article/2109996653650354178) - X articles are not readable through the mirror."
+  },
+  {
+   "id": "src.neropursue.2127675648852291600",
+   "author": "@neropursue",
+   "url": "https://x.com/neropursue/status/2127675648852291600",
+   "posted": "2026-12-01",
+   "type": "text (8 site links) + 1 video",
+   "accessed": true,
+   "summary": "'Best UI components & libraries to kill AI slop': BoardUI, Kobra, Arc UI, Evil Charts, transitions.dev (already catalogued), beUI, affectUI, Bencho.",
+   "resources": [
+    "kit.boardui",
+    "kit.kobra",
+    "kit.arc-ui",
+    "kit.evilcharts",
+    "tool.transitions-dev",
+    "kit.beui",
+    "kit.affectui",
+    "kit.bencho"
+   ],
+   "limits": "Home and pricing pages read; component source not vendored. Kobra has no public repo found. Video not decoded."
+  },
+  {
+   "id": "src.viktoroddy.2127568531659330044",
+   "author": "@viktoroddy",
+   "url": "https://x.com/viktoroddy/status/2127568531659330044",
+   "posted": "2026-12-01",
+   "type": "text (7 site links) + 1 video",
+   "accessed": true,
+   "summary": "'7 sites to make websites that don't look like AI': MotionSites, 60fps.design, MotionSites Studio, Retouche, Curated.design, Fontshare, Spline.",
+   "resources": [
+    "site.motionsites",
+    "site.60fps-design",
+    "tool.motionsites-studio",
+    "tool.retouche",
+    "site.curated-design",
+    "site.fontshare",
+    "tool.spline"
+   ],
+   "limits": "Homepage + pricing text only. Paid products' content (prompts, recordings) not accessed. Video not decoded."
+  },
+  {
+   "id": "src.uxdamini.2127621107184496988",
+   "author": "@UxDamini_",
+   "url": "https://x.com/UxDamini_/status/2127621107184496988",
+   "posted": "2026-12-01",
+   "type": "image-carousel (9 images)",
+   "accessed": true,
+   "summary": "'Great fonts + color = best design': 9 of 10 cards pairing a font with a 50-900 color ramp (Geist, Satoshi, Plus Jakarta Sans, Instrument Serif, Inter, Space Grotesk, Outfit, Sora, Manrope).",
+   "resources": [
+    "palette.damini-font-color",
+    "font.manrope",
+    "font.space-grotesk",
+    "font.plus-jakarta-sans",
+    "font.sora"
+   ],
+   "limits": "Card 08 of 10 is missing from the post. Four ramps equal Tailwind defaults and one equals Volkan Indigo (flagged in the entries). Specimen text in the images is rendered in fallback fonts."
+  },
+  {
+   "id": "src.yassinezaanouni.2127744339682214254",
+   "author": "@YassineZaanouni",
+   "url": "https://x.com/YassineZaanouni/status/2127744339682214254",
+   "posted": "2026-12-01",
+   "type": "image-carousel (11 images)",
+   "accessed": true,
+   "summary": "'Gradient palettes': 11 named ramps over mesh-gradient backgrounds with HEX/RGB/OKLCH.",
+   "resources": [
+    "palette.yassine-gradients",
+    "fx.mesh-gradient"
+   ],
+   "limits": "Mesh backgrounds are not reproduced exactly; fx.mesh-gradient is an original approximation. Card layout matches the Volkan/Damini cards (likely one design system - estimate)."
+  },
+  {
+   "id": "src.abu_uiuxdesign.2127431284242944396",
+   "author": "@abu_uiuxdesign",
+   "url": "https://x.com/abu_uiuxdesign/status/2127431284242944396",
+   "posted": "2026-11-30",
+   "type": "image-carousel (10 images)",
+   "accessed": true,
+   "summary": "'Stop searching for the perfect gradient': 10 vertical gradients with 5 printed HEX stops each.",
+   "resources": [
+    "palette.abu-gradients"
+   ],
+   "limits": "Stop positions are not printed; the library assumes even distribution (estimate)."
+  },
+  {
+   "id": "src.alimdesigner.2127723211940937922",
+   "author": "@alimdesigner_",
+   "url": "https://x.com/alimdesigner_/status/2127723211940937922",
+   "posted": "2026-12-01",
+   "type": "image-carousel (20 images)",
+   "accessed": true,
+   "summary": "20 halftone backgrounds of California for use in projects.",
+   "resources": [
+    "asset.halftone-california",
+    "fx.halftone"
+   ],
+   "limits": "Only image 1 viewed; images not downloaded into the library (no license stated). A reply says some images show the east coast (unverified)."
+  },
+  {
+   "id": "src.maxinspo.2127685286314275245",
+   "author": "@maxinspo",
+   "url": "https://x.com/maxinspo/status/2127685286314275245",
+   "posted": "2026-12-01",
+   "type": "text (14 site links) + 1 video",
+   "accessed": true,
+   "summary": "'14 sites for design engineers': HorizonX, Anime.js Easing Editor, drei, dithercn, Component Gallery, Motion, animations.dev, React Bits, Aceternity UI, Magic UI, Codrops, 21st.dev, cubic-bezier.com, affectUI.",
+   "resources": [
+    "site.horizonx",
+    "lib.animejs",
+    "lib.drei",
+    "kit.dithercn",
+    "site.component-gallery",
+    "lib.motion",
+    "site.animations-dev",
+    "kit.react-bits",
+    "kit.aceternity",
+    "kit.magicui",
+    "site.codrops",
+    "site.21st-dev",
+    "tool.cubic-bezier",
+    "kit.affectui"
+   ],
+   "limits": "Homepage/pricing text and repo LICENSE files read; video not decoded. affectUI was already catalogued (now also cited here)."
+  },
+  {
+   "id": "src.y0urdumble.2127464717589397954",
+   "author": "@Y0urDumble",
+   "url": "https://x.com/Y0urDumble/status/2127464717589397954",
+   "posted": "2026-11-30",
+   "type": "text (17 GitHub repo links) + 1 video",
+   "accessed": true,
+   "summary": "'17 free GitHub repos' for video/motion/3D/AI: GSAP, Motion, Remotion, Lottie, Three.js, Blender MCP, Hunyuan3D-2, TRELLIS, ComfyUI, FLUX, Wan 2.1, FramePack, SAM 2, Whisper, FFmpeg, yt-dlp, Upscayl.",
+   "resources": [
+    "lib.gsap",
+    "lib.motion",
+    "lib.remotion",
+    "lib.lottie-web",
+    "lib.three",
+    "tool.blender-mcp",
+    "model.hunyuan3d-2",
+    "model.trellis",
+    "tool.comfyui",
+    "model.flux",
+    "model.wan21",
+    "model.framepack",
+    "model.sam2",
+    "model.whisper",
+    "tool.ffmpeg",
+    "tool.yt-dlp",
+    "tool.upscayl"
+   ],
+   "limits": "The post calls them 'free Claude skills' - they are ordinary repositories (not skills). 'Free' is NOT uniform: GSAP/Remotion have conditions, Hunyuan3D has territory limits, FLUX weights vary, several are GPL/AGPL. Quoted post (x.com/Y0urDumble/status/2115164938884862375) not analysed. Video not decoded."
+  },
+  {
+   "id": "src.monokern.2127451414196531219",
+   "author": "@monokern",
+   "url": "https://x.com/monokern/status/2127451414196531219",
+   "posted": "2026-11-30",
+   "type": "text + 1 video (76 s)",
+   "accessed": true,
+   "summary": "Announces scenario-labs/blender-plugin as an open-source '3D team' for Blender (8 agent roles).",
+   "resources": [
+    "tool.scenario-blender"
+   ],
+   "limits": "Repo/README checked; the 8 role folders and the video were not verified. The service it connects to is paid (Creative Units)."
+  },
+  {
+   "id": "src.benjaminuix.2127296828081357196",
+   "author": "@BenjaminUIX",
+   "url": "https://x.com/BenjaminUIX/status/2127296828081357196",
+   "posted": "2026-11-30",
+   "type": "text (10 GitHub repo links) + 1 video",
+   "accessed": true,
+   "summary": "'Top 10 Claude design skills, ranked by GitHub stars': UI UX Pro Max, taste-skill, Archify, diagram-design, Hallmark, AI Website Cloner Template, Frontend Slides, Jakub Krehel's skills, scroll-world, Stitch Skills.",
+   "resources": [
+    "ai-skill.ui-ux-pro-max",
+    "ai-skill.taste-skill",
+    "ai-skill.archify",
+    "ai-skill.diagram-design",
+    "ai-skill.hallmark",
+    "ai-skill.website-cloner",
+    "ai-skill.frontend-slides",
+    "ai-skill.krehel-skills",
+    "ai-skill.scroll-world",
+    "ai-skill.stitch-skills"
+   ],
+   "limits": "Licenses and README read (8 MIT, 2 Apache-2.0); the 'ranked by stars' claim could not be verified (GitHub API blocked); SKILL.md files and scripts were not read; none installed. Video not decoded."
+  },
+  {
+   "id": "src.gaoshanzkk.2127793230221807797",
+   "author": "@GaoShanZkk",
+   "url": "https://x.com/GaoShanZkk/status/2127793230221807797",
+   "posted": "2026-12-01",
+   "type": "text in Chinese (5 site links) + 1 video",
+   "accessed": true,
+   "summary": "5 design-reference sites: Refero Styles (DESIGN.md library), Scrolltide (cinematic prompts/3D/scroll), Scroll Shaders (117 WebGL shaders), CTA Gallery, Footer Design.",
+   "resources": [
+    "site.refero-styles",
+    "site.scrolltide",
+    "site.scroll-shaders",
+    "site.cta-gallery",
+    "site.footer-design",
+    "shader.fluid-gradient"
+   ],
+   "limits": "Homepage text and pricing pages read; claims such as '2000+ styles' were not found on the pages; paid content not accessed. Original shader written instead of copying any shader. Video not decoded."
+  },
+  {
+   "id": "src.monablizuiux.2127852566788640992",
+   "author": "@MONABLIZUIUX",
+   "url": "https://x.com/MONABLIZUIUX/status/2127852566788640992",
+   "posted": "2026-12-01",
+   "type": "image-carousel (16 images) in a thread",
+   "accessed": true,
+   "summary": "'24 color palettes that will make your designs look expensive': ramps 50-900 with the font Outfit; thread (only the first post was readable).",
+   "resources": [
+    "palette.monablizuiux"
+   ],
+   "limits": "Only 13 unique ramps among the 16 images; one image equals a card of @UxDamini_ (Sea Glass) and 2 are repeats; the other 11 palettes of the 24 are in thread replies that the mirror does not return. Base colors of 10 ramps equal Tailwind defaults."
+  },
+  {
+   "id": "src.aecyydesign.2127751578828370121",
+   "author": "@aecyydesign",
+   "url": "https://x.com/aecyydesign/status/2127751578828370121",
+   "posted": "2026-12-01",
+   "type": "image-carousel (10 images)",
+   "accessed": true,
+   "summary": "'metal_gradient_library_2': 10 metal gradients (Stainless, Zirconium, Bismuth, Antimony, Mercury, Rhodium, Cobalt, Vanadium, Cupronickel, Corten Steel) with HEX/RGB/CMYK at 0/33/67/100%.",
+   "resources": [
+    "palette.metal-gradients"
+   ],
+   "limits": "The title says 'library 2': volume 1 was not part of the post. No license stated."
+  },
+  {
+   "id": "src.double_burger_2.2127600726876864908",
+   "author": "@double_burger_2",
+   "url": "https://x.com/double_burger_2/status/2127600726876864908",
+   "posted": "2026-12-01",
+   "type": "text in Chinese + image-carousel (10 images)",
+   "accessed": true,
+   "summary": "10 'authoritative open-source gradients from science and engineering' (matplotlib, seaborn, Google Turbo): 6 official sample stops, CSS gradient, OKLCH lightness curve and use hints; the text says naive AI gradients get a muddy grey-brown midpoint.",
+   "resources": [
+    "palette.scientific-colormaps"
+   ],
+   "limits": "Stops verified against matplotlib 3.11.2 and seaborn 0.13.2 (59/60 identical, 1 misread fixed). Chinese captions in the images were read at low resolution and only paraphrased as short use hints. CC0 and Apache-2.0 labels not verified from license files."
+  },
+  {
+   "id": "src.ftosol.2127453582240915671",
+   "author": "@ftosol",
+   "url": "https://x.com/ftosol/status/2127453582240915671",
+   "posted": "2026-11-30",
+   "type": "image-carousel (6 images)",
+   "accessed": true,
+   "summary": "6 fonts behind crypto brands: Big Shoulders (Pump.fun), Aeonik (Fomo), Teodor + ABC Diatype (Hyperliquid), Phantom custom (Phantom), Inter (Polymarket), ABC Diatype (Solana), each with designer, foundry, license, 4-color brand palette and a free stand-in.",
+   "resources": [
+    "font.big-shoulders",
+    "font.aeonik",
+    "font.teodor",
+    "font.phantom-sans",
+    "font.diatype",
+    "font.newsreader",
+    "font.hanken-grotesk",
+    "font.figtree",
+    "font.inter",
+    "pair.crypto-display"
+   ],
+   "limits": "Brand-font attributions are the author's claims, not verified; brand palettes read from small labels. 4 of the 6 are paid or proprietary (reference-only)."
+  },
+  {
+   "id": "src.0xpromptz.2127757184247230522",
+   "author": "@0xPromptz",
+   "url": "https://x.com/0xPromptz/status/2127757184247230522",
+   "posted": "2026-12-01",
+   "type": "text (17 GitHub repo links) + 1 video",
+   "accessed": true,
+   "summary": "'17 GitHub repos' for animation and video with Claude: Sakuga VFX, line-art-animation, huashu-motion, cinetic, onetake, Lemo-Opuscar, mg-styles-15, Lottie, Manim, Motion Canvas, GSAP, Motion, anime.js, HyperFrames, Remotion, Remotion Skills, FFmpeg.",
+   "resources": [
+    "kit.sakuga-vfx",
+    "lib.line-art-animation",
+    "ai-skill.huashu-motion",
+    "ai-skill.cinetic",
+    "ai-skill.onetake",
+    "ai-skill.lemo-opuscar",
+    "prompt-pack.mg-styles-15",
+    "lib.lottie-web",
+    "lib.manim",
+    "lib.motion-canvas",
+    "lib.gsap",
+    "lib.motion",
+    "lib.animejs",
+    "tool.hyperframes",
+    "lib.remotion",
+    "ai-skill.remotion-skills",
+    "tool.ffmpeg",
+    "anim.squash-press"
+   ],
+   "limits": "6 of the 17 were already in the library (Lottie, GSAP, Motion, anime.js, Remotion, FFmpeg) and only got an 'also cited in' note. Only LICENSE and README were read; nothing installed. onetake is NONCOMMERCIAL (PolyForm) and Lemo-Opuscar has per-path licenses. The quoted post about 'Fable 5.2 films' was not analysed. Video not decoded."
+  },
+  {
+   "id": "src.rachidsettas.2127787304614084966",
+   "author": "@RachidSettas",
+   "url": "https://x.com/RachidSettas/status/2127787304614084966",
+   "posted": "2026-12-01",
+   "type": "text in Chinese (1 skill) ",
+   "accessed": true,
+   "summary": "Recommends installing only one skill: Find Skills by Vercel, which finds and installs other skills; claims 4.6M installs, #1 on the skills.sh ranking and 41K+ GitHub stars; install command 'npx skills add https://github.com/vercel-labs/skills --skill find-skills -g'.",
+   "resources": [
+    "ai-skill.find-skills",
+    "tool.skills-cli",
+    "site.skills-sh"
+   ],
+   "limits": "Install and star numbers match the skills.sh page read on 2026-12-02 (4.6M, 41.8K), but the page also shows a Snyk 'Warn' audit that the post does not mention. 'You should install only this one' is an opinion; auto-installing skills is a supply-chain risk."
+  },
+  {
+   "id": "src.bilalgursen777.2127767016107102455",
+   "author": "@bilalgursen777",
+   "url": "https://x.com/bilalgursen777/status/2127767016107102455",
+   "posted": "2026-12-01",
+   "type": "text + 1 video",
+   "accessed": true,
+   "summary": "Open-source Liquid Glass in React: fluid glass effect with springs, built on UI SDK; demo site and GitHub repo.",
+   "resources": [
+    "kit.liquid-glass",
+    "fx.glass-surface"
+   ],
+   "limits": "Repo license and README read (MIT, WebGL2, depends on @ui-sdk); the demo site was not exercised; video not decoded."
+  },
+  {
+   "id": "src.mongarde.2128070112502599954",
+   "author": "@mongarde_",
+   "url": "https://x.com/mongarde_/status/2128070112502599954",
+   "posted": "2026-12-02",
+   "type": "text in Portuguese + 1 image",
+   "accessed": true,
+   "summary": "Announces ZapFlow OS, a free, open-source 'WhatsApp CRM 0800' (image title): automatic replies, AI agents with your own key, sales funnel, Pix billing, Google Calendar/Meet, official Meta API or QR code.",
+   "resources": [
+    "app.zapflow-os",
+    "palette.zapflow-os"
+   ],
+   "limits": "The post's own link (first comment) was not readable; the repository given by the user (github.com/matheusmongarde/zapflow) matches the product in the image and was inspected read-only. CORRECTION: an earlier note said this post was about the Garimpo repository - it is a different product by the same author (see src.github.garimpo)."
+  },
+  {
+   "id": "src.github.garimpo",
+   "author": "github.com/matheusmongarde",
+   "url": "https://github.com/matheusmongarde/garimpo",
+   "posted": "2026-11-30",
+   "type": "GitHub repository (given by the user)",
+   "accessed": true,
+   "summary": "Garimpo v0.2.0: open-source prospecting system (Google Maps search, previews, WhatsApp chat, AI, funnel, payments, 8 sales skills).",
+   "resources": [
+    "app.garimpo"
+   ],
+   "limits": "Inspected read-only (README, package.json, Docker, scripts, .env.example, skills); never executed. Legal/ToS risks documented in the entry."
+  },
+  {
+   "id": "src.github.zapflow",
+   "author": "github.com/matheusmongarde",
+   "url": "https://github.com/matheusmongarde/zapflow#instalação-e-execução",
+   "posted": "2026-12-02",
+   "type": "GitHub repository (given by the user)",
+   "accessed": true,
+   "summary": "ZapFlow OS v1.0.0: open-source local-first CRM for WhatsApp (React 19, Express 5, SQLite), with Terms of Use and a DESIGN.md design spec.",
+   "resources": [
+    "app.zapflow-os",
+    "palette.zapflow-os",
+    "font.fraunces",
+    "font.ibm-plex-mono",
+    "pair.linen-notebook"
+   ],
+   "limits": "Read-only inspection; not executed. Claims such as '116 integrations' and 'MCP with 9 tools' come from its README/DESIGN.md and were not counted. The DESIGN.md gives no dark ink colors."
+  },
+  {
+   "id": "src.heydetya.2127799634290741540",
+   "author": "@HeyDetya",
+   "url": "https://x.com/HeyDetya/status/2127799634290741540",
+   "posted": "2026-12-01",
+   "type": "X post (7 tools + video)",
+   "accessed": true,
+   "summary": "'7 tools to make Claude-built UI not look AI-made': Details MCP, Arc UI, Refero Styles (DESIGN.md), Emil Kowalski's skills (/animate), transitions.dev (21 transitions), Evil Charts, animos.",
+   "resources": [
+    "tool.details-mcp",
+    "kit.arc-ui",
+    "site.refero-styles",
+    "ai-skill.emil-skills",
+    "tool.transitions-dev",
+    "kit.evilcharts",
+    "tool.animos"
+   ],
+   "limits": "Text read through a mirror; the 40 s video was not decoded. 4 of 7 tools (Arc UI, Refero Styles, transitions.dev, Evil Charts) were already in the library from earlier posts and only got an 'also cited in' note."
+  },
+  {
+   "id": "src.github.anatomy",
+   "author": "github.com/Nyxera0x",
+   "url": "https://github.com/Nyxera0x/anatomy",
+   "posted": "2026-11-30",
+   "type": "GitHub repository (given by the user)",
+   "accessed": true,
+   "summary": "anatomy: Claude Code skill that turns a movement into a tracked anatomy film and page.",
+   "resources": [
+    "ai-skill.anatomy"
+   ],
+   "limits": "Read-only inspection; not run; hero GIF and generated clips not viewed."
+  },
+  {
+   "id": "src.aicanvas.icons",
+   "author": "aicanvas.me",
+   "url": "https://aicanvas.me/icons",
+   "posted": null,
+   "type": "Website page (given by the user)",
+   "accessed": true,
+   "summary": "820 icons in four styles; Line free with a one-line credit, other styles Premium.",
+   "resources": [
+    "kit.aicanvas-icons"
+   ],
+   "limits": "Licence page for the free style not found; icon files not downloaded."
+  },
+  {
+   "id": "src.genesis.nota-aberta",
+   "author": "reforma.genesisinnovation.io",
+   "url": "https://reforma.genesisinnovation.io/",
+   "posted": null,
+   "type": "Website + GitHub repository (given by the user)",
+   "accessed": true,
+   "summary": "Nota Aberta: free NFS-e/NF-e issuer with CBS/IBS from the Receita engine, API and MCP.",
+   "resources": [
+    "app.nota-aberta"
+   ],
+   "limits": "Not run; fiscal claims (first invoice 2026-11-19, homologation) not verified."
+  }
+ ],
+ "inaccessible": [
+  {
+   "url": "https://x.com/i/article/2109996653650354178",
+   "why": "X Article quoted by @e1genqq; not exposed by the public mirror"
+  }
+ ],
+ "duplicates": [
+  {
+   "url": "https://x.com/0xKaveh/status/2127621414236692902?a=hZmRv6QUAJokC2O_2Fk&s=19",
+   "same_as": "src.0xkaveh.2127621414236692902",
+   "note": "Submitted again on 2026-12-01 with a different tracking query; same status id - skipped, nothing re-added."
+  },
+  {
+   "url": "https://x.com/RealMarvelX/status/2127765950774550834",
+   "same_as": "src.viktoroddy.2127568531659330044",
+   "note": "Same 7 sites in the same order as @viktoroddy's post (MotionSites, 60fps, MotionSites Studio, Retouche, Curated Design, Fontshare, Spline); skipped on 2026-12-02, nothing re-added."
+  },
+  {
+   "url": "https://x.com/GaoShanZkk/status/2127793230221807797?a=zit7lLBFegQ3aplgf0I&s=19",
+   "same_as": "src.gaoshanzkk.2127793230221807797",
+   "note": "Submitted again on 2026-12-02 with a different tracking query; same status id - skipped, nothing re-added."
+  }
+ ]
+}

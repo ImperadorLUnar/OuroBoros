@@ -1,0 +1,12 @@
+/* Original - mesh-style gradient background. Colors via --m-a..--m-d. The optional drift animates ONLY transform (compositor).
+   Add data-static for zero-cost rendering on weak devices. */
+.m-mesh{--m-a:#ff7b6b;--m-b:#ffc6a8;--m-c:#8333ea;--m-d:#fff3e6;position:relative;overflow:hidden;isolation:isolate;background:var(--m-d)}
+.m-mesh::before{content:"";position:absolute;inset:-25%;z-index:-1;background:
+  radial-gradient(40% 45% at 20% 25%,var(--m-a),transparent 70%),
+  radial-gradient(45% 50% at 80% 30%,var(--m-b),transparent 70%),
+  radial-gradient(50% 55% at 55% 85%,var(--m-c),transparent 72%),
+  radial-gradient(60% 60% at 15% 90%,var(--m-b),transparent 70%);
+  animation:m-drift 22s ease-in-out infinite alternate;will-change:transform}
+@keyframes m-drift{to{transform:translate3d(5%,-4%,0) rotate(8deg) scale(1.1)}}
+.m-mesh[data-static]::before{animation:none;will-change:auto}
+@media (prefers-reduced-motion:reduce){.m-mesh::before{animation:none;will-change:auto}}

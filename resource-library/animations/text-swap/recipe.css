@@ -1,0 +1,5 @@
+/* Original - text swap with blur crossfade (View-agnostic, two-phase). */
+.m-swap{display:inline-block;transition:opacity 160ms,filter 160ms,transform 160ms}
+.m-swap[data-phase="out"]{opacity:0;filter:blur(6px);transform:translateY(-4px)}
+.m-swap[data-phase="in"]{opacity:0;filter:blur(6px);transform:translateY(4px);transition:none}
+@media (prefers-reduced-motion:reduce){.m-swap{transition:none;filter:none;transform:none}}

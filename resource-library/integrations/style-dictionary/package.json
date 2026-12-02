@@ -1,0 +1,8 @@
+{
+  "name": "resource-library-style-dictionary",
+  "private": true,
+  "type": "module",
+  "description": "Optional: build library design tokens into CSS/SCSS/JS with Style Dictionary (Apache-2.0).",
+  "scripts": { "build": "node config.mjs" },
+  "devDependencies": { "style-dictionary": "^5.8.0" }
+}

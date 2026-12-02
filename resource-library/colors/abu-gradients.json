@@ -1,0 +1,130 @@
+{
+ "id": "palette.abu-gradients",
+ "name": "10 Gradients with HEX (5 stops each)",
+ "author": "@abu_uiuxdesign",
+ "source_post": "https://x.com/abu_uiuxdesign/status/2127431284242944396",
+ "verification": "transcribed-from-image",
+ "verification_note": "Each image shows a vertical gradient (stops listed top\u2192bottom as drawn) with 5 printed HEX codes. Transcribed, then cross-checked against sampled pixels (top/bottom exact, middle stops nearest-match along the gradient). Stops are distributed evenly (estimate: the images do not print stop positions).",
+ "gradients": [
+  {
+   "token": "ember-glow",
+   "name": "Ember Glow",
+   "direction": "to bottom",
+   "stops": [
+    "1A0505",
+    "5E0F12",
+    "B3261E",
+    "F2622E",
+    "FFC56E"
+   ]
+  },
+  {
+   "token": "coral-dusk",
+   "name": "Coral Dusk",
+   "direction": "to bottom",
+   "stops": [
+    "FFC9A8",
+    "FF9A8B",
+    "FF6A88",
+    "D9437A",
+    "5B1E5C"
+   ]
+  },
+  {
+   "token": "mint-breeze",
+   "name": "Mint Breeze",
+   "direction": "to bottom",
+   "stops": [
+    "EFFFF8",
+    "B8F5DD",
+    "6FE3C1",
+    "22B59A",
+    "0B5D5A"
+   ]
+  },
+  {
+   "token": "ocean-glass",
+   "name": "Ocean Glass",
+   "direction": "to bottom",
+   "stops": [
+    "0A2A6B",
+    "1559C9",
+    "3BA0FF",
+    "8FE0FF",
+    "E6FBFF"
+   ]
+  },
+  {
+   "token": "golden-hour",
+   "name": "Golden Hour",
+   "direction": "to bottom",
+   "stops": [
+    "FFF4D6",
+    "FFD66B",
+    "FFAE34",
+    "F06A1D",
+    "9C2A0E"
+   ]
+  },
+  {
+   "token": "lilac-haze",
+   "name": "Lilac Haze",
+   "direction": "to bottom",
+   "stops": [
+    "F5EEFF",
+    "D9C2FF",
+    "B08CFF",
+    "7A5CE0",
+    "2F2470"
+   ]
+  },
+  {
+   "token": "midnight-bloom",
+   "name": "Midnight Bloom",
+   "direction": "to bottom",
+   "stops": [
+    "120B3D",
+    "3B1E8F",
+    "8E4FD8",
+    "E99AD6",
+    "FFD3C9"
+   ]
+  },
+  {
+   "token": "rose-quartz",
+   "name": "Rose Quartz",
+   "direction": "to bottom",
+   "stops": [
+    "FFF0F3",
+    "FFC2D1",
+    "FF8FAB",
+    "E05780",
+    "6A1B3A"
+   ]
+  },
+  {
+   "token": "forest-mist",
+   "name": "Forest Mist",
+   "direction": "to bottom",
+   "stops": [
+    "EAF4E4",
+    "B5D8A6",
+    "6FAE6A",
+    "2E7D4F",
+    "0E3B2E"
+   ]
+  },
+  {
+   "token": "aurora-night",
+   "name": "Aurora Night",
+   "direction": "to bottom",
+   "stops": [
+    "0B1026",
+    "1B3A6B",
+    "1FA39B",
+    "7EF0A8",
+    "E8FFB5"
+   ]
+  }
+ ]
+}

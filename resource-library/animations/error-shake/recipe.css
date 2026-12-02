@@ -1,0 +1,4 @@
+/* Original - validation shake. Add .m-shake, remove on animationend. */
+.m-shake{animation:m-shake 420ms cubic-bezier(.36,.07,.19,.97) both;border-color:var(--danger,#c23b3b)!important}
+@keyframes m-shake{10%,90%{transform:translateX(-1px)}20%,80%{transform:translateX(3px)}30%,50%,70%{transform:translateX(-6px)}40%,60%{transform:translateX(6px)}}
+@media (prefers-reduced-motion:reduce){.m-shake{animation:none;box-shadow:0 0 0 3px rgb(194 59 59/.35)}}

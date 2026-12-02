@@ -1,0 +1,6 @@
+/* Original implementation - sliding tab indicator. Zero dependencies. */
+.m-tabs{--m-ink:var(--accent,#3a4fd1);--m-dur:260ms;position:relative;display:inline-flex;gap:4px;padding:4px;border-radius:12px;background:var(--surface-2,#ecebe6)}
+.m-tabs button{position:relative;z-index:1;border:0;background:none;padding:8px 16px;border-radius:9px;font:inherit;color:inherit;cursor:pointer;opacity:.7;transition:opacity var(--m-dur)}
+.m-tabs button[aria-selected="true"]{opacity:1}
+.m-tabs__ink{position:absolute;z-index:0;top:4px;bottom:4px;left:0;width:var(--w,0);border-radius:9px;background:var(--surface,#fff);box-shadow:0 1px 2px rgb(0 0 0/.12);transform:translateX(var(--x,0));transition:transform var(--m-dur) cubic-bezier(.34,1.3,.64,1),width var(--m-dur) cubic-bezier(.2,.8,.2,1)}
+@media (prefers-reduced-motion:reduce){.m-tabs__ink,.m-tabs button{transition:none}}

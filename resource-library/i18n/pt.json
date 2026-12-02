@@ -1,0 +1,1133 @@
+{
+ "entries": {
+  "palette.volkan-clean": {
+   "description": "Dez rampas de cores neutras quentes e semânticas (Paper, Stone, Slate, Graphite, Indigo, Sky, Coral, Amber, Sage, Crimson), de 50 a 900 cada.",
+   "applications": [
+    "Paleta base para landing pages, dashboards SaaS e sites de documentação"
+   ],
+   "license_notes": "Os valores hex são fatos exibidos em uma publicação pública; o autor não declarou licença. Tratado como inspiração: baixo risco legal para valores de cor, mas mantenha a atribuição."
+  },
+  "palette.arklink": {
+   "description": "Paleta terrosa e industrial: neutros quentes papel/pedra, cinza-esverdeado vidro, laranja sódio, verdes líquen/pátina/musgo, grafite/carbono.",
+   "applications": [
+    "Marcas de sustentabilidade, hardware, defesa e marcas sérias/terrosas"
+   ],
+   "license_notes": "A identidade da marca Arklink pertence a seus donos; use apenas como inspiração de paleta, não para imitar a marca."
+  },
+  "palette.abu-gradients": {
+   "description": "10 gradientes verticais nomeados com 5 paradas HEX cada (Ember Glow, Coral Dusk, Mint Breeze, Ocean Glass, Golden Hour, Lilac Haze, Midnight Bloom, Rose Quartz, Forest Mist, Aurora Night).",
+   "applications": [
+    "Fundos de hero",
+    "Cards e banners",
+    "Divisores de seção"
+   ],
+   "license_notes": "Nenhuma licença declarada pelo autor. Os valores de cor são fatos exibidos em uma publicação pública; mantenha a atribuição e trate como inspiração."
+  },
+  "palette.yassine-gradients": {
+   "description": "11 rampas multi-matiz (50-900) pensadas para fundos mesh-gradient: Aurora Blend, Mint Breeze, Ocean Depths, Coral Velvet, Serene Mist, Earthy Olive, Sunset Drift, Ivory Taupe, Arctic Bloom, Terracotta Dusk, Forest Glow.",
+   "applications": [
+    "Fundos de hero suaves",
+    "Climas de marca (quente, calmo, frio, orgânico…)"
+   ],
+   "license_notes": "Nenhuma licença declarada pelo autor. Os valores de cor são fatos exibidos em uma publicação pública; mantenha a atribuição e trate como inspiração."
+  },
+  "palette.damini-font-color": {
+   "description": "Nove cards que combinam uma fonte do Google com uma rampa de cor: Electric Violet/Geist, Bubblegum Pink/Satoshi, Soft Peach/Plus Jakarta Sans, Warm Alabaster/Instrument Serif, Cobalt Indigo/Inter, Glacier Sky/Space Grotesk, Sea Glass/Outfit, Blue Hour/Sora, Obsidian Slate/Manrope.",
+   "applications": [
+    "Combinar uma fonte com uma cor de marca correspondente"
+   ],
+   "notes": "Glacier Sky, Sea Glass, Blue Hour e Obsidian Slate são iguais às rampas padrão sky/teal/indigo/slate do Tailwind CSS (passos 50-900, verificado contra o tailwindcss 3.4.19); Cobalt Indigo é igual à Indigo do Volkan (color.volkan.indigo). Prefira essas fontes canônicas para evitar duplicatas. O card 08 de 10 não está na publicação.",
+   "license_notes": "Nenhuma licença declarada pelo autor. Os valores de cor são fatos exibidos em uma publicação pública; mantenha a atribuição e trate como inspiração."
+  },
+  "anim.tabs-sliding": {
+   "description": "Abas segmentadas com indicador em pílula deslocado por mola; amigável a teclado/ARIA.",
+   "applications": [
+    "dashboards",
+    "páginas de configurações",
+    "filtros"
+   ],
+   "license_notes": "Implementação original desta biblioteca (MIT, veja licenses/LICENSES.md)"
+  },
+  "anim.toast": {
+   "description": "Toast com opacidade + deslocamento em mola; role=status para leitores de tela.",
+   "applications": [
+    "salvamento de formulários",
+    "erros"
+   ],
+   "license_notes": "Implementação original desta biblioteca (MIT, veja licenses/LICENSES.md)"
+  },
+  "anim.dropdown-origin": {
+   "description": "Menu que escala a partir do canto do gatilho; fecha ao clicar fora ou com Escape.",
+   "applications": [
+    "navbars",
+    "menus de usuário"
+   ],
+   "license_notes": "Implementação original desta biblioteca (MIT, veja licenses/LICENSES.md)"
+  },
+  "anim.modal-scale": {
+   "description": "<dialog> nativo com entrada via @starting-style e saída allow-discrete; sem animação em JS.",
+   "applications": [
+    "confirmações",
+    "formulários"
+   ],
+   "license_notes": "Implementação original desta biblioteca (MIT, veja licenses/LICENSES.md)"
+  },
+  "anim.toggle-switch": {
+   "description": "Interruptor de checkbox nativo com polegar que \"achata\" ao pressionar.",
+   "applications": [
+    "configurações"
+   ],
+   "license_notes": "Implementação original desta biblioteca (MIT, veja licenses/LICENSES.md)"
+  },
+  "anim.accordion-height": {
+   "description": "Anima até a altura auto usando grid-template-rows 0fr→1fr; sem medir em JS.",
+   "applications": [
+    "FAQ",
+    "filtros"
+   ],
+   "license_notes": "Implementação original desta biblioteca (MIT, veja licenses/LICENSES.md)"
+  },
+  "anim.skeleton-shimmer": {
+   "description": "Placeholder de carregamento com brilho animado só no compositor (transform).",
+   "applications": [
+    "listas",
+    "cards"
+   ],
+   "license_notes": "Implementação original desta biblioteca (MIT, veja licenses/LICENSES.md)"
+  },
+  "anim.error-shake": {
+   "description": "Tremor do campo + aria-invalid, com anel de fallback para movimento reduzido.",
+   "applications": [
+    "formulários"
+   ],
+   "license_notes": "Implementação original desta biblioteca (MIT, veja licenses/LICENSES.md)"
+  },
+  "anim.success-check": {
+   "description": "Círculo + marca de verificação desenhados por stroke-dash, com \"pop\".",
+   "applications": [
+    "checkout",
+    "onboarding"
+   ],
+   "license_notes": "Implementação original desta biblioteca (MIT, veja licenses/LICENSES.md)"
+  },
+  "anim.number-roll": {
+   "description": "Entrada escalonada dígito a dígito com desfoque; numerais tabulares.",
+   "applications": [
+    "dashboards",
+    "preços"
+   ],
+   "license_notes": "Implementação original desta biblioteca (MIT, veja licenses/LICENSES.md)"
+  },
+  "anim.text-swap": {
+   "description": "Troca de texto com crossfade e desfoque em duas fases para rótulos/títulos.",
+   "applications": [
+    "botões",
+    "rotadores de hero"
+   ],
+   "license_notes": "Implementação original desta biblioteca (MIT, veja licenses/LICENSES.md)"
+  },
+  "anim.card-tilt": {
+   "description": "Inclinação em perspectiva guiada pelo ponteiro; desativada em toque e movimento reduzido.",
+   "applications": [
+    "cards de recursos",
+    "blocos de produto"
+   ],
+   "license_notes": "Implementação original desta biblioteca (MIT, veja licenses/LICENSES.md)"
+  },
+  "anim.bottom-sheet": {
+   "description": "Bottom sheet em <dialog> nativo com entrada em mola e fechamento arrastando para baixo; ~1 KB de JS, sem dependências.",
+   "applications": [
+    "menus mobile",
+    "painéis de compartilhar/filtrar"
+   ],
+   "license_notes": "Implementação original desta biblioteca (MIT, veja licenses/LICENSES.md)"
+  },
+  "anim.scroll-snap-carousel": {
+   "description": "Carrossel de toque com scroll-snap nativo do CSS; o JS só sincroniza os pontos de paginação e as setas do teclado.",
+   "applications": [
+    "galerias",
+    "destaques de recursos",
+    "depoimentos"
+   ],
+   "license_notes": "Implementação original desta biblioteca (MIT, veja licenses/LICENSES.md)"
+  },
+  "fx.halftone": {
+   "description": "Converte qualquer imagem ou gradiente em pontos de halftone com tamanho modulado em um canvas (render estático), mais uma tela de pontos em CSS puro que esmaece. Código original que cobre o visual de fundos halftone.",
+   "applications": [
+    "Fundos de hero",
+    "Seções estilo pôster",
+    "Transformar suas próprias fotos em arte halftone"
+   ],
+   "license_notes": "Implementação original desta biblioteca (MIT, veja licenses/LICENSES.md)"
+  },
+  "fx.mesh-gradient": {
+   "description": "Gradientes radiais em camadas com 4 variáveis de cor e uma deriva lenta opcional (só transform); modo estático e fallback para movimento reduzido.",
+   "applications": [
+    "Fundos de hero",
+    "Cards",
+    "Telas de login"
+   ],
+   "license_notes": "Implementação original desta biblioteca (MIT, veja licenses/LICENSES.md)"
+  },
+  "ui.color-ramp-card": {
+   "description": "Rampa de cor interativa de 10 passos; clique em um passo para copiar o HEX. Botões acessíveis com rótulos.",
+   "applications": [
+    "documentação de design system",
+    "seletores de paleta"
+   ],
+   "license_notes": "Implementação original desta biblioteca (MIT, veja licenses/LICENSES.md)"
+  },
+  "ui.font-specimen-card": {
+   "description": "Espécime de tipografia (Aa, glifos, título, corpo, escala de tamanhos) renderizado apenas com textContent.",
+   "applications": [
+    "testadores de fonte",
+    "guias de marca"
+   ],
+   "license_notes": "Implementação original desta biblioteca (MIT, veja licenses/LICENSES.md)"
+  },
+  "system.clean-product": {
+   "description": "Sistema de tokens criado pela biblioteca: paleta Volkan como papéis semânticos claro/escuro + Instrument Serif/Inter/JetBrains Mono + escalas de raio, espaçamento, movimento e sombra. Pares de papéis verificados em WCAG.",
+   "applications": [
+    "Landing page profissional",
+    "Dashboard SaaS",
+    "Base para redesign"
+   ]
+  },
+  "tool.transitions-dev": {
+   "description": "Coleção interativa de 48+ transições de UI reutilizáveis (CSS, React, TypeScript) com CLI npm, skill de agente, MCP e agentes pagos. A camada gratuita cobre um subconjunto das transições e a skill gratuita; os planos Pro/Business liberam o resto.",
+   "applications": [
+    "Polir microinterações (abas, toast, modal, dropdown)",
+    "Dar a agentes uma referência de movimento ao redesenhar"
+   ],
+   "notes": "Receitas equivalentes originais escritas para esta biblioteca ficam em animations/ (anim.*) e NÃO são cópias. O npm 'transitions-dev' mais recente é 0.3.0 enquanto o cli/ do repositório é 0.5.0 (conferido em 2026-12-01): a revisão do código do CLI vale para a versão do repositório; prefira clonar o CLI do repositório ou fixe a versão após comparar.",
+   "license_notes": "Transições gratuitas: uso pessoal/comercial ilimitado. Você NÃO pode reempacotar nem publicar a coleção (ou parte substancial) como biblioteca/pacote de motion. Os planos Pro/Business são pagos (US$ 12/mês ou US$ 149 vitalício para o Pro, conforme a página de preços em 2026-12-01). Uso do Pro por empresa exige o Business. NÃO incluído nesta biblioteca; use o CLI em cada projeto."
+  },
+  "ai-skill.transitions-dev": {
+   "description": "Skill de agente com 30+ arquivos de referência por transição + _root.css; também uma skill transitions-ui-generation (revelação de esqueleto estilo agente) e transitions-polish.",
+   "applications": [
+    "Polimento de movimento guiado por agente"
+   ],
+   "license_notes": "Não inclua os arquivos aqui (restrição de redistribuição)."
+  },
+  "tool.unslop-anything": {
+   "description": "Skill de agente + detector CLI sem dependências (33 regras) que encontra e corrige UI/UX com cara de gerada por IA em SwiftUI, Compose, React Native, Flutter, React, Vue, Svelte, Astro, HTML/CSS e Tailwind. Comandos: review, treat, style, scan, chart, follow-up. Estilos: material-you, ios-native, monochrome, editorial.",
+   "applications": [
+    "Auditar qualquer redesign contra o visual genérico de IA",
+    "Rodar o detector em CI"
+   ],
+   "notes": "Li o detect.js antes de executar: usa apenas fs/path/url, sem rede nem child_process. O instalador (cli/install.js) grava nas pastas de skills dos agentes e NÃO foi executado.",
+   "license_notes": "MIT, v3.3.1 na data da revisão."
+  },
+  "tool.rust-anything": {
+   "description": "Outro projeto do autor do unslop-anything, citado na publicação. Não investigado.",
+   "applications": [],
+   "license_notes": "Não revisado."
+  },
+  "lib.excalidraw": {
+   "description": "Esboce fluxos e wireframes (Excalidraw como componente React).",
+   "applications": [
+    "Wireframes antes de construir a UI",
+    "Embutir um quadro branco em um app"
+   ],
+   "license_notes": "Campo de licença do npm e LICENSE do repositório conferidos em 2026-12-01."
+  },
+  "lib.grapesjs": {
+   "description": "Construa layouts visualmente (framework de construtor web livre e de código aberto).",
+   "applications": [
+    "Construtores visuais de páginas/e-mails"
+   ],
+   "license_notes": "Campo de licença do npm e LICENSE do repositório conferidos em 2026-12-01."
+  },
+  "lib.style-dictionary": {
+   "description": "Sincronize design tokens (estilize uma vez, use em todo lugar; sistema de build para estilos multiplataforma).",
+   "applications": [
+    "Converter os tokens da biblioteca para CSS/SCSS/JS/iOS/Android"
+   ],
+   "license_notes": "Campo de licença do npm e LICENSE do repositório conferidos em 2026-12-01."
+  },
+  "lib.unocss": {
+   "description": "Gere estilos utilitários (motor de CSS atômico instantâneo e sob demanda).",
+   "applications": [
+    "CSS utilitário sob demanda, compatível com Tailwind"
+   ],
+   "license_notes": "Campo de licença do npm e LICENSE do repositório conferidos em 2026-12-01."
+  },
+  "lib.mantine": {
+   "description": "Construa interfaces polidas (biblioteca de componentes React focada em usabilidade, acessibilidade e experiência do desenvolvedor).",
+   "applications": [
+    "Painéis administrativos, ferramentas internas"
+   ],
+   "license_notes": "Campo de licença do npm e LICENSE do repositório conferidos em 2026-12-01."
+  },
+  "lib.chakra-ui": {
+   "description": "Componha componentes acessíveis (componentes de UI React responsivos e acessíveis, com React e Emotion).",
+   "applications": [
+    "UIs de aplicativos acessíveis"
+   ],
+   "license_notes": "Campo de licença do npm e LICENSE do repositório conferidos em 2026-12-01."
+  },
+  "lib.react-aria": {
+   "description": "Cuide de interações acessíveis (biblioteca de componentes estilizáveis construída com React Aria).",
+   "applications": [
+    "Design system próprio com comportamento correto de teclado/ARIA"
+   ],
+   "license_notes": "Campo de licença do npm e LICENSE do repositório conferidos em 2026-12-01."
+  },
+  "lib.base-ui": {
+   "description": "Estilize primitivos sem estilo (componentes React headless e hooks de baixo nível; você tem controle total).",
+   "applications": [
+    "Primitivos de design system"
+   ],
+   "license_notes": "Campo de licença do npm e LICENSE do repositório conferidos em 2026-12-01."
+  },
+  "lib.daisyui": {
+   "description": "Troque temas de componentes (daisyUI 5, biblioteca de componentes para Tailwind CSS).",
+   "applications": [
+    "UI rápida e temática sobre Tailwind"
+   ],
+   "license_notes": "Campo de licença do npm e LICENSE do repositório conferidos em 2026-12-01."
+  },
+  "lib.react-hook-form": {
+   "description": "Valide formulários interativos (biblioteca de formulários performática, flexível e extensível para React Hooks).",
+   "applications": [
+    "Formulários com poucas re-renderizações"
+   ],
+   "license_notes": "Campo de licença do npm e LICENSE do repositório conferidos em 2026-12-01."
+  },
+  "lib.tanstack-table": {
+   "description": "Construa tabelas ordenáveis (UI headless para tabelas e datagrids poderosos em React).",
+   "applications": [
+    "Tabelas de dados, dashboards administrativos"
+   ],
+   "license_notes": "Campo de licença do npm e LICENSE do repositório conferidos em 2026-12-01."
+  },
+  "lib.tanstack-virtual": {
+   "description": "Renderize listas longas (UI headless para virtualizar elementos roláveis em React).",
+   "applications": [
+    "Listas longas em celulares fracos (renderiza só as linhas visíveis)"
+   ],
+   "license_notes": "Campo de licença do npm e LICENSE do repositório conferidos em 2026-12-01."
+  },
+  "lib.uppy": {
+   "description": "Adicione uploads retomáveis (widget extensível de upload com arrastar e soltar, uploads retomáveis e pré-visualizações).",
+   "applications": [
+    "Upload de arquivos grandes com progresso/retomada"
+   ],
+   "license_notes": "Campo de licença do npm e LICENSE do repositório conferidos em 2026-12-01."
+  },
+  "lib.vaul": {
+   "description": "Construa drawers deslizantes (componente Drawer para React).",
+   "applications": [
+    "Bottom sheets mobile"
+   ],
+   "license_notes": "Campo de licença do npm e LICENSE do repositório conferidos em 2026-12-01."
+  },
+  "lib.swiper": {
+   "description": "Crie carrosséis de toque (slider mobile moderno com transições aceleradas por hardware).",
+   "applications": [
+    "Carrosséis de imagens/produtos"
+   ],
+   "license_notes": "Campo de licença do npm e LICENSE do repositório conferidos em 2026-12-01."
+  },
+  "lib.react-spring": {
+   "description": "Anime com física (animações de mola; suporte a react-dom).",
+   "applications": [
+    "Movimento de UI baseado em molas"
+   ],
+   "license_notes": "Campo de licença do npm e LICENSE do repositório conferidos em 2026-12-01."
+  },
+  "lib.phosphor": {
+   "description": "Adicione ícones consistentes (família de ícones limpa e amigável para React).",
+   "applications": [
+    "Conjunto de ícones consistente (6 pesos)"
+   ],
+   "license_notes": "Campo de licença do npm e LICENSE do repositório conferidos em 2026-12-01."
+  },
+  "lib.tiptap": {
+   "description": "Construa editores de texto rico (editor de texto rico headless).",
+   "applications": [
+    "Editores estilo Notion, comentários"
+   ],
+   "license_notes": "Campo de licença do npm e LICENSE do repositório conferidos em 2026-12-01."
+  },
+  "lib.react-flow": {
+   "description": "Conecte nós interativos (biblioteca React altamente personalizável para editores baseados em nós e fluxogramas interativos).",
+   "applications": [
+    "Editores de workflow, diagramas"
+   ],
+   "license_notes": "Campo de licença do npm e LICENSE do repositório conferidos em 2026-12-01."
+  },
+  "lib.testing-library": {
+   "description": "Teste interações do usuário (utilitários simples e completos para testar o React DOM com boas práticas).",
+   "applications": [
+    "Testes de interação de componentes"
+   ],
+   "license_notes": "Campo de licença do npm e LICENSE do repositório conferidos em 2026-12-01."
+  },
+  "lib.lighthouse": {
+   "description": "Audite desempenho e acessibilidade (auditoria automatizada, métricas de desempenho e boas práticas para a web).",
+   "applications": [
+    "Auditorias de desempenho/acessibilidade/SEO em CI ou CLI"
+   ],
+   "license_notes": "Campo de licença do npm e LICENSE do repositório conferidos em 2026-12-01."
+  },
+  "kit.boardui": {
+   "description": "Design system React para dashboards: 105 componentes (19 cards de gráfico), 10 templates Pro, Tailwind CSS, código-fonte editável.",
+   "applications": [
+    "Dashboards administrativos"
+   ],
+   "license_notes": "O repositório público é MIT; os templates Pro são pagos (preço não extraído)."
+  },
+  "kit.kobra": {
+   "description": "120+ componentes React com movimento para shadcn/ui, sobre Base UI + Tailwind, com som, teclado e suporte a RTL; camadas gratuita e Pro.",
+   "applications": [
+    "Componentes de app animados"
+   ],
+   "license_notes": "Nenhum repositório público encontrado no site; termos de licença não revisados. A página de preços mostra uma tabela de comparação; o preço Pro exato não foi extraído de forma confiável."
+  },
+  "kit.arc-ui": {
+   "description": "Componentes e blocos React animados para shadcn/Next.js, instaláveis pelo CLI do shadcn ou servidor MCP. Núcleo aberto gratuito (122 componentes) + Pro.",
+   "applications": [
+    "Blocos animados de landing/app"
+   ],
+   "license_notes": "Repositório MIT (núcleo aberto). Pro: US$ 249 uma vez (vitalício); Team US$ 799 uma vez ou US$ 449/ano (conforme a página de preços, 2026-12-01)."
+  },
+  "kit.evilcharts": {
+   "description": "Componentes de gráfico React animados, gratuitos e de código aberto (Recharts + Apache ECharts) para shadcn/ui; copiar e colar.",
+   "applications": [
+    "Dashboards, páginas de analytics"
+   ],
+   "license_notes": "Repositório MIT. Verifique as dependências dos gráficos (Recharts MIT, ECharts Apache-2.0)."
+  },
+  "kit.beui": {
+   "description": "Componentes animados gratuitos e de código aberto para React, Next.js e React Native (Framer Motion, Tailwind, Reanimated); camada Pro com preço vitalício.",
+   "applications": [
+    "UI animada em React/React Native"
+   ],
+   "license_notes": "Repositórios MIT (starc007/ui-components, starc007/beui-native). Preço Pro vitalício não extraído; Black Friday com 20% de desconto até 2026-12-01 segundo o site."
+  },
+  "kit.affectui": {
+   "description": "UI React pronta para agentes, para produtos de IA: 271 componentes/telas/blocos/ilustrações/movimento; 75 itens gratuitos MIT, um arquivo cada, sem dependências.",
+   "applications": [
+    "Interfaces de chat de IA/SaaS"
+   ],
+   "license_notes": "Gratuito: 75 itens MIT. Pro: Individual US$ 249 uma vez, Team US$ 699 uma vez (página de preços, 2026-12-01)."
+  },
+  "kit.bencho": {
+   "description": "Componentes React interativos e microinterações, ao vivo e ajustáveis, com sons e servidor MCP; seleção gratuita + Pro.",
+   "applications": [
+    "Detalhes de UI interativos"
+   ],
+   "license_notes": "Repositório MIT; o Pro libera todos os Blocos/Sons/MCP (preço não extraído)."
+  },
+  "site.motionsites": {
+   "description": "Mais de 1.000 templates de sites, sites 3D e fundos de vídeo entregues como prompts para ferramentas de código com IA; acesso pago (3 meses US$ 129, anual US$ 279, vitalício US$ 399 com desconto de US$ 759 — página de preços, 2026-12-01).",
+   "applications": [
+    "Prompts para gerar landing pages"
+   ],
+   "license_notes": "Conteúdo de prompts proprietário; termos de uso comercial não revisados em detalhe (o site menciona planos pessoais e comerciais)."
+  },
+  "tool.motionsites-studio": {
+   "description": "Agente de sites com IA que transforma prompts em sites interativos e reestiliza sites existentes.",
+   "applications": [
+    "Protótipos rápidos"
+   ],
+   "license_notes": "Exige conta e créditos; existe página de preços (preço não extraído)."
+  },
+  "site.60fps-design": {
+   "description": "Biblioteca de animações de UI reais dos melhores apps iOS, gravadas e analisadas quadro a quadro; gratuita e PRO (US$ 15/mês ou US$ 150/ano por assento, segundo a página de preços).",
+   "applications": [
+    "Referência de movimento para UI mobile"
+   ],
+   "license_notes": "Site de referência/inspiração; as gravações não são licenciadas para reuso: estude o movimento e implemente versões originais."
+  },
+  "tool.retouche": {
+   "description": "Ajustes de tipografia marcados no lugar: inspecione e fixe mudanças de tamanho/peso/família/cor em uma página ao vivo e exporte o código; por Damien Schneider.",
+   "applications": [
+    "Ajuste fino de tipografia em páginas reais"
+   ],
+   "license_notes": "Repositório MIT. Os valores de preço visíveis na página inicial pertencem a uma UI de demonstração e NÃO foram tratados como preços reais."
+  },
+  "site.curated-design": {
+   "description": "Inspiração de web design a partir de sites reais, revisados um a um; filtro por estilo/setor; Pro US$ 9/mês ou US$ 90/ano libera a biblioteca de seções e o MCP.",
+   "applications": [
+    "Referência para landing pages"
+   ],
+   "license_notes": "Apenas inspiração; os sites exibidos pertencem a seus autores."
+  },
+  "site.fontshare": {
+   "description": "Fontes de qualidade gratuitas para uso pessoal e comercial (ITF Free Font License), com API CSS e downloads; fonte de General Sans e Satoshi, já presentes nesta biblioteca.",
+   "applications": [
+    "Fonte de tipografias"
+   ],
+   "license_notes": "Não redistribua os arquivos de fonte; use via API."
+  },
+  "tool.spline": {
+   "description": "Ferramenta de design 3D no navegador com animação, texturas, colaboração em tempo real, geração com IA e runtimes para web/iOS/Android; plano gratuito + planos pagos.",
+   "applications": [
+    "Cenas 3D de hero"
+   ],
+   "license_notes": "Editor de código fechado; as cenas exportadas são incorporadas via runtimes (pesadas em dispositivos fracos: use com moderação, carregue sob demanda e ofereça pôster/fallback). Limites/preços dos planos não revisados."
+  },
+  "lib.gsap": {
+   "description": "Conjunto profissional de animação em JavaScript: timelines, easing, ScrollTrigger e mais. Todo o conjunto é gratuito sob a licença 'no charge' do GSAP.",
+   "applications": [
+    "Timelines complexas, animação de scroll"
+   ],
+   "license_notes": "Gratuito em projetos comerciais e não comerciais DESDE QUE OS USUÁRIOS FINAIS NÃO PAGUEM para usar/acessar seu produto; se pagarem, é necessária a assinatura paga 'Business' do Club GSAP. Proibido em ferramentas que permitem criar animações visuais sem código que concorram com o construtor visual de animação do Webflow. Leia https://gsap.com/standard-license (conferido em 2026-12-01). npm 3.15.1."
+  },
+  "lib.motion": {
+   "description": "Biblioteca de animação para React, JavaScript e Vue: molas, gestos, animações de layout, pegada minúscula.",
+   "applications": [
+    "Animação de molas e layout em React"
+   ],
+   "license_notes": "MIT (repositório + npm 14.14.0, 2 dependências; conferido em 2026-12-01)."
+  },
+  "lib.remotion": {
+   "description": "Escreva vídeo em React e renderize para MP4 programaticamente; Studio para pré-visualização.",
+   "applications": [
+    "Vídeos programáticos, legendas, clipes para redes sociais"
+   ],
+   "license_notes": "Gratuito (mesmo comercial) para pessoas físicas, organizações com fins lucrativos de até 3 funcionários, organizações sem fins lucrativos e avaliação; uma licença de empresa paga é necessária para organizações com fins lucrativos maiores. Você não pode copiar/modificar o Remotion para vender seu próprio derivado. npm 4.0.548 ('SEE LICENSE IN LICENSE.md'). A LICENSE diz que mudará um pouco no Remotion 5.0.",
+   "notes": "A renderização precisa de Chromium + ffmpeg; pesada em CPU."
+  },
+  "lib.lottie-web": {
+   "description": "Renderize animações do After Effects exportadas como pequenos arquivos JSON no navegador (SVG/canvas).",
+   "applications": [
+    "Microanimações criadas no After Effects"
+   ],
+   "license_notes": "MIT (repositório + npm 5.13.0)."
+  },
+  "lib.three": {
+   "description": "Biblioteca 3D para o navegador (WebGL/WebGPU).",
+   "applications": [
+    "Cenas 3D, visualizadores de produto"
+   ],
+   "license_notes": "MIT (repositório + npm 0.187.0, 0 dependências).",
+   "notes": "Depende de GPU; ofereça pôster/fallback para dispositivos fracos. Preenche a área 3d-models como referência de runtime; nenhum modelo foi coletado."
+  },
+  "tool.blender-mcp": {
+   "description": "Servidor MCP + add-on do Blender que permite a um agente de IA controlar o Blender (cena, assets, geração 3D com IA).",
+   "applications": [
+    "Construção de cenas 3D assistida por agente"
+   ],
+   "license_notes": "GPL-3.0 (copyleft: obras derivadas devem ser GPL). SEGURANÇA: a ferramenta execute_blender_code executa PYTHON ARBITRÁRIO dentro do seu Blender (aviso do README: salve seu trabalho antes, use com cuidado). As integrações chamam serviços de terceiros (Poly Haven, Sketchfab, Meshy, Tripo, Hyper3D, Hunyuan3D…) e existe uma camada paga 'Premium'. O README tem uma seção de controle de telemetria.",
+   "notes": "Não habilite em uma máquina com arquivos sensíveis sem isolamento (sandbox)."
+  },
+  "tool.scenario-blender": {
+   "description": "Extensão experimental do Blender que traz geração de imagem/vídeo/3D/PBR/áudio da Scenario para dentro do Blender com um servidor MCP local; a publicação a apresenta como uma 'equipe 3D' de 8 papéis de agente.",
+   "applications": [
+    "Pipelines do conceito ao 3D"
+   ],
+   "license_notes": "O plugin é GPL-3.0-or-later (wheels do SDK também GPL). O serviço NÃO é gratuito: as gerações consomem Creative Units (CU) da Scenario; agentes conectados podem solicitar trabalho pago. A execução de Python arbitrário é uma permissão opcional separada, desativada por padrão (README). Marcado como 'Experimental'.",
+   "notes": "As 8 pastas de papéis mostradas na publicação (árvore /scenario-plugin) NÃO foram verificadas individualmente nesta rodada."
+  },
+  "model.hunyuan3d-2": {
+   "description": "Geração de modelo 3D texturizado a partir de imagem (Tencent).",
+   "applications": [
+    "Assets 3D de protótipo (verifique o território)"
+   ],
+   "license_notes": "NÃO é código aberto. O acordo NÃO SE APLICA na União Europeia, no Reino Unido e na Coreia do Sul (território limitado); serviços com mais de 1 milhão de usuários ativos mensais precisam de licença separada da Tencent; há uma Política de Uso Aceitável. Leia a LICENSE antes de qualquer uso comercial."
+  },
+  "model.trellis": {
+   "description": "Texto/imagem para assets 3D (Microsoft).",
+   "applications": [
+    "Geração de assets 3D"
+   ],
+   "license_notes": "A LICENSE do repositório é MIT; consulte a seção de licença do README para os termos dos pesos do modelo antes do uso comercial."
+  },
+  "tool.comfyui": {
+   "description": "Interface baseada em nós para montar pipelines de geração de imagem/vídeo.",
+   "applications": [
+    "Pipelines locais de geração de imagem/vídeo"
+   ],
+   "license_notes": "GPL-3.0 copyleft; nós personalizados são código de terceiros: revise antes de instalar."
+  },
+  "model.flux": {
+   "description": "Família de modelos de imagem abertos com texto nítido.",
+   "applications": [
+    "Geração de imagens (schnell para uso comercial)"
+   ],
+   "license_notes": "O código do repositório é Apache-2.0. Os pesos dos modelos diferem: FLUX.1 [schnell] é Apache-2.0; FLUX.1 [dev] (e alguns outros) estão sob a licença NÃO COMERCIAL FLUX.1-dev. Consulte a tabela de modelos no README para a variante exata antes do uso comercial."
+  },
+  "model.wan21": {
+   "description": "Modelos abertos de geração de vídeo (Alibaba).",
+   "applications": [
+    "Geração local de vídeo"
+   ],
+   "license_notes": "README: modelos sob Apache 2.0; nenhum direito é reivindicado sobre o conteúdo gerado; o uso não pode violar a lei nem prejudicar outros."
+  },
+  "model.framepack": {
+   "description": "Geração de vídeo longo com IA pensada para pouca VRAM (a publicação afirma 6 GB de GPU).",
+   "applications": [
+    "Vídeo longo em GPUs de consumo"
+   ],
+   "license_notes": "Apache-2.0. A afirmação de '6 GB de GPU' vem da publicação e não foi testada."
+  },
+  "model.sam2": {
+   "description": "Segmentação por prompt para imagens e vídeo (recorte qualquer objeto quadro a quadro).",
+   "applications": [
+    "Rotoscopia, remoção de fundo em vídeo"
+   ],
+   "license_notes": "Código, modelos e código de treino em Apache-2.0 (o README observa que a fonte Inter usada na demo tem licença própria)."
+  },
+  "model.whisper": {
+   "description": "Reconhecimento de fala para legendas automáticas em vários idiomas.",
+   "applications": [
+    "Legendas e captions"
+   ],
+   "license_notes": "README: código e pesos do modelo são MIT."
+  },
+  "tool.ffmpeg": {
+   "description": "Corte, converta e codifique quase qualquer formato de áudio/vídeo.",
+   "applications": [
+    "Pipelines de processamento de vídeo"
+   ],
+   "license_notes": "Majoritariamente LGPL v2.1+; builds que habilitam componentes GPL passam a ser GPL. Patentes de codecs podem se aplicar à distribuição comercial: verifique antes de embutir."
+  },
+  "tool.yt-dlp": {
+   "description": "Baixador de áudio/vídeo por linha de comando para mais de 1000 sites.",
+   "applications": [
+    "Arquivar mídia própria/permitida"
+   ],
+   "license_notes": "A ferramenta é domínio público (Unlicense), MAS baixar conteúdo pode violar os termos do site de origem ou direitos autorais. Use apenas em conteúdo que você possui ou tem licença para usar; esta biblioteca NÃO recomenda usá-la para 'vídeo de referência' de obras de terceiros."
+  },
+  "tool.upscayl": {
+   "description": "Ampliador de imagens com IA gratuito (aplicativo desktop).",
+   "applications": [
+    "Ampliar quadros e imagens estáticas"
+   ],
+   "license_notes": "AGPL-3.0: copyleft forte, inclusive para uso em rede. Usar o app para ampliar suas próprias imagens é permitido; embutir seu código em um serviço traz obrigações."
+  },
+  "lib.drei": {
+   "description": "Auxiliares e abstrações prontos para React Three Fiber.",
+   "applications": [
+    "3D em React"
+   ],
+   "license_notes": "MIT (repositório + npm 10.7.9, 21 dependências)."
+  },
+  "lib.animejs": {
+   "description": "Motor de animação em JavaScript; o site também oferece um Editor de Easing para visualizar e gerar funções de mola e easing em JS/CSS.",
+   "applications": [
+    "Timelines, design de easing"
+   ],
+   "license_notes": "MIT (repositório + npm 4.5.0, 0 dependências)."
+  },
+  "tool.cubic-bezier": {
+   "description": "Ajuste curvas de Bézier arrastando as alças e copie o CSS.",
+   "applications": [
+    "Curvas de easing personalizadas"
+   ],
+   "license_notes": "Ferramenta web gratuita; licença do código não revisada; autor não informado na página."
+  },
+  "kit.dithercn": {
+   "description": "Motor de dither + skill de agente para projetos shadcn/ui: fundos, gráficos e outros elementos em estilo dither, no seu tema.",
+   "applications": [
+    "Efeitos de textura dither/retrô"
+   ],
+   "license_notes": "MIT (LICENSE do repositório; baseado no startercn da Shadcn Labs)."
+  },
+  "site.component-gallery": {
+   "description": "Repositório de componentes de interface com exemplos de design systems reais (Red Hat, Elastic, HeroUI, Ariakit…): referência de nomes e anatomia.",
+   "applications": [
+    "Pesquisar como outros constroem um componente"
+   ],
+   "license_notes": "Site de referência; cada design system listado tem sua própria licença."
+  },
+  "site.animations-dev": {
+   "description": "Curso interativo de Emil Kowalski sobre easing, molas, animações CSS e Framer Motion; acesso vitalício; o autor também criou Sonner e Vaul.",
+   "applications": [
+    "Aprender o ofício da animação"
+   ],
+   "license_notes": "Curso pago; preço não extraído. Sonner (MIT) e Vaul (MIT) são bibliotecas de código aberto separadas."
+  },
+  "kit.react-bits": {
+   "description": "Componentes React animados gratuitos: texto animado, fundos, cards interativos, microinterações; copie o código.",
+   "applications": [
+    "Efeitos de texto de hero, fundos"
+   ],
+   "license_notes": "MIT + Commons Clause v1.0: gratuito para uso pessoal e comercial nos seus produtos, mas você NÃO pode vender o software em si (nem um serviço cujo valor derive substancialmente dele). Não é código aberto OSI. Alguns arquivos adaptam outros projetos (veja THIRD_PARTY_NOTICES no repositório)."
+  },
+  "kit.aceternity": {
+   "description": "Mais de 200 componentes, blocos e templates de landing em React/Tailwind para copiar e colar, construídos com Tailwind e Motion.",
+   "applications": [
+    "Seções chamativas de landing"
+   ],
+   "license_notes": "Nenhum repositório público encontrado no site. Texto de preços na página: 'Incluído no All-Access (a partir de US$ 169 uma vez), ou US$ 79 avulso' para itens pagos; não foi detalhado quais componentes são gratuitos. Verifique os termos antes do uso comercial."
+  },
+  "kit.magicui": {
+   "description": "Mais de 150 componentes e efeitos animados gratuitos e de código aberto para projetos React/shadcn.",
+   "applications": [
+    "Seções animadas de landing"
+   ],
+   "license_notes": "MIT (LICENSE do repositório)."
+  },
+  "site.codrops": {
+   "description": "Tutoriais de web design e front-end, demos e recursos de creative coding desde 2009.",
+   "applications": [
+    "Aprender creative coding, ideias de efeitos"
+   ],
+   "license_notes": "Cada demo/repositório traz sua própria licença (muitos são MIT, sem garantia): verifique por demo antes de copiar."
+  },
+  "site.21st-dev": {
+   "description": "Marketplace da comunidade com mais de 12.000 componentes, templates e temas shadcn em React/Tailwind, com pré-visualização ao vivo e instalação por um comando; planos a partir de US$ 6/mês cobrados anualmente (segundo a página).",
+   "applications": [
+    "Encontrar rapidamente um componente específico"
+   ],
+   "license_notes": "Os componentes são enviados pela comunidade; a licença é por componente/autor. Preços dos planos lidos da página em 2026-12-01."
+  },
+  "site.horizonx": {
+   "description": "Fundos de shader animados, texturas, mockups, kits de UI do Figma e componentes React para uso com agentes de código; pago ('Subscribe · $24' na página; período de cobrança não extraído).",
+   "applications": [
+    "Fundos de shader/textura (pago)"
+   ],
+   "license_notes": "Assets pagos; termos não revisados. Também lista bibliotecas de código aberto selecionadas (cada uma com sua licença)."
+  },
+  "asset.halftone-california": {
+   "description": "20 imagens de fundo de paisagens da Califórnia em estilo halftone mostradas em uma publicação ('use nos seus projetos'). Não foram baixadas nem redistribuídas aqui.",
+   "applications": [
+    "Inspiração; veja fx.halftone para criar as suas"
+   ],
+   "license_notes": "A publicação convida ao uso, mas não declara licença, e os arquivos não foram obtidos. Uma resposta na thread (citação) afirma que várias imagens mostram a costa leste dos EUA, não a Califórnia — não verificado.",
+   "notes": "Só a imagem 1 de 20 foi vista (uma ponte estilo Golden Gate em halftone laranja). Obtenha os arquivos pelo link do autor antes de usar e confirme a licença com o autor."
+  },
+  "palette.scientific-colormaps": {
+   "description": "10 colormaps científicos perceptualmente uniformes (Magma, Inferno, Rocket, Flare, Plasma, Cividis, Viridis, Crest, Mako, Turbo) como gradientes CSS de 6 paradas; feitos para evitar o ponto médio sujo, cinza-amarronado, de gradientes ingênuos e para serem legíveis com daltonismo (indicado em cada mapa).",
+   "applications": [
+    "Mapas de calor e gráficos",
+    "Fundos de hero escuros",
+    "Visualização de dados acessível"
+   ],
+   "license_notes": "As licenças por colormap estão em cada entrada gradient.*. Só 6 paradas amostradas por mapa são guardadas (fatos), não as tabelas completas de 256 entradas."
+  },
+  "palette.metal-gradients": {
+   "description": "10 gradientes verticais inspirados em metais (Stainless, Zirconium, Bismuth, Antimony, Mercury, Rhodium, Cobalt, Vanadium, Cupronickel, Corten Steel), 4 paradas cada em 0/33/67/100% com RGB e CMYK impressos.",
+   "applications": [
+    "Páginas de produto premium",
+    "Botões e selos com ar metálico",
+    "Fundos de hero escuros/claros"
+   ],
+   "license_notes": "Nenhuma licença declarada pelo autor. Os valores de cor são fatos exibidos em uma publicação pública; mantenha a atribuição e trate como inspiração."
+  },
+  "palette.monablizuiux": {
+   "description": "13 rampas de cor (Ruby, Coral, Peach, Amber, Jade, Aqua, Sky, Ocean, Indigo, Violet, Rose, Blush, Crimson), 50-900 cada, exibidas com a Outfit. A publicação promete 24; 13 rampas únicas apareceram nas imagens.",
+   "applications": [
+    "Pontos de partida para cores de marca",
+    "Combinar com a Outfit"
+   ],
+   "notes": "Uma das 16 imagens é o mesmo cartão do \"Sea Glass 07/10\" do @UxDamini_ (palette.damini-font-color) e 2 imagens repetem outros cartões; elas não são contadas aqui. As cores base de 10 rampas são iguais a tons padrão do Tailwind CSS (veja cada rampa).",
+   "license_notes": "Nenhuma licença declarada pelo autor. Os valores de cor são fatos exibidos em uma publicação pública; mantenha a atribuição e trate como inspiração."
+  },
+  "shader.fluid-gradient": {
+   "description": "Gradiente de ruído com distorção de domínio em um canvas WebGL com 4 cores uniformes. Feito para dispositivos fracos: renderiza em fração do tamanho, limita o FPS, pausa quando oculto ou fora da tela, desenha um único quadro com movimento reduzido e usa um gradiente CSS se não houver WebGL.",
+   "applications": [
+    "Fundos de hero",
+    "Telas de login/landing",
+    "Cards com gradientes vivos"
+   ],
+   "license_notes": "Implementação original desta biblioteca (MIT, veja licenses/LICENSES.md)"
+  },
+  "ai-skill.ui-ux-pro-max": {
+   "description": "Skill de agente que fornece inteligência de design (estilos, paletas, tipografia, orientação) para UI/UX profissional em várias plataformas e frameworks.",
+   "applications": [
+    "Orientação de design para qualquer stack"
+   ],
+   "license_notes": "MIT (LICENSE lida em 2026-12-02). SEGURANÇA: instalar uma skill de agente dá a ela instruções que rodam com as permissões do seu agente; leia o SKILL.md e os scripts antes de instalar (nesta rodada só o README e a LICENSE foram lidos)."
+  },
+  "ai-skill.taste-skill": {
+   "description": "Skill de agente para web design não genérico ('design-taste-frontend'); o README lista patrocinadores.",
+   "applications": [
+    "Deixar a UI gerada menos genérica"
+   ],
+   "license_notes": "MIT (LICENSE lida em 2026-12-02). SEGURANÇA: instalar uma skill de agente dá a ela instruções que rodam com as permissões do seu agente; leia o SKILL.md e os scripts antes de instalar (nesta rodada só o README e a LICENSE foram lidos)."
+  },
+  "ai-skill.archify": {
+   "description": "Skills de agente que transformam ideias, planos e PRs em visuais/diagramas interativos (skills 'archify' e 'archify-pr'); o README diz gratuito e de código aberto, com serviços online e planos pagos de terceiros operados por outros.",
+   "applications": [
+    "Diagramas de arquitetura e fluxo"
+   ],
+   "license_notes": "Apache-2.0 (LICENSE lida em 2026-12-02). O README afirma que serviços online e planos pagos de terceiros são operados por outros provedores e não são o Archify. SEGURANÇA: instalar uma skill de agente dá a ela instruções que rodam com as permissões do seu agente; leia o SKILL.md e os scripts antes de instalar (nesta rodada só o README e a LICENSE foram lidos)."
+  },
+  "ai-skill.diagram-design": {
+   "description": "Skill de agente que desenha diagramas como um único arquivo HTML + SVG na sua marca; 54 tipos de diagrama (a publicação diz 45 estilos editoriais), sem sombras, sem Mermaid.",
+   "applications": [
+    "Diagramas com a sua marca para docs e apresentações"
+   ],
+   "notes": "A publicação diz '45 estilos editoriais de diagrama'; o README diz 54 tipos de diagrama: a contagem mudou entre a publicação e hoje.",
+   "license_notes": "MIT (LICENSE lida em 2026-12-02). SEGURANÇA: instalar uma skill de agente dá a ela instruções que rodam com as permissões do seu agente; leia o SKILL.md e os scripts antes de instalar (nesta rodada só o README e a LICENSE foram lidos)."
+  },
+  "ai-skill.hallmark": {
+   "description": "Skill de design para Claude Code, Codex, Cursor e OpenCode que 'se recusa a parecer gerada por IA': cinquenta temas, modos de redesenho e auditoria, 755 fotos de licença aberta com crédito na página (segundo o README); da Together AI.",
+   "applications": [
+    "Temas distintos, redesenho e auditoria"
+   ],
+   "notes": "O README menciona uma instalação global do puppeteer-core via npm: é código de terceiros instalado globalmente; revise antes.",
+   "license_notes": "MIT (LICENSE lida em 2026-12-02). As fotos inseridas nas páginas têm 'licença aberta' segundo o README: confira a licença e o crédito de cada foto antes de publicar. SEGURANÇA: instalar uma skill de agente dá a ela instruções que rodam com as permissões do seu agente; leia o SKILL.md e os scripts antes de instalar (nesta rodada só o README e a LICENSE foram lidos)."
+  },
+  "ai-skill.website-cloner": {
+   "description": "Template que permite a um agente de código recriar qualquer site a partir de uma URL como um app Next.js limpo (melhor com Claude Code + Opus 5.5, segundo o README).",
+   "applications": [
+    "Reconstruir seu próprio site legado em Next.js"
+   ],
+   "license_notes": "MIT (LICENSE lida em 2026-12-02). JURÍDICO: clonar um site que não é seu pode infringir direitos autorais, marcas e termos de serviço. Use só em sites seus ou com permissão; esta biblioteca NÃO recomenda usá-lo para copiar designs de terceiros. SEGURANÇA: instalar uma skill de agente dá a ela instruções que rodam com as permissões do seu agente; leia o SKILL.md e os scripts antes de instalar (nesta rodada só o README e a LICENSE foram lidos)."
+  },
+  "ai-skill.frontend-slides": {
+   "description": "Skill de agente de código que cria apresentações em HTML do zero ou convertendo arquivos PowerPoint; empacotada como plugin do Claude Code.",
+   "applications": [
+    "Apresentações em slides HTML"
+   ],
+   "license_notes": "MIT (LICENSE lida em 2026-12-02). SEGURANÇA: instalar uma skill de agente dá a ela instruções que rodam com as permissões do seu agente; leia o SKILL.md e os scripts antes de instalar (nesta rodada só o README e a LICENSE foram lidos)."
+  },
+  "ai-skill.krehel-skills": {
+   "description": "Coleção de skills de agente que cobre UI, movimento, tipografia, cores, acessibilidade, layout e escrita de produto, do autor da revista de design engineering interfaces.dev.",
+   "applications": [
+    "Polir detalhes de interface"
+   ],
+   "license_notes": "MIT (LICENSE lida em 2026-12-02). SEGURANÇA: instalar uma skill de agente dá a ela instruções que rodam com as permissões do seu agente; leia o SKILL.md e os scripts antes de instalar (nesta rodada só o README e a LICENSE foram lidos)."
+  },
+  "ai-skill.scroll-world": {
+   "description": "Skill de agente que constrói uma landing page imersiva de 'voo pelo mundo' controlada pela rolagem, para qualquer setor ou marca.",
+   "applications": [
+    "Landing pages cinematográficas com scroll"
+   ],
+   "notes": "Páginas com vídeo/3D controlados por scroll são pesadas em celulares fracos: ofereça um fallback estático.",
+   "license_notes": "MIT (LICENSE lida em 2026-12-02). SEGURANÇA: instalar uma skill de agente dá a ela instruções que rodam com as permissões do seu agente; leia o SKILL.md e os scripts antes de instalar (nesta rodada só o README e a LICENSE foram lidos)."
+  },
+  "ai-skill.stitch-skills": {
+   "description": "Coleção de skills e plugins de agente para o Google Stitch, seguindo o padrão aberto Agent Skills; exige o servidor MCP do Stitch.",
+   "applications": [
+    "Gerar UI com o Google Stitch"
+   ],
+   "license_notes": "Apache-2.0 (LICENSE lida em 2026-12-02). Exige o servidor MCP do Stitch (valem a conta e os termos do Google). SEGURANÇA: instalar uma skill de agente dá a ela instruções que rodam com as permissões do seu agente; leia o SKILL.md e os scripts antes de instalar (nesta rodada só o README e a LICENSE foram lidos)."
+  },
+  "site.refero-styles": {
+   "description": "Biblioteca de estilos de sites reais com arquivos DESIGN.md legíveis por IA (cores, tipografia, espaçamento); a publicação afirma 2.000+ estilos; marcado como Beta na página.",
+   "applications": [
+    "Dar a um agente uma direção de design concreta"
+   ],
+   "notes": "O número '2000+' da publicação não foi encontrado na página inicial. Acesso/preço não informados nas páginas lidas.",
+   "license_notes": "Termos não revisados. Os DESIGN.md descrevem estilos de produtos reais pertencentes às suas empresas: use como referência, não para imitar uma marca."
+  },
+  "site.scrolltide": {
+   "description": "Biblioteca de templates de sites controlados por scroll e prompts de IA (170 templates e 134 componentes segundo a página inicial); oferta de acesso antecipado vitalício de US$ 299 uma vez (lido em 2026-12-02).",
+   "applications": [
+    "Landing pages cinematográficas (pago)"
+   ],
+   "notes": "Páginas controladas por scroll com 3D são pesadas em dispositivos fracos.",
+   "license_notes": "Prompts/templates pagos; termos comerciais não revisados."
+  },
+  "site.scroll-shaders": {
+   "description": "Shaders WebGL em loop contínuo e componentes de shader (código React/HTML ou MP4); a página inicial diz 117 shaders (e 164 em outro ponto); oferta de lançamento vitalícia US$ 239, mensal US$ 29 (lido em 2026-12-02). Veja shader.fluid-gradient para uma alternativa original e leve.",
+   "applications": [
+    "Fundos de shader (pago)"
+   ],
+   "notes": "Shaders custam tempo de GPU: prefira escala de renderização baixa e pause fora da tela. A publicação diz '117 shaders / 11 estilos'; a página mostra tanto 117 quanto 164.",
+   "license_notes": "Pago; não presuma direitos de reuso além dos termos do plano (não revisados)."
+  },
+  "site.cta-gallery": {
+   "description": "Galeria de inspiração de chamadas para ação (botões, compra, download, formulários, modais, newsletter, preços) com alguns templates.",
+   "applications": [
+    "Referência para botões e blocos de conversão"
+   ],
+   "notes": "Modelo de preço/acesso não informado nas páginas lidas.",
+   "license_notes": "Galeria de inspiração; os exemplos pertencem aos seus autores."
+  },
+  "site.footer-design": {
+   "description": "Galeria de inspiração de rodapés de sites, filtrável por tipo e estilo (tipográfico, grade, animado, escuro…).",
+   "applications": [
+    "Referência para design de rodapé"
+   ],
+   "notes": "Modelo de preço/acesso não informado nas páginas lidas.",
+   "license_notes": "Galeria de inspiração; os exemplos pertencem aos seus autores."
+  },
+  "fx.glass-surface": {
+   "description": "Superfície de vidro fosco \"liquid glass\" em CSS puro: desfoque + saturação, borda especular, brilho que segue o ponteiro e refração de lente opcional (Chromium). Cai para uma superfície opaca sem backdrop-filter, com prefers-reduced-transparency e com mais contraste. Alternativa leve aos componentes de vidro em WebGL.",
+   "applications": [
+    "Painéis flutuantes e barras de navegação",
+    "Cards sobre imagens ou gradientes",
+    "Modais e toasts"
+   ],
+   "license_notes": "Implementação original desta biblioteca (MIT, veja licenses/LICENSES.md)"
+  },
+  "anim.squash-press": {
+   "description": "Feedback de clique com compressão, overshoot e um anel de impacto que se expande (estilo anime). Só transform/opacity; com movimento reduzido vira um contorno curto.",
+   "applications": [
+    "Botões principais",
+    "Ações de curtir/confirmar",
+    "Onboarding divertido"
+   ],
+   "license_notes": "Implementação original desta biblioteca (MIT, veja licenses/LICENSES.md)"
+  },
+  "kit.sakuga-vfx": {
+   "description": "Controles de UI comuns (botão, toggle…) que reagem como anime: compressão e overshoot em molas, mais efeitos desenhados (fumaça, explosões de impacto, estilhaços de cristal, cortes, anéis) com letreiros de efeito sonoro de mangá; instalável pelo CLI do shadcn; o README diz sem dependências e sem etapa de build.",
+   "applications": [
+    "Botões e toggles divertidos"
+   ],
+   "notes": "Alternativa leve e original para o feedback de compressão: anim.squash-press.",
+   "license_notes": "MIT (LICENSE lida em 2026-12-02). README: 'No dependencies, no build step for you, MIT licensed'."
+  },
+  "lib.line-art-animation": {
+   "description": "Plugin de agente e pequena biblioteca TypeScript para componentes SVG animados de arte de linha: figuras de tinta sobre papel que andam, pedalam e reagem, em cenas do dia à noite; desenhado ao vivo em SVG e responsivo ao ponteiro.",
+   "applications": [
+    "Cenas ilustradas de hero"
+   ],
+   "notes": "package.json 0.1.0 (versão inicial).",
+   "license_notes": "MIT (LICENSE lida em 2026-12-02)."
+  },
+  "ai-skill.huashu-motion": {
+   "description": "Skill de agente que faz filmes de lançamento de produto: lê o seu produto, propõe três direções, escreve o filme e a própria música, e abre um editor no navegador onde você clica em um quadro para pedir uma mudança; README em chinês e inglês.",
+   "applications": [
+    "Filmes de lançamento de produto"
+   ],
+   "license_notes": "MIT (LICENSE lida em 2026-12-02). v0.6.1. SEGURANÇA: instalar uma skill de agente dá a ela instruções que rodam com as permissões do seu agente; leia o SKILL.md e os scripts antes de instalar (nesta rodada só o README e a LICENSE foram lidos)."
+  },
+  "ai-skill.cinetic": {
+   "description": "Skill de agente que faz filmes de lançamento, vídeos de atualização e motion design a partir de código, dirigidos pelo seu agente; o próprio vídeo de lançamento do autor foi feito com ela.",
+   "applications": [
+    "Trailers de produto e vídeos de atualização"
+   ],
+   "license_notes": "MIT (LICENSE lida em 2026-12-02). SEGURANÇA: instalar uma skill de agente dá a ela instruções que rodam com as permissões do seu agente; leia o SKILL.md e os scripts antes de instalar (nesta rodada só o README e a LICENSE foram lidos)."
+  },
+  "ai-skill.onetake": {
+   "description": "Skill de agente do Claude para filmes de lançamento de produto, teasers e demos de recursos em que cada momento nasce do anterior: um único plano contínuo em vez de uma pilha de cenas.",
+   "applications": [
+    "Filmes de motion pessoais/educacionais"
+   ],
+   "notes": "Não use em trabalho para clientes ou empresas sem a licença Pro.",
+   "license_notes": "NÃO é gratuito para uso comercial: a PolyForm Noncommercial 1.0.0 permite apenas uso pessoal, educacional, de pesquisa e outros usos não comerciais. Fazer filmes para clientes ou para uma empresa exige a licença comercial paga 'onetake Pro' (onetakemotion.com, preço não lido). LICENSE lida em 2026-12-02. SEGURANÇA: instalar uma skill de agente dá a ela instruções que rodam com as permissões do seu agente; leia o SKILL.md e os scripts antes de instalar (nesta rodada só o README e a LICENSE foram lidos)."
+  },
+  "ai-skill.lemo-opuscar": {
+   "description": "Plugin do Claude Code com 99 estilos de filme (a publicação e o README dizem 99; contagem não verificada): cada estilo traz um prompt e um filme de demonstração feito inteiramente em código sobre um toolkit compartilhado (playwright-core, three); o README pede Claude Fable/Opus/Sonnet com esforço alto.",
+   "applications": [
+    "Referências de estilos de filme para vídeos feitos por agentes"
+   ],
+   "notes": "O README afirma '20.000 estrelas' e um site de galeria; não verificado (API do GitHub bloqueada).",
+   "license_notes": "A licença depende do CAMINHO: código (core/, tools/, plugin/, código das demos) MIT; filmes de demonstração, pôsteres e imagens CC BY 4.0; todo arquivo Markdown e os prompts de geração de imagem CC BY-NC 4.0 (não comercial); o arquivo acrescenta uma permissão separada para os docs que não foi lida por inteiro; os filmes que você faz com a biblioteca são seus, inclusive comerciais. EXCLUÍDOS de qualquer licença: seis faixas de narração (termos do Edge TTS / Doubao TTS), o personagem 'Clawd' (design e nome pertencem à Anthropic) e todos os logos/interfaces/marcas de terceiros mostrados nas demos. Leia a LICENSE e o CREDITS de cada demo antes de reutilizar (lido em 2026-12-02). SEGURANÇA: instalar uma skill de agente dá a ela instruções que rodam com as permissões do seu agente; leia o SKILL.md e os scripts antes de instalar (nesta rodada só o README e a LICENSE foram lidos)."
+  },
+  "prompt-pack.mg-styles-15": {
+   "description": "15 estilos de motion design, um filme de 10 segundos para cada, feitos pelo Claude Opus 5.5 escrevendo código; cada filme traz notas de estilo, o prompt completo e o código-fonte completo (d3, three, simplex-noise, opentype.js, puppeteer-core, topojson-client; requisitos de Python).",
+   "applications": [
+    "Referências de prompts para estilos de motion graphics"
+   ],
+   "license_notes": "MIT (LICENSE lida em 2026-12-02). Material de terceiros usado nas demos pode ter termos próprios."
+  },
+  "lib.manim": {
+   "description": "Motor de animação em Python para vídeos explicativos de matemática, como os do 3Blue1Brown; mantido pela comunidade.",
+   "applications": [
+    "Animações educacionais e de matemática"
+   ],
+   "license_notes": "MIT (LICENSE lida em 2026-12-02). Copyright (c) 2018 3Blue1Brown LLC."
+  },
+  "lib.motion-canvas": {
+   "description": "Biblioteca TypeScript que usa geradores para programar animações, mais um editor com prévia em tempo real; feita para animações vetoriais informativas sincronizadas com narração.",
+   "applications": [
+    "Animações explicativas em código"
+   ],
+   "license_notes": "MIT (LICENSE lida em 2026-12-02)."
+  },
+  "tool.hyperframes": {
+   "description": "Editor de vídeo com IA de código aberto: escreva HTML, renderize vídeo, feito para agentes; app desktop e skills de agente ('npx skills add heygen-com/hyperframes').",
+   "applications": [
+    "Pipelines de HTML para vídeo"
+   ],
+   "license_notes": "Apache-2.0 (LICENSE lida em 2026-12-02). A HeyGen também opera serviços hospedados pagos em torno do HyperFrames; os termos e preços deles não foram revisados."
+  },
+  "ai-skill.remotion-skills": {
+   "description": "Skills oficiais do Remotion com boas práticas para trabalhar em projetos Remotion (Claude Code, Codex, Cursor, Kimi Code, OpenCode); instaladas por 'npx remotion skills add'.",
+   "applications": [
+    "Ensinar um agente a usar o Remotion corretamente"
+   ],
+   "license_notes": "Não há arquivo LICENSE em remotion-dev/skills (o pacote vive dentro do monorepo do Remotion); o mais seguro é assumir a licença do Remotion (veja lib.remotion): gratuita para pessoas físicas e empresas de até 3 funcionários, licença de empresa acima disso. Verifique antes do uso comercial. SEGURANÇA: instalar uma skill de agente dá a ela instruções que rodam com as permissões do seu agente; leia o SKILL.md e os scripts antes de instalar (nesta rodada só o README e a LICENSE foram lidos)."
+  },
+  "ai-skill.find-skills": {
+   "description": "Skill que permite ao agente procurar e instalar outras skills de agente para uma tarefa (ordenando por instalações, estrelas e reputação do autor); do vercel-labs/skills. A publicação (em chinês) afirma o 1º lugar no skills.sh com 4,6 M de instalações e mais de 41 mil estrelas.",
+   "applications": [
+    "Descobrir skills para uma tarefa"
+   ],
+   "notes": "A recomendação enfática ('instale só esta') é opinião do autor da publicação; trate a instalação automática com cuidado.",
+   "license_notes": "MIT (LICENSE lida em 2026-12-02). Página do skills.sh lida em 2026-12-02: 4,6 M de instalações, 41,8 K estrelas (confere com a publicação); auditorias de segurança exibidas: Gen Agent Trust Hub Pass, Socket Pass, Snyk ALERTA (a publicação não menciona o alerta). SEGURANÇA: instalar uma skill de agente dá a ela instruções que rodam com as permissões do seu agente; leia o SKILL.md e os scripts antes de instalar (nesta rodada só o README e a LICENSE foram lidos). RISCO EXTRA: uma skill que deixa o agente instalar outras skills sozinho amplia a superfície de cadeia de suprimentos e de injeção de prompt: exija a sua aprovação antes de cada instalação."
+  },
+  "tool.skills-cli": {
+   "description": "O CLI por trás de 'npx skills add': instala skills de agente reutilizáveis (pastas SKILL.md) em 75+ agentes (segundo o README), como Claude Code, Codex, Cursor e OpenCode; pacote npm 'skills' v1.10.0 da Vercel.",
+   "applications": [
+    "Instalar e remover skills de agente"
+   ],
+   "license_notes": "MIT. 3 dependências diretas (nostics, tar, yaml). Ele baixa arquivos de skill dos repositórios que você indicar e grava nas pastas de skills dos agentes (global com -g): adicione apenas skills de fontes que você revisou."
+  },
+  "site.skills-sh": {
+   "description": "Diretório e ranking de skills de agente com contagem de instalações, estrelas do repositório e selos de auditoria de segurança (Gen Agent Trust Hub, Socket, Snyk).",
+   "applications": [
+    "Encontrar skills e conferir suas auditorias"
+   ],
+   "license_notes": "Site de diretório; cada skill tem a sua própria licença. As contagens de instalações e estrelas são informadas pelo próprio site e foram lidas em 2026-12-02."
+  },
+  "kit.liquid-glass": {
+   "description": "Componentes de vidro para React desenhados em WebGL2 com comportamento de mola do UI SDK (@ui-sdk/core, @ui-sdk/react); nomeados pelo que fazem (press, merge, travel, flow, drag, hold); instalação pelo registro shadcn do domínio do autor ou por uma skill de agente; tem llms.txt para IA.",
+   "applications": [
+    "UI de vidro de vitrine em dispositivos capazes"
+   ],
+   "notes": "Vidro em WebGL2 pesa na GPU: carregue sob demanda e mantenha um fallback. Alternativa leve em CSS: fx.glass-surface (original).",
+   "license_notes": "MIT (LICENSE lida em 2026-12-02). Depende de @ui-sdk/core e @ui-sdk/react (as licenças deles não foram lidas). O comando do shadcn baixa código do domínio do próprio autor."
+  },
+  "app.garimpo": {
+   "description": "Sistema open source de prospecção e CRM de WhatsApp (Next.js 16 + Prisma + SQLite/Postgres): acha negócios no Google Maps, monta prévias em HTML, conversa no WhatsApp (QR/Baileys, Evolution, Meta ou Z-API), responde com IA (Claude, GPT, Gemini, Grok, DeepSeek, OpenRouter, modelos locais) e voz, roda um funil de vendas e cobra por Pix, Mercado Pago, Stripe ou Asaas; expõe uma /api/v1 completa e traz 8 skills de vendas. Mesmo autor do ZapFlow OS (app.zapflow-os), que é um produto diferente; o 'pedágio' do autor (segui-lo no X, entrar em um grupo de WhatsApp…) é divulgação, não condição de licença.",
+   "applications": [
+    "Estudar um app Next.js completo com arquitetura de plugins/skills",
+    "CRM próprio para clientes que aceitaram contato (com a API oficial da Meta)"
+   ],
+   "notes": "O software é gratuito; os serviços aos quais ele se conecta não são (tokens de IA, ElevenLabs, provedores de WhatsApp, tarifas de conversa da Meta, taxas de pagamento). Inspeção somente leitura: README, package.json, Dockerfile/compose, scripts, .env.example, skills; o código NÃO foi executado. Os hosts de saída no código são as integrações (OpenAI, Anthropic, Google, Meta Graph, Stripe, Mercado Pago, Asaas, ElevenLabs, Resend, OpenRouter) mais links de divulgação; nenhum endpoint de telemetria apareceu em uma busca em src/, servicos/ e scripts/. O `npm install` roda um script postinstall (scripts/db.mjs --gerar) e `npm run setup/tudo` executam comandos npm e baixam modelos de voz de releases do github.com/k2-fsa/sherpa-onnx. 12 MB, 252 arquivos, último commit em 2026-11-30. CORREÇÃO (2026-12-02): uma versão anterior desta entrada dizia que a imagem 'ZapFlow OS' do post era este repositório; não é: o ZapFlow OS é o app.zapflow-os.",
+   "license_notes": "MIT (LICENSE lida em 2026-12-02; package.json 0.2.0). RISCOS OPERACIONAIS E JURÍDICOS (leia antes de qualquer uso): (1) o serviço 'Rastro' raspa o Google Maps com um navegador real (Playwright) e o README manda 'aquecer' o perfil do navegador quando o Google pede captcha: raspar o Google Maps conflita com os termos do Google e o contorno do captcha é evasão de anti-bot; (2) o envio de WhatsApp pode usar o Baileys (cliente NÃO oficial do WhatsApp Web, com risco de banimento do número e quebra dos termos do WhatsApp), Evolution API, Z-API ou a API oficial da Meta; (3) o produto é feito para prospecção FRIA ('mensagens frias'): mensagens de marketing não solicitadas podem violar regras antispam e a LGPD (consentimento/base legal): consulte a lei e prefira contatos que aceitaram receber e a API oficial da Meta; (4) a skill 01 manda o agente reescrever mensagens 'como uma pessoa real digitando no celular': informe o uso de automação/IA onde for exigido; (5) ele guarda chaves de API de terceiros (cifradas com AES-256-GCM usando o APP_SECRET) e pode gastar dinheiro com IA, voz, pagamentos e APIs de WhatsApp: defina o teto de gasto diário ('Travas'). Pontos positivos: traz lista negra/opt-out (entre canais), pausa, modo teste, limites diários de envio e janelas de horário. Isto não é aconselhamento jurídico."
+  },
+  "app.zapflow-os": {
+   "description": "CRM open source e local-first para WhatsApp e operação comercial (React 19 + Vite + Express 5 + SQLite): inbox com respostas automáticas, funil Kanban, catálogo universal e estoque, financeiro, agenda com Google Calendar/Meet, rastreamento e atribuição, fluxograma visual de agentes (React Flow), 'Consulta' (busca conversacional no CRM mais um catálogo de APIs públicas; o README diz 116 integrações), provedores de IA com chave própria (BYOK), voz e um endpoint MCP (o DESIGN.md diz 9 ferramentas). É o produto mostrado na publicação do @mongarde_ ('Seu WhatsApp virou CRM').",
+   "applications": [
+    "Estudar um CRM local-first com MCP e um DESIGN.md",
+    "CRM próprio para clientes que aceitaram contato (prefira a API oficial da Meta)"
+   ],
+   "notes": "Não executado; inspecionado somente para leitura: README, package.json, TERMOS-DE-USO.md, DESIGN.md, código de autenticação/MCP/busca de skills do servidor, buscas por segredos, hosts de saída e chamadas de execução. Inclui server/garimpo-system.mjs (conexões do projeto separado Garimpo, app.garimpo). 6,5 MB, 143 arquivos, último commit em 2026-12-02. A disponibilidade de serviços de terceiros (APIs públicas, Google, Meta) varia; nenhum teste de regressão está ligado ao npm test (o README diz isso).",
+   "license_notes": "MIT (LICENSE lida em 2026-12-02, package.json 1.0.0). O repositório também traz o TERMOS-DE-USO.md (lido): você atua como controlador LGPD dos dados dos seus clientes; o Baileys (QR code) NÃO é oficial e o número pode ser restringido ou banido; a API oficial WhatsApp Cloud exige opt-in do cliente e regras de modelos de mensagem; spam, listas compradas, phishing e revenda de dados são proibidos; com a IA ligada, o texto das conversas é enviado ao provedor que você escolher; as cobranças Pix só são geradas, não processadas. SEGURANÇA / OPERAÇÃO: o servidor escuta em 0.0.0.0 por padrão (porta 4180): use HOST=127.0.0.1 a menos que esteja atrás de HTTPS e firewall; senha do admin com hash scrypt, tokens de sessão guardados com hash, limitador de tentativas de login, token do MCP comparado em tempo constante, credenciais guardadas cifradas com AES-256-GCM; a pasta data/ (banco, sessão do WhatsApp e chave local) está no .gitignore: faça backup e nunca a publique; nenhum banco ou segredo foi encontrado versionado. O módulo 'Consulta' consulta APIs públicas (BrasilAPI, IBGE, DataJud/CNJ com processos judiciais, Câmara/Senado, OpenStreetMap…): consultar pessoas físicas é tratamento de dados pessoais pela LGPD. O módulo de voz usa msedge-tts (serviço online de TTS do Microsoft Edge, não oficial). O 'pedágio' (seguir contas, entrar em grupo de WhatsApp) é divulgação, não termo de licença. Não é aconselhamento jurídico."
+  },
+  "palette.zapflow-os": {
+   "description": "Design tokens do DESIGN.md do ZapFlow OS: 'caderno de operações em papel linho com tinta verde-musgo': 11 cores claras (fundo #F4F1EA, superfície #FDFCF9, rebaixo #EAE5DA, três tons de tinta, dois de linha, verde de ação #14532D + suave + texto) e 2 superfícies escuras, fontes Fraunces (títulos), Plus Jakarta Sans (texto) e IBM Plex Mono (telefones/tokens), raios de 8/12 px e regras rígidas (sem sombra/gradiente/neon decorativos, sem card dentro de card, texto mínimo de 15 px, alvos de toque de 44 px, funciona em 360/390/1440 px, movimento reduzido, foco de 2 px).",
+   "applications": [
+    "Apps de negócio calmos e com cara de papel (CRMs, back offices)",
+    "Referência de um DESIGN.md legível por agentes"
+   ],
+   "notes": "O tema escuro só lista duas superfícies (#161614, #1E1D1A); o DESIGN.md não dá cores de tinta escuras, então nenhuma foi inventada aqui. O contraste dos pares principais é verificado por tools/test.mjs.",
+   "license_notes": "Valores lidos do DESIGN.md do repositório matheusmongarde/zapflow, sob licença MIT (Copyright (c) 2026 Matheus Mongarde); mantenha a atribuição se copiar partes substanciais do repositório. A biblioteca guarda só os valores de cor e uma paráfrase das regras."
+  },
+  "ai-skill.anatomy": {
+   "description": "Skill do Claude Code: um modelo de imagem desenha uma articulação como peça de dissecação em duas poses, um modelo de vídeo a movimenta, o OpenCV rastreia os ossos quadro a quadro e a skill lê o ângulo da articulação (e, em dois exemplos, a alavanca e o encurtamento do músculo) a partir do clipe. Saída: um filme de 30 s (1080x1350) e uma página interativa. 3 exemplos prontos (rosca bíceps, flexão, elevação de panturrilha) com prompts, código de rastreio e páginas.",
+   "applications": [
+    "Explicar um movimento como anatomia animada (conteúdo de fitness e ensino)",
+    "Estudar como uma skill liga geração de imagem e vídeo a medições por visão computacional e a um relógio compartilhado (script.json)"
+   ],
+   "notes": "Não instalada nem executada. Foram lidos README, SKILL.md, package.json, requirements.txt, make.py e as notas de sfx; último commit em 2026-11-30. O GIF principal e os exemplos não foram reproduzidos.",
+   "license_notes": "MIT (LICENSE lida em 2026-12-02; Copyright (c) 2026 Nyxera0x e whaleyxbt). As amostras de som gravadas são CC0 1.0 segundo sfx/samples/SOURCES.md (não conferido de novo). SEGURANÇA: uma skill de agente roda com as permissões do seu agente: o SKILL.md foi lido, mas os scripts Python/Node só foram folheados (kit/make.py roda o seu Python e o ffmpeg por subprocess; tools/music.py envia um prompt a api.elevenlabs.io só se você definir ELEVENLABS_API_KEY). A instalação roda `npm install && npx playwright install chromium` (baixa um navegador) e `pip install -r requirements.txt` (opencv-python, numpy, pillow); exige Node 18+, Python 3 e ffmpeg. CUSTOS: você precisa de um modelo de imagem e um de vídeo à sua escolha; o README estima cerca de US$ 3 de geração por movimento (não verificado). CONTEÚDO: a saída é uma peça de tecido dissecado; a própria skill avisa que rostos/cabeças parecem gore e podem receber aviso de mídia sensível nas plataformas. A anatomia é gerada por IA e os números são medidos em um clipe gerado: é uma ilustração, não verdade médica ou didática. O repositório de 110 MB traz clipes de exemplo."
+  },
+  "ai-skill.emil-skills": {
+   "description": "Skills de agente de Emil Kowalski (ex-Vercel/Linear): emil-design-eng, animate (escolhe curva, duração e propriedades), animate-expo (React Native), review-animations, improve-animations, find-animation-opportunities, remove-animations. Servem para evitar pequenos erros de movimento dos agentes (ex.: ease-in em animação de entrada, borda sólida no lugar de sombra semitransparente). A publicação cita a skill /animate.",
+   "applications": [
+    "Obter easing e tempos corretos de um agente",
+    "Auditar o movimento de uma interface existente"
+   ],
+   "notes": "Complementa as receitas originais anim.* da biblioteca e o ai-skill.transitions-dev. Não instalada.",
+   "license_notes": "MIT (LICENSE lida em 2026-12-02, Copyright (c) 2026 Emil Kowalski). SEGURANÇA: instalar uma skill de agente dá a ela instruções que rodam com as permissões do seu agente; nesta execução só o README e a LICENSE foram lidos: leia cada SKILL.md antes de instalar. O README indica uma newsletter do autor (não obrigatória)."
+  },
+  "kit.aicanvas-icons": {
+   "description": "Conjunto de ícones desenhado em grade de 24 px em quatro estilos (Line, Duotone, Solid, Solid duo): 820 ícones em 25 categorias, com uma página para ajustar tamanho, espessura e cor e copiar SVG ou código React; instalável pela CLI do shadcn. Traz muitos ícones de IA/dev (agent-skill, mcp-server, bot...).",
+   "applications": [
+    "Conjunto de ícones coerente para projetos React/shadcn",
+    "Ícones para produtos de IA/agentes"
+   ],
+   "notes": "Alternativa já na biblioteca: lib.phosphor (MIT). Os 820 ícones foram contados no cabeçalho da página, não no registro. Não instalado.",
+   "license_notes": "Texto da página lido em 2026-12-02: 'Line é grátis com um crédito de uma linha no código; os outros três vêm com o Premium.' A página de preços lista o Premium (US$ 8,99/mês ou US$ 125 vitalício, + impostos) como incluindo todos os ícones nos quatro estilos e uso comercial e para clientes. A página de licença do estilo gratuito Line não foi encontrada (a URL /icons/license deu 404); por isso NÃO foi verificado se o uso comercial do estilo gratuito é permitido nem o texto exato do crédito: leia os Termos / Licença Premium do AI Canvas antes de publicar. O comando do shadcn baixa código do registro do fornecedor."
+  },
+  "tool.details-mcp": {
+   "description": "Servidor MCP que conecta Claude, Cursor, Codex, v0 e outros agentes ao Details.so, uma biblioteca de referências de web design escolhidas a dedo (busca em linguagem natural), com 'remix' e, no Vault, código pronto para colar de transições, botões e seções. A publicação diz que ele dá ao Claude 'um olho melhor para design'.",
+   "applications": [
+    "Encontrar referências de design de dentro de um agente",
+    "Combinar com as receitas/tokens da biblioteca"
+   ],
+   "notes": "Relacionado: site.refero-styles (biblioteca de DESIGN.md). Não conectado nem testado; os passos de conexão do MCP não foram lidos.",
+   "license_notes": "Serviço hospedado proprietário (nenhuma licença open source vista). Preços exibidos no cadastro em 2026-12-02: Pro US$ 9/mês (biblioteca completa, remix, 10 boards) e Vault US$ 19/mês (Vault completo para a sua IA, código pronto); ambos oferecem 'Continue for free', mas o que o plano grátis deixa o MCP devolver não foi verificado. Os termos de uso das referências e dos trechos de código não foram lidos. SEGURANÇA: um servidor MCP coloca texto de terceiros no contexto do seu agente (superfície de injeção de prompt) e exige login."
+  },
+  "tool.animos": {
+   "description": "Editor no navegador com modelos de animação em loop prontos: coloque imagens ou vídeos, ajuste e exporte MP4/WebM em seis proporções. O site diz que roda inteiro no navegador e não guarda projetos. As tags og dizem 25 modelos; o texto do paywall diz 50+ (inconsistente, não conciliado).",
+   "applications": [
+    "Mostrar designs de interface em movimento em portfólios e redes",
+    "Vídeos de mockup em loop sem After Effects"
+   ],
+   "notes": "Alternativas dentro da biblioteca para movimento em código: as receitas anim.*, fx.mesh-gradient, tool.hyperframes. Não usado.",
+   "license_notes": "Serviço hospedado proprietário. Segundo o bundle e o FAQ do próprio site (2026-12-02): Grátis = todos os modelos, edições ilimitadas, exportação 720p, sem conta para começar (conta só para exportar). Pro = exportação 1080p/2K/4K/8K ilimitada: US$ 9/mês ou US$ 90/ano no mundo (tokens pré-pagos na Indonésia); o paywall lista 'Commercial usage rights' no Pro, então o uso comercial da exportação grátis 720p NÃO é declarado: confira os termos. Reembolso de 7 dias só se nenhuma exportação HD foi usada. A análise (chamadas de captura tipo Google Analytics/PostHog) carrega depois do consentimento de cookies. As afirmações de privacidade ('nada sai do navegador') são do fornecedor, não verificadas."
+  },
+  "app.nota-aberta": {
+   "description": "Emissor gratuito de nota fiscal eletrônica brasileira da Genesis Innovation: NFS-e (serviço, padrão nacional) e NF-e modelo 55 (produto, Simples/MEI), com valores de CBS e IBS da Reforma Tributária calculados pelo motor oficial da Receita Federal, API e servidor MCP (emitir, listar, cancelar, classificar NBS, calcular CBS/IBS). Hospedado de graça em reforma.genesisinnovation.io; servidor Python com interface web. Só interessa a quem emite notas fiscais no Brasil.",
+   "applications": [
+    "Estudar um emissor de notas aberto / um MCP fiscal",
+    "Emitir NFS-e/NF-e (Brasil) depois de revisão do contador"
+   ],
+   "notes": "Não instalado nem executado; foram lidos README, arquivos de licença, NOTICE e requirements; último commit em 2026-12-01; o site afirma uma primeira nota real emitida em 2026-11-19 e testes de homologação: não verificado. O repositório de 3,2 MB tem Dockerfile; não procurei certificados ou segredos além da listagem de arquivos.",
+   "license_notes": "LICENCA.md e LICENSE lidos em 2026-12-02: desde 2026-11-27 o código é AGPL-3.0-only OU uma licença comercial paga à parte; versões até 2026-11-27 continuam MIT (LICENSE-MIT-ATE-2026-11-27). AGPL = copyleft pela rede: se você oferecer o programa (ou um derivado) como serviço, deve entregar o código-fonte completo aos usuários sob a AGPL. Preços de referência da licença comercial (proposta de 2026-12-01, não final): R$ 150/mês ou R$ 750 uma vez por produto, R$ 290/mês white-label. Usar o serviço hospedado é grátis segundo o site (uma cobrança futura, se houver, seria pelo armazenamento, com aviso). Terceiros: calculadora da Receita Federal (MIT, compilada pelo Dockerfile) e porte em Python do emissor-nfse-nacional (MIT, Gabriel Buzzi Venturi). DEPENDÊNCIAS: cryptography, brazilfiscalreport (LGPL), fpdf2, pillow, SDK anthropic opcional. SEGURANÇA / JURÍDICO: você entrega o seu certificado digital A1 (.pfx); o site diz que ele fica cifrado (AES-256 com chave por empresa protegida por uma chave mestra fora do banco), o que não foi auditado. Notas emitidas com 'valor fiscal' são documentos tributários reais. O site diz que não é da Receita Federal nem de prefeitura e que os resultados são informativos: confirme com um contador. Não é aconselhamento jurídico ou tributário."
+  }
+ },
+ "note_extras": {
+  "lib.excalidraw": "Pacote grande (~45 MB descompactado no npm); carregue sob demanda (import dinâmico), não no primeiro render.",
+  "lib.grapesjs": "Licença npm BSD-3-Clause.",
+  "lib.style-dictionary": "INTEGRADO E TESTADO: integrations/style-dictionary gera design-tokens/tokens.dtcg.json (140 cores + 28 papéis semânticos conferidos idênticos).",
+  "lib.unocss": "Motor em tempo de build; não envia CSS de runtime por padrão.",
+  "lib.mantine": "Precisa de @mantine/hooks e do preset PostCSS conforme a documentação.",
+  "lib.chakra-ui": "A v3 usa @emotion/react.",
+  "lib.react-aria": "Monorepo adobe/react-spectrum; pacote conferido: react-aria-components.",
+  "lib.base-ui": "Nome npm conferido: @base-ui-components/react (1.0.0-rc.0, 2025-12); o projeto pode ter um nome de pacote mais novo — verifique na instalação.",
+  "lib.daisyui": "Zero dependências (plugin do Tailwind).",
+  "lib.tanstack-table": "Headless: você fornece marcação e estilos. Pacote conferido: @tanstack/react-table.",
+  "lib.tanstack-virtual": "Diretamente relevante para o objetivo de dispositivos fracos.",
+  "lib.uppy": "Modular: instale só os plugins @uppy/* necessários.",
+  "lib.vaul": "Último release no npm em 2024-12-14 (parado). Alternativa sem biblioteca: anim.bottom-sheet (original, sem dependência).",
+  "lib.swiper": "Alternativa mais leve para casos simples: anim.scroll-snap-carousel (original, CSS scroll-snap).",
+  "lib.phosphor": "Tamanho descompactado grande, mas tree-shakeable: importe ícones individuais. Preenche a categoria icons/ vazia como referência.",
+  "lib.tiptap": "Precisa do peer @tiptap/pm; algumas extensões são pagas (Cloud/Pro, segundo a documentação do fornecedor — verifique).",
+  "lib.react-flow": "Pacote conferido: @xyflow/react.",
+  "lib.testing-library": "Apenas dependência de desenvolvimento.",
+  "lib.lighthouse": "EXECUTADO no catálogo desta biblioteca (mobile final: desempenho 96, acessibilidade 100, boas práticas 100, SEO 100, após correções; primeira passada 96/98/96/100; veja o REPORT). Ferramenta de desenvolvimento, nunca enviada aos usuários."
+ },
+ "font_roles": {
+  "font.instrument-serif": "serifa de exibição / títulos editoriais",
+  "font.general-sans": "títulos + UI, grotesca amigável",
+  "font.geist": "UI de produto, dashboards",
+  "font.satoshi": "landing pages, títulos geométricos",
+  "font.cal-sans": "títulos de exibição em negrito",
+  "font.inter": "texto corrido e UI, fallback universal",
+  "font.cursor-gothic": "fonte da marca cursor.com (segundo o autor) — não baixável",
+  "font.openai-sans": "fonte da marca — não baixável",
+  "font.anthropic-serif": "fonte da marca — não baixável",
+  "font.google-sans-flex": "fonte da marca como impresso pelo autor — situação da licença não verificada pelo bibliotecário",
+  "font.universal-sans": "fonte da marca — não baixável",
+  "font.pplx-sans": "fonte da marca — não baixável",
+  "font.alt-mistral": "fonte da marca — não baixável",
+  "font.jetbrains-mono": "código, títulos técnicos",
+  "font.waldenburg": "fonte da marca — paga/comercial",
+  "font.source-sans": "texto humanista — a sucessora da Source Sans Pro é a Source Sans 3",
+  "font.inter-tight": "alternativa gratuita indicada pelo autor para Waldenburg e Cursor Gothic",
+  "font.outfit": "alternativa gratuita indicada pelo autor para Google Sans Flex e ALT Mistral",
+  "font.albert-sans": "alternativa gratuita indicada pelo autor para OpenAI Sans",
+  "font.source-serif-4": "alternativa gratuita indicada pelo autor para Anthropic Serif",
+  "font.manrope": "citada em um card fonte+cor (veja palette.damini-font-color)",
+  "font.space-grotesk": "citada em um card fonte+cor (veja palette.damini-font-color)",
+  "font.plus-jakarta-sans": "citada em um card fonte+cor (veja palette.damini-font-color)",
+  "font.sora": "citada em um card fonte+cor (veja palette.damini-font-color)",
+  "font.big-shoulders": "títulos condensados de exibição (exibida como a fonte real do Pump.fun, com corpo em Geist)",
+  "font.aeonik": "fonte da marca — paga/comercial",
+  "font.teodor": "serifa da marca — paga/comercial (corpo em ABC Diatype)",
+  "font.phantom-sans": "fonte da marca — personalizada, não baixável",
+  "font.diatype": "grotesca da marca — paga/comercial",
+  "font.newsreader": "alternativa gratuita indicada pelo autor para Teodor",
+  "font.hanken-grotesk": "alternativa gratuita indicada pelo autor para ABC Diatype (e para o corpo da Teodor)",
+  "font.figtree": "alternativa gratuita indicada pelo autor para a fonte da carteira Phantom",
+  "font.fraunces": "títulos do design do ZapFlow OS (serifa suave 'old-style')",
+  "font.ibm-plex-mono": "telefones, tokens e códigos com numerais tabulares (design do ZapFlow OS)"
+ },
+ "pairing_use": {
+  "pair.editorial-clean": "Landing pages premium, portfólios, produtos editoriais. Título em serifa peso 400, corpo em Inter.",
+  "pair.product-ui": "Dashboards, apps SaaS, ferramentas para desenvolvedores.",
+  "pair.friendly-grotesk": "Sites de marketing com tom acolhedor (General Sans só por link, ITF FFL).",
+  "pair.bold-display": "Seções hero de startups com títulos pesados.",
+  "pair.ai-brand-free": "Aproximação 100% gratuita mais próxima do visual grotesco de Cursor/ElevenLabs.",
+  "pair.anthropic-like-free": "Clima de pesquisa em IA editorial usando só fontes OFL.",
+  "pair.crypto-display": "Landing pages chamativas, da era dos memes, e finanças de consumo; título condensado em Big Shoulders e Geist no corpo (como no cartão do Pump.fun).",
+  "pair.linen-notebook": "Apps de negócio calmos, com cara de papel (CRMs, back offices): títulos em serifa suave com ponto final colorido, sans humanista para leitura e mono só para números e códigos."
+ },
+ "cm_use": {
+  "magma": "brilhos de hero escuro, mapas de calor",
+  "inferno": "visuais de alta energia, dashboards",
+  "rocket": "pôsteres editoriais, marcas de consumo",
+  "flare": "gradientes de cards, fundos de pôr do sol",
+  "plasma": "páginas de lançamento tech, selos de gráficos de IA",
+  "cividis": "dashboards financeiros, gráficos acessíveis",
+  "viridis": "padrão de visualização de dados, métricas SaaS",
+  "crest": "UI de saúde/medicina, painéis de dados calmos",
+  "mako": "fundos escuros para ferramentas de desenvolvedor, terminais",
+  "turbo": "mapas de profundidade, substituto do antigo arco-íris 'jet'"
+ }
+}

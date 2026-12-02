@@ -1,0 +1,211 @@
+{
+ "id": "palette.damini-font-color",
+ "name": "Fonts + Color ramps (9 of 10 cards)",
+ "author": "@UxDamini_",
+ "source_post": "https://x.com/UxDamini_/status/2127621107184496988",
+ "verification": "transcribed-from-image",
+ "verification_note": "9 images of a 10-card set (card 08 is not in the post). Each card = font name, style tags, role label and a 50-900 ramp with HEX/RGB/OKLCH. Cobalt Indigo is identical to Volkan Indigo; Glacier Sky, Sea Glass, Blue Hour, Obsidian Slate appear to equal Tailwind CSS default ramps (verified by tools/test.mjs against the tailwindcss package when available). The specimen text in the images is rendered with fallback fonts, so font names come from the printed labels only.",
+ "steps": [
+  50,
+  100,
+  200,
+  300,
+  400,
+  500,
+  600,
+  700,
+  800,
+  900
+ ],
+ "ramps": [
+  {
+   "token": "electric-violet",
+   "name": "Electric Violet",
+   "font": "Geist",
+   "font_tags": "Sans \u00b7 Variable",
+   "role": "primary",
+   "base": 600,
+   "oklch_printed": "53.9% 0.250 297",
+   "hex": [
+    "F7F2FF",
+    "EDE2FF",
+    "DBC5FF",
+    "C29DFF",
+    "A76DFB",
+    "944DF3",
+    "8333EA",
+    "6B22C8",
+    "541A9E",
+    "39116D"
+   ]
+  },
+  {
+   "token": "bubblegum-pink",
+   "name": "Bubblegum Pink",
+   "font": "Satoshi",
+   "font_tags": "Geometric \u00b7 Neo-Grotesque",
+   "role": "secondary",
+   "base": 500,
+   "oklch_printed": "75.5% 0.163 358",
+   "hex": [
+    "FFF2F7",
+    "FFE3EE",
+    "FFC6DC",
+    "FFA3C7",
+    "FF8EB9",
+    "FF7FAF",
+    "E85A91",
+    "C63D73",
+    "9E2B59",
+    "6E1B3D"
+   ]
+  },
+  {
+   "token": "soft-peach",
+   "name": "Soft Peach",
+   "font": "Plus Jakarta Sans",
+   "font_tags": "Humanist \u00b7 Variable",
+   "role": "accent",
+   "base": 200,
+   "oklch_printed": "87.5% 0.066 27",
+   "hex": [
+    "FFF7F6",
+    "FFE6E2",
+    "FFC6BF",
+    "FFA59A",
+    "F48174",
+    "E26153",
+    "C7473A",
+    "A13429",
+    "7B251D",
+    "541812"
+   ]
+  },
+  {
+   "token": "warm-alabaster",
+   "name": "Warm Alabaster",
+   "font": "Instrument Serif",
+   "font_tags": "Editorial \u00b7 High-Contrast",
+   "role": "surface",
+   "base": 50,
+   "oklch_printed": "97.6% 0.007 97",
+   "hex": [
+    "F8F7F2",
+    "EFECE3",
+    "E1DDD0",
+    "CCC6B6",
+    "B2AA97",
+    "968E7A",
+    "79715F",
+    "5E5748",
+    "433E33",
+    "29261F"
+   ]
+  },
+  {
+   "token": "cobalt-indigo",
+   "name": "Cobalt Indigo",
+   "font": "Inter",
+   "font_tags": "Interface \u00b7 Optical Variable",
+   "role": "cool royal",
+   "base": 600,
+   "oklch_printed": "49.5% 0.200 270",
+   "hex": [
+    "F4F7FF",
+    "E4EBFE",
+    "C9D6FE",
+    "A5BBFF",
+    "7E9AFF",
+    "5B78FA",
+    "3A4FD1",
+    "3245AC",
+    "202E84",
+    "10175F"
+   ]
+  },
+  {
+   "token": "glacier-sky",
+   "name": "Glacier Sky",
+   "font": "Space Grotesk",
+   "font_tags": "Tech \u00b7 Proportional Display",
+   "role": "cyan",
+   "base": 500,
+   "oklch_printed": "68.5% 0.148 237",
+   "hex": [
+    "F0F9FF",
+    "E0F2FE",
+    "BAE6FD",
+    "7DD3FC",
+    "38BDF8",
+    "0EA5E9",
+    "0284C7",
+    "0369A1",
+    "075985",
+    "0C4A6E"
+   ]
+  },
+  {
+   "token": "sea-glass",
+   "name": "Sea Glass",
+   "font": "Outfit",
+   "font_tags": "Modern \u00b7 Clean Geometric",
+   "role": "teal",
+   "base": 500,
+   "oklch_printed": "70.4% 0.123 183",
+   "hex": [
+    "F0FDFA",
+    "CCFBF1",
+    "99F6E4",
+    "5EEAD4",
+    "2DD4BF",
+    "14B8A6",
+    "0D9488",
+    "0F766E",
+    "115E59",
+    "134E4A"
+   ]
+  },
+  {
+   "token": "blue-hour",
+   "name": "Blue Hour",
+   "font": "Sora",
+   "font_tags": "UI System \u00b7 Low-Contrast",
+   "role": "periwinkle",
+   "base": 500,
+   "oklch_printed": "58.5% 0.204 277",
+   "hex": [
+    "EEF2FF",
+    "E0E7FF",
+    "C7D2FE",
+    "A5B4FC",
+    "818CF8",
+    "6366F1",
+    "4F46E5",
+    "4338CA",
+    "3730A3",
+    "312E81"
+   ]
+  },
+  {
+   "token": "obsidian-slate",
+   "name": "Obsidian Slate",
+   "font": "Manrope",
+   "font_tags": "Product \u00b7 Semi-Condensed",
+   "role": "neutral",
+   "base": 800,
+   "oklch_printed": "27.9% 0.037 260",
+   "hex": [
+    "F8FAFC",
+    "F1F5F9",
+    "E2E8F0",
+    "CBD5E1",
+    "94A3B8",
+    "64748B",
+    "475569",
+    "334155",
+    "1E293B",
+    "0F172A"
+   ]
+  }
+ ]
+}

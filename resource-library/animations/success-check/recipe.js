@@ -1,0 +1,1 @@
+const c=document.querySelector('.m-check');document.getElementById('replay').onclick=()=>{c.classList.remove('is-on');void c.getBoundingClientRect();c.classList.add('is-on')};c.classList.add('is-on');

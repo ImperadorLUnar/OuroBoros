@@ -1,0 +1,67 @@
+{
+ "recipes": [
+  {
+   "folder": "halftone",
+   "name": "Halftone (canvas + CSS)",
+   "description": "Turns any image or gradient into size-modulated halftone dots on a canvas (static render), plus a CSS-only fading dot screen. Original code covering the look of halftone backgrounds.",
+   "tags": [
+    "halftone",
+    "dots",
+    "canvas",
+    "backgrounds",
+    "texture",
+    "retro"
+   ],
+   "cost": "light",
+   "inspired_by": "Halftone background look shown in a post (20 California photos); original code, no images reused",
+   "post_handle": "alimdesigner_",
+   "apps": [
+    "Hero backgrounds",
+    "Poster-style sections",
+    "Turning your own photos into halftone art"
+   ]
+  },
+  {
+   "folder": "mesh-gradient",
+   "name": "Mesh gradient background",
+   "description": "Layered radial gradients with 4 color variables and an optional slow drift (transform-only); static mode and reduced-motion fallback.",
+   "tags": [
+    "gradient",
+    "mesh",
+    "background",
+    "aurora"
+   ],
+   "cost": "moderate",
+   "inspired_by": "Mesh-gradient cards of a gradient-palette post; original code, pair with palette.yassine-gradients",
+   "post_handle": "YassineZaanouni",
+   "apps": [
+    "Hero backgrounds",
+    "Cards",
+    "Login screens"
+   ]
+  },
+  {
+   "folder": "glass-surface",
+   "name": "Liquid glass surface (CSS)",
+   "description": "Frosted-glass surface in pure CSS: blur + saturation, specular edge, pointer-following highlight and optional lens refraction (Chromium). Falls back to an opaque surface without backdrop-filter, with prefers-reduced-transparency and with more contrast. A light alternative to WebGL glass components.",
+   "tags": [
+    "glassmorphism",
+    "liquid-glass",
+    "backdrop-filter",
+    "css",
+    "a11y"
+   ],
+   "cost": "moderate",
+   "inspired_by": "The liquid-glass look of a WebGL React library cited in a post; original CSS, no code reused",
+   "post_handle": "bilalgursen777",
+   "alternative_to": [
+    "kit.liquid-glass"
+   ],
+   "apps": [
+    "Floating panels and nav bars",
+    "Cards over images or gradients",
+    "Modals and toasts"
+   ]
+  }
+ ]
+}

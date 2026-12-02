@@ -1,0 +1,11 @@
+/* Original - bottom sheet on native <dialog>; drag handle to dismiss. ~1 KB JS, zero deps.
+   Lightweight alternative to drawer libraries (see registry: alternative_to lib.vaul). */
+.m-sheet{--m-y:0px;margin:auto 0 0;width:100%;max-width:520px;margin-inline:auto;border:0;padding:8px 20px 28px;border-radius:24px 24px 0 0;background:var(--surface,#fff);color:inherit;box-shadow:0 -12px 48px rgb(0 0 0/.25);transform:translateY(100%);transition:transform 360ms cubic-bezier(.2,.9,.3,1),overlay 360ms allow-discrete,display 360ms allow-discrete;touch-action:none}
+.m-sheet[open]{transform:translateY(var(--m-y))}
+@starting-style{.m-sheet[open]{transform:translateY(100%)}}
+.m-sheet.is-dragging{transition:none}
+.m-sheet::backdrop{background:rgb(20 20 18/0);transition:background 300ms,overlay 300ms allow-discrete,display 300ms allow-discrete}
+.m-sheet[open]::backdrop{background:rgb(20 20 18/.45)}
+@starting-style{.m-sheet[open]::backdrop{background:rgb(20 20 18/0)}}
+.m-sheet__grab{display:block;width:44px;height:5px;border-radius:3px;margin:6px auto 16px;background:var(--surface-3,#bfbdb9);cursor:grab}
+@media (prefers-reduced-motion:reduce){.m-sheet,.m-sheet::backdrop{transition:none}}

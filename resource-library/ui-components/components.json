@@ -1,0 +1,4 @@
+{"components":[
+ {"folder":"color-ramp-card","name":"Color ramp card","description":"Interactive 10-step color ramp; click a step to copy its HEX. Accessible buttons with labels.","tags":["color","palette","component","a11y"],"cost":"light","apps":["design-system docs","palette pickers"],"entry":"component.js"},
+ {"folder":"font-specimen-card","name":"Font specimen card","description":"Typeface specimen (Aa, glyphs, headline, body, size scale) rendered with textContent only.","tags":["typography","specimen","component"],"cost":"light","apps":["font testers","brand guidelines"],"entry":"component.js"}
+]}

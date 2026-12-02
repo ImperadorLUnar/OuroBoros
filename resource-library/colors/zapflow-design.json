@@ -1,0 +1,85 @@
+{
+ "id": "palette.zapflow-os",
+ "name": "ZapFlow OS design tokens (DESIGN.md)",
+ "author": "Matheus Mongarde",
+ "source_repo": "https://github.com/matheusmongarde/zapflow",
+ "source_file": "DESIGN.md",
+ "verification": "read-from-repo+contrast-tested",
+ "verification_note": "Values read from the front matter of DESIGN.md in the MIT-licensed repository matheusmongarde/zapflow (read 2026-12-02). Contrast of the main pairs is asserted by tools/test.mjs. The dark theme only lists two surfaces (#161614, #1E1D1A); no dark ink colors are given, so none are invented here.",
+ "world": "Operations notebook on warm linen paper with moss-green fountain-pen ink",
+ "light": {
+  "names": [
+   "fundo",
+   "superficie",
+   "rebaixo",
+   "tinta_1",
+   "tinta_2",
+   "tinta_3",
+   "linha",
+   "linha_forte",
+   "acao",
+   "acao_suave",
+   "acao_texto"
+  ],
+  "aliases": [
+   "background",
+   "surface",
+   "sunken",
+   "ink-1",
+   "ink-2",
+   "ink-3",
+   "line",
+   "line-strong",
+   "action",
+   "action-soft",
+   "action-text"
+  ],
+  "hex": [
+   "F4F1EA",
+   "FDFCF9",
+   "EAE5DA",
+   "1C1917",
+   "57534E",
+   "6B655E",
+   "DDD6C8",
+   "C2B9A7",
+   "14532D",
+   "E4EFE7",
+   "FDFCF9"
+  ]
+ },
+ "dark": {
+  "names": [
+   "fundo_escuro",
+   "superficie_escura"
+  ],
+  "aliases": [
+   "background-dark",
+   "surface-dark"
+  ],
+  "hex": [
+   "161614",
+   "1E1D1A"
+  ]
+ },
+ "fonts": {
+  "title": "Fraunces",
+  "text": "Plus Jakarta Sans",
+  "mono": "IBM Plex Mono"
+ },
+ "radius": {
+  "control": "8px",
+  "card": "12px"
+ },
+ "rules": [
+  "Never use a loose hex in components - only var(--token).",
+  "Never use `transition: all`.",
+  "Never put a card inside a card.",
+  "Reading text >= 15px; labels >= 12px; touch targets >= 44px; primary CTA 48px.",
+  "Works at 360, 390 and 1440 px without horizontal scroll, light and dark.",
+  "Respect prefers-reduced-motion and a 2px visible focus.",
+  "Only one solid block in the action color per screen; everything else is neutral paper.",
+  "1px dry border separates surfaces; no decorative shadow on cards, no dark glass, no neon, no gradient; shadow only on floating elements (toast).",
+  "Titles in Fraunces with the final period in the action color; Plex Mono only for phones, tokens and codes with tabular-nums."
+ ]
+}

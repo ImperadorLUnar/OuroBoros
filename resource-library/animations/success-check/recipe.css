@@ -1,0 +1,8 @@
+/* Original - success check with SVG stroke draw. */
+.m-check{width:56px;height:56px}.m-check circle{fill:none;stroke:var(--success,#6e8a6a);stroke-width:3;stroke-dasharray:151;stroke-dashoffset:151}
+.m-check path{fill:none;stroke:var(--success,#6e8a6a);stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:36;stroke-dashoffset:36}
+.m-check.is-on circle{animation:m-draw 520ms cubic-bezier(.2,.8,.2,1) forwards}
+.m-check.is-on path{animation:m-draw 360ms 360ms cubic-bezier(.2,.8,.2,1) forwards}
+.m-check.is-on{animation:m-pop 520ms cubic-bezier(.34,1.56,.64,1)}
+@keyframes m-draw{to{stroke-dashoffset:0}}@keyframes m-pop{from{transform:scale(.8)}to{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){.m-check.is-on circle,.m-check.is-on path{animation:none;stroke-dashoffset:0}.m-check.is-on{animation:none}}

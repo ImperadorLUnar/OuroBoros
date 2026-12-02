@@ -1,0 +1,6 @@
+/* Original - halftone effect. Two variants:
+   1) .m-halftone-css : CSS-only dot screen that fades out (no JS, ~0 cost)
+   2) <canvas> + halftone() : converts ANY image/gradient into size-modulated dots (static render, no animation). */
+.m-halftone-css{--dot:#b4441e;--cell:8px;position:relative;background:var(--bg-fill,transparent)}
+.m-halftone-css::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at center,var(--dot) 0 28%,transparent 31%) 0 0/var(--cell) var(--cell);-webkit-mask-image:linear-gradient(to bottom,#000,transparent);mask-image:linear-gradient(to bottom,#000,transparent)}
+.m-halftone{display:block;width:100%;height:auto}

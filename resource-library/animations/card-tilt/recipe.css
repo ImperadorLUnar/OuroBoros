@@ -1,0 +1,4 @@
+/* Original - pointer-driven 3D tilt. Only transform changes (compositor-only). Desktop/pointer:fine only. */
+.m-tilt{--rx:0deg;--ry:0deg;transform:perspective(700px) rotateX(var(--rx)) rotateY(var(--ry));transition:transform 180ms ease-out;will-change:transform}
+.m-tilt.is-leaving{transition:transform 420ms cubic-bezier(.2,.8,.2,1)}
+@media (prefers-reduced-motion:reduce),(hover:none){.m-tilt{transform:none!important;transition:none}}

@@ -1,0 +1,6 @@
+/* Original - GPU-friendly skeleton shimmer (transform only, no background-position repaint). */
+.m-skel{position:relative;overflow:hidden;border-radius:8px;background:var(--surface-3,#d9d7d2)}
+.m-skel::after{content:"";position:absolute;inset:0;transform:translateX(-100%);background:linear-gradient(90deg,transparent,rgb(255 255 255/.55),transparent);animation:m-shimmer 1.4s ease-in-out infinite}
+@keyframes m-shimmer{to{transform:translateX(100%)}}
+.m-skel--line{height:12px;margin:8px 0}.m-skel--avatar{width:44px;height:44px;border-radius:50%}
+@media (prefers-reduced-motion:reduce){.m-skel::after{animation:none;opacity:.4;transform:none}}

@@ -1,0 +1,400 @@
+{
+ "id": "palette.metal-gradients",
+ "name": "Metal Gradient Library (10 gradients, 4 stops)",
+ "author": "@aecyydesign",
+ "source_post": "https://x.com/aecyydesign/status/2127751578828370121",
+ "verification": "transcribed-from-image",
+ "verification_note": "Each image prints 4 HEX stops with RGB and CMYK at 0%, 33%, 67% and 100% of a vertical gradient (the post title calls it 'metal_gradient_library_2', i.e. part of a series; no other volume was in this post). HEX was transcribed; the printed RGB values are stored and checked against HEX by tools/test.mjs; stops were also found along the gradient in the image pixels (tools/verify-swatches.py).",
+ "gradients": [
+  {
+   "token": "stainless",
+   "name": "Stainless",
+   "direction": "to bottom",
+   "positions": [
+    0,
+    33,
+    67,
+    100
+   ],
+   "stops": [
+    "EEF0F1",
+    "D6DADC",
+    "AAB0B3",
+    "3A4043"
+   ],
+   "rgb_printed": [
+    [
+     238,
+     240,
+     241
+    ],
+    [
+     214,
+     218,
+     220
+    ],
+    [
+     170,
+     176,
+     179
+    ],
+    [
+     58,
+     64,
+     67
+    ]
+   ]
+  },
+  {
+   "token": "zirconium",
+   "name": "Zirconium",
+   "direction": "to bottom",
+   "positions": [
+    0,
+    33,
+    67,
+    100
+   ],
+   "stops": [
+    "F5F1EA",
+    "EAE4DA",
+    "D0C8BB",
+    "5E574D"
+   ],
+   "rgb_printed": [
+    [
+     245,
+     241,
+     234
+    ],
+    [
+     234,
+     228,
+     218
+    ],
+    [
+     208,
+     200,
+     187
+    ],
+    [
+     94,
+     87,
+     77
+    ]
+   ]
+  },
+  {
+   "token": "bismuth",
+   "name": "Bismuth",
+   "direction": "to bottom",
+   "positions": [
+    0,
+    33,
+    67,
+    100
+   ],
+   "stops": [
+    "E9E1E3",
+    "C1B3B8",
+    "86757B",
+    "42353A"
+   ],
+   "rgb_printed": [
+    [
+     233,
+     225,
+     227
+    ],
+    [
+     193,
+     179,
+     184
+    ],
+    [
+     134,
+     117,
+     123
+    ],
+    [
+     66,
+     53,
+     58
+    ]
+   ]
+  },
+  {
+   "token": "antimony",
+   "name": "Antimony",
+   "direction": "to bottom",
+   "positions": [
+    0,
+    33,
+    67,
+    100
+   ],
+   "stops": [
+    "EEF3F8",
+    "D5DFE9",
+    "68737F",
+    "323A44"
+   ],
+   "rgb_printed": [
+    [
+     238,
+     243,
+     248
+    ],
+    [
+     213,
+     223,
+     233
+    ],
+    [
+     104,
+     115,
+     127
+    ],
+    [
+     50,
+     58,
+     68
+    ]
+   ]
+  },
+  {
+   "token": "mercury",
+   "name": "Mercury",
+   "direction": "to bottom",
+   "positions": [
+    0,
+    33,
+    67,
+    100
+   ],
+   "stops": [
+    "FFFFFF",
+    "E4E6E8",
+    "3B3E42",
+    "0D0E10"
+   ],
+   "rgb_printed": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     228,
+     230,
+     232
+    ],
+    [
+     59,
+     62,
+     66
+    ],
+    [
+     13,
+     14,
+     16
+    ]
+   ]
+  },
+  {
+   "token": "rhodium",
+   "name": "Rhodium",
+   "direction": "to bottom",
+   "positions": [
+    0,
+    33,
+    67,
+    100
+   ],
+   "stops": [
+    "FBFCFD",
+    "DDE1E5",
+    "8E959C",
+    "2E3338"
+   ],
+   "rgb_printed": [
+    [
+     251,
+     252,
+     253
+    ],
+    [
+     221,
+     225,
+     229
+    ],
+    [
+     142,
+     149,
+     156
+    ],
+    [
+     46,
+     51,
+     56
+    ]
+   ]
+  },
+  {
+   "token": "cobalt",
+   "name": "Cobalt",
+   "direction": "to bottom",
+   "positions": [
+    0,
+    33,
+    67,
+    100
+   ],
+   "stops": [
+    "DDE2EB",
+    "A3AEC2",
+    "5D6981",
+    "20283A"
+   ],
+   "rgb_printed": [
+    [
+     221,
+     226,
+     235
+    ],
+    [
+     163,
+     174,
+     194
+    ],
+    [
+     93,
+     105,
+     129
+    ],
+    [
+     32,
+     40,
+     58
+    ]
+   ]
+  },
+  {
+   "token": "vanadium",
+   "name": "Vanadium",
+   "direction": "to bottom",
+   "positions": [
+    0,
+    33,
+    67,
+    100
+   ],
+   "stops": [
+    "D6DFDC",
+    "99A7A2",
+    "55625D",
+    "1D2523"
+   ],
+   "rgb_printed": [
+    [
+     214,
+     223,
+     220
+    ],
+    [
+     153,
+     167,
+     162
+    ],
+    [
+     85,
+     98,
+     93
+    ],
+    [
+     29,
+     37,
+     35
+    ]
+   ]
+  },
+  {
+   "token": "cupronickel",
+   "name": "Cupronickel",
+   "direction": "to bottom",
+   "positions": [
+    0,
+    33,
+    67,
+    100
+   ],
+   "stops": [
+    "F1E7E2",
+    "D2BFB5",
+    "9D867A",
+    "54423A"
+   ],
+   "rgb_printed": [
+    [
+     241,
+     231,
+     226
+    ],
+    [
+     210,
+     191,
+     181
+    ],
+    [
+     157,
+     134,
+     122
+    ],
+    [
+     84,
+     66,
+     58
+    ]
+   ]
+  },
+  {
+   "token": "corten-steel",
+   "name": "Corten Steel",
+   "direction": "to bottom",
+   "positions": [
+    0,
+    33,
+    67,
+    100
+   ],
+   "stops": [
+    "D8BBA4",
+    "A6735A",
+    "6A402B",
+    "2A170E"
+   ],
+   "rgb_printed": [
+    [
+     216,
+     187,
+     164
+    ],
+    [
+     166,
+     115,
+     90
+    ],
+    [
+     106,
+     64,
+     43
+    ],
+    [
+     42,
+     23,
+     14
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+{"recipes":[
+ {"folder":"fluid-gradient","name":"Fluid gradient shader (WebGL)","description":"Domain-warped noise gradient on a WebGL canvas with 4 color uniforms. Built for weak devices: renders at a fraction of the size, caps FPS, pauses when hidden or offscreen, draws one frame under reduced motion and falls back to a CSS gradient without WebGL.","tags":["webgl","shader","gradient","background","noise","low-power"],"cost":"moderate","inspired_by":"Animated shader-background libraries (e.g. the paid Scroll Shaders cited in a post); original code and original shader","post_handle":"GaoShanZkk","apps":["Hero backgrounds","Login/landing screens","Cards with live gradients"]}
+]}

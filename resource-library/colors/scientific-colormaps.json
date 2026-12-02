@@ -1,0 +1,200 @@
+{
+ "id": "palette.scientific-colormaps",
+ "name": "10 Scientific Colormaps (6 stops each)",
+ "author": "@double_burger_2",
+ "source_post": "https://x.com/double_burger_2/status/2127600726876864908",
+ "verification": "transcribed-from-image+library-verified",
+ "verification_note": "Hex stops (0,20,40,60,80,100%) transcribed from the images, then compared with the LUT of the official libraries (matplotlib 3.11.2, seaborn 0.13.2) sampled at indices 0,51,102,153,204,255: 59 of 60 stops identical; Crest 0% was misread from the low-resolution image (image text read 'A5CD98', library gives 'A5CD90' - the library value is used). The images list the stops light->dark, i.e. reversed vs. the libraries' own order for 9 of 10 maps. License labels (CC0 / BSD-3 / Apache-2.0) are as printed in the post; only seaborn's BSD-3 was confirmed from a license file in this run.",
+ "gradients": [
+  {
+   "token": "magma",
+   "name": "Magma",
+   "family": "MATPLOTLIB",
+   "license_printed": "CC0",
+   "flag": "cvd-safe",
+   "direction": "to bottom",
+   "stops": [
+    "FCFDBF",
+    "FE9F6D",
+    "DE4968",
+    "8C2981",
+    "3B0F70",
+    "000004"
+   ],
+   "oklch_L_start": 98,
+   "oklch_L_end": 5,
+   "use": "dark hero glows, heat maps"
+  },
+  {
+   "token": "inferno",
+   "name": "Inferno",
+   "family": "MATPLOTLIB",
+   "license_printed": "CC0",
+   "flag": "cvd-safe",
+   "direction": "to bottom",
+   "stops": [
+    "FCFFA4",
+    "FCA50A",
+    "DD513A",
+    "932667",
+    "420A68",
+    "000004"
+   ],
+   "oklch_L_start": 98,
+   "oklch_L_end": 5,
+   "use": "high-energy visuals, dashboards"
+  },
+  {
+   "token": "rocket",
+   "name": "Rocket",
+   "family": "SEABORN",
+   "license_printed": "BSD-3",
+   "flag": "cvd-safe",
+   "direction": "to bottom",
+   "stops": [
+    "FAEBDD",
+    "F69C73",
+    "E83F3F",
+    "A11A5B",
+    "4C1D4B",
+    "03051A"
+   ],
+   "oklch_L_start": 95,
+   "oklch_L_end": 13,
+   "use": "editorial posters, consumer brands"
+  },
+  {
+   "token": "flare",
+   "name": "Flare",
+   "family": "SEABORN",
+   "license_printed": "BSD-3",
+   "flag": "cvd-safe",
+   "direction": "to bottom",
+   "stops": [
+    "EDB081",
+    "E77E63",
+    "D64F5F",
+    "AA3A6E",
+    "7A2E70",
+    "4B2362"
+   ],
+   "oklch_L_start": 80,
+   "oklch_L_end": 34,
+   "use": "card gradients, sunset backgrounds"
+  },
+  {
+   "token": "plasma",
+   "name": "Plasma",
+   "family": "MATPLOTLIB",
+   "license_printed": "CC0",
+   "flag": "cvd-safe",
+   "direction": "to bottom",
+   "stops": [
+    "F0F921",
+    "FCA636",
+    "E16462",
+    "B12A90",
+    "6A00A8",
+    "0D0887"
+   ],
+   "oklch_L_start": 94,
+   "oklch_L_end": 29,
+   "use": "tech launch pages, AI chart badges"
+  },
+  {
+   "token": "cividis",
+   "name": "Cividis",
+   "family": "PNNL / MPL",
+   "license_printed": "CC0",
+   "flag": "100% cvd",
+   "direction": "to bottom",
+   "stops": [
+    "FEE838",
+    "C8B866",
+    "948E77",
+    "666970",
+    "35456C",
+    "00224E"
+   ],
+   "oklch_L_start": 92,
+   "oklch_L_end": 26,
+   "use": "financial dashboards, accessible charts"
+  },
+  {
+   "token": "viridis",
+   "name": "Viridis",
+   "family": "MATPLOTLIB",
+   "license_printed": "CC0",
+   "flag": "default #1",
+   "direction": "to bottom",
+   "stops": [
+    "FDE725",
+    "7AD151",
+    "22A884",
+    "2A788E",
+    "414487",
+    "440154"
+   ],
+   "oklch_L_start": 92,
+   "oklch_L_end": 29,
+   "use": "data visualization default, SaaS metrics"
+  },
+  {
+   "token": "crest",
+   "name": "Crest",
+   "family": "SEABORN",
+   "license_printed": "BSD-3",
+   "flag": "cvd-safe",
+   "direction": "to bottom",
+   "stops": [
+    "A5CD90",
+    "6DB290",
+    "44948F",
+    "24768B",
+    "215584",
+    "2C3172"
+   ],
+   "oklch_L_start": 80,
+   "oklch_L_end": 35,
+   "use": "health/medical UI, calm data panels"
+  },
+  {
+   "token": "mako",
+   "name": "Mako",
+   "family": "SEABORN",
+   "license_printed": "BSD-3",
+   "flag": "cvd-safe",
+   "direction": "to bottom",
+   "stops": [
+    "DEF5E5",
+    "60CEAC",
+    "3497A9",
+    "395D9C",
+    "382A54",
+    "0B0405"
+   ],
+   "oklch_L_start": 95,
+   "oklch_L_end": 12,
+   "use": "developer-tool dark backgrounds, terminals"
+  },
+  {
+   "token": "turbo",
+   "name": "Turbo",
+   "family": "GOOGLE AI",
+   "license_printed": "Apache-2.0",
+   "flag": "rainbow",
+   "direction": "to bottom",
+   "stops": [
+    "30123B",
+    "3E9BFE",
+    "46F884",
+    "E1DD37",
+    "F05B12",
+    "7A0403"
+   ],
+   "oklch_L_start": 25,
+   "oklch_L_end": 37,
+   "use": "depth maps, replacement for the old 'jet' rainbow"
+  }
+ ]
+}

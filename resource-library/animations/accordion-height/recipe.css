@@ -1,0 +1,10 @@
+/* Original - animate height auto via grid rows 0fr->1fr (no JS measurement). */
+.m-acc{border-radius:12px;background:var(--surface-2,#ecebe6);overflow:hidden}
+.m-acc__head{display:flex;justify-content:space-between;width:100%;padding:14px 16px;border:0;background:none;font:inherit;color:inherit;cursor:pointer;text-align:left}
+.m-acc__chev{transition:transform 260ms cubic-bezier(.2,.8,.2,1)}
+.m-acc[data-open="true"] .m-acc__chev{transform:rotate(180deg)}
+.m-acc__body{display:grid;grid-template-rows:0fr;transition:grid-template-rows 300ms cubic-bezier(.2,.8,.2,1)}
+.m-acc[data-open="true"] .m-acc__body{grid-template-rows:1fr}
+.m-acc__inner{overflow:hidden;min-height:0}.m-acc__inner>div{padding:0 16px 16px;opacity:0;transition:opacity 200ms}
+.m-acc[data-open="true"] .m-acc__inner>div{opacity:1;transition-delay:80ms}
+@media (prefers-reduced-motion:reduce){.m-acc__body,.m-acc__chev,.m-acc__inner>div{transition:none}}

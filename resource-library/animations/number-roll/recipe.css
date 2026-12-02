@@ -1,0 +1,5 @@
+/* Original - digit roll with blur + stagger. Each digit is a .m-digit>span. */
+.m-num{display:inline-flex;font-variant-numeric:tabular-nums;font-size:48px;font-weight:600;overflow:hidden;line-height:1.1}
+.m-digit{display:inline-block;animation:m-roll 520ms cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i)*45ms)}
+@keyframes m-roll{from{opacity:0;transform:translateY(60%);filter:blur(6px)}to{opacity:1;transform:none;filter:blur(0)}}
+@media (prefers-reduced-motion:reduce){.m-digit{animation:none}}

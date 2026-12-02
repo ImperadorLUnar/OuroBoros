@@ -1,0 +1,8 @@
+/* Original - modal with backdrop fade + scale. Uses <dialog>; no JS animation. */
+.m-modal{border:0;padding:24px;border-radius:20px;max-width:min(420px,calc(100vw - 32px));background:var(--surface,#fff);color:inherit;box-shadow:0 24px 64px rgb(0 0 0/.3);opacity:0;transform:scale(.94) translateY(8px);transition:opacity 180ms,transform 280ms cubic-bezier(.2,.9,.3,1.1),overlay 280ms allow-discrete,display 280ms allow-discrete}
+.m-modal[open]{opacity:1;transform:none}
+@starting-style{.m-modal[open]{opacity:0;transform:scale(.94) translateY(8px)}}
+.m-modal::backdrop{background:rgb(20 20 18/0);backdrop-filter:blur(0);transition:background 240ms,backdrop-filter 240ms,overlay 240ms allow-discrete,display 240ms allow-discrete}
+.m-modal[open]::backdrop{background:rgb(20 20 18/.45);backdrop-filter:blur(3px)}
+@starting-style{.m-modal[open]::backdrop{background:rgb(20 20 18/0);backdrop-filter:blur(0)}}
+@media (prefers-reduced-motion:reduce){.m-modal,.m-modal::backdrop{transition:none}}

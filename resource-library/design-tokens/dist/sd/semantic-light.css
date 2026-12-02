@@ -1,0 +1,20 @@
+/**
+ * Do not edit directly, this file was auto-generated.
+ */
+
+:root,[data-theme="light"] {
+  --semantic-light-bg: #f3f1ec;
+  --semantic-light-surface: #fbf6ed;
+  --semantic-light-surface-2: #edebe6;
+  --semantic-light-surface-3: #d9d7d2;
+  --semantic-light-border: #d9d7d2;
+  --semantic-light-ink: #1f1e1c;
+  --semantic-light-ink-muted: #4f5359;
+  --semantic-light-accent: #3a4fd1;
+  --semantic-light-accent-ink: #ffffff;
+  --semantic-light-accent-2: #e2664b;
+  --semantic-light-success: #5b7457;
+  --semantic-light-warning: #b27901;
+  --semantic-light-danger: #c23b3b;
+  --semantic-light-info: #3071a1;
+}

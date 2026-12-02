@@ -1,0 +1,283 @@
+{
+ "id": "palette.monablizuiux",
+ "name": "Palettes with Outfit (13 unique of 24 claimed)",
+ "author": "@MONABLIZUIUX",
+ "source_post": "https://x.com/MONABLIZUIUX/status/2127852566788640992",
+ "verification": "transcribed-from-image",
+ "verification_note": "The post claims 24 palettes; its 16 images contain 13 unique ramps (cards 01-04, 09-14, 17-19), one image that is identical to the 'Sea Glass 07/10' card of @UxDamini_ (same layout, name and hex - NOT counted here and not attributed to this author), and 2 repeated images (Ruby 01 and Jade 09 appear twice). Hex values and printed RGB of the base (500) were transcribed and cross-checked against image pixels; the base color of 10 of the 13 ramps equals a Tailwind CSS default shade (listed in 'base_equals_tailwind'; Ruby, Coral and Peach do not), but the complete ramps are not Tailwind's. Every card is labelled 'Outfit - Modern Clean Geometric'.",
+ "font": "Outfit",
+ "steps": [
+  50,
+  100,
+  200,
+  300,
+  400,
+  500,
+  600,
+  700,
+  800,
+  900
+ ],
+ "ramps": [
+  {
+   "token": "ruby",
+   "name": "Ruby",
+   "card": 1,
+   "base": 500,
+   "base_printed": "EB2A4A",
+   "base_equals_tailwind": null,
+   "hex": [
+    "FDEDF0",
+    "FAD3D9",
+    "F7AFBB",
+    "F38395",
+    "EF566F",
+    "EB2A4A",
+    "BA223D",
+    "8A1B30",
+    "5A1424",
+    "2A0D17"
+   ]
+  },
+  {
+   "token": "coral",
+   "name": "Coral",
+   "card": 2,
+   "base": 500,
+   "base_printed": "FF6B4A",
+   "base_equals_tailwind": null,
+   "hex": [
+    "FFF3F0",
+    "FFE0D9",
+    "FFC7BB",
+    "FFA895",
+    "FF896F",
+    "FF6B4A",
+    "CA553D",
+    "964030",
+    "612B24",
+    "2D1617"
+   ]
+  },
+  {
+   "token": "peach",
+   "name": "Peach",
+   "card": 3,
+   "base": 500,
+   "base_printed": "FF9E6B",
+   "base_equals_tailwind": null,
+   "hex": [
+    "FFF7F3",
+    "FFEBE0",
+    "FFDAC7",
+    "FFC6A8",
+    "FFB289",
+    "FF9E6B",
+    "CA7E57",
+    "965E43",
+    "613E30",
+    "2D1E1C"
+   ]
+  },
+  {
+   "token": "amber",
+   "name": "Amber",
+   "card": 4,
+   "base": 500,
+   "base_printed": "F59E0B",
+   "base_equals_tailwind": "amber-500",
+   "hex": [
+    "FEF7EB",
+    "FCEBCC",
+    "FBDAA4",
+    "F9C671",
+    "F7B23E",
+    "F59E0B",
+    "C27E0B",
+    "905E0C",
+    "5D3E0D",
+    "2B1E0E"
+   ]
+  },
+  {
+   "token": "jade",
+   "name": "Jade",
+   "card": 9,
+   "base": 500,
+   "base_printed": "0D9488",
+   "base_equals_tailwind": "teal-600",
+   "hex": [
+    "EBF6F5",
+    "CDE9E6",
+    "A4D7D2",
+    "72C0B9",
+    "3FAAA0",
+    "0D9488",
+    "0B766E",
+    "0A5854",
+    "093A3A",
+    "081D21"
+   ]
+  },
+  {
+   "token": "aqua",
+   "name": "Aqua",
+   "card": 10,
+   "base": 500,
+   "base_printed": "06B6D4",
+   "base_equals_tailwind": "cyan-500",
+   "hex": [
+    "EBF9FB",
+    "CBF0F6",
+    "A2E3EE",
+    "6ED4E5",
+    "3AC5DC",
+    "06B6D4",
+    "0691AA",
+    "066C80",
+    "074756",
+    "07222C"
+   ]
+  },
+  {
+   "token": "sky",
+   "name": "Sky",
+   "card": 11,
+   "base": 500,
+   "base_printed": "0EA5E9",
+   "base_equals_tailwind": "sky-500",
+   "hex": [
+    "EBF7FD",
+    "CDECFA",
+    "A5DDF6",
+    "72CAF2",
+    "40B7ED",
+    "0EA5E9",
+    "0C83BA",
+    "0B628C",
+    "0A405E",
+    "081F2F"
+   ]
+  },
+  {
+   "token": "ocean",
+   "name": "Ocean",
+   "card": 12,
+   "base": 500,
+   "base_printed": "2563EB",
+   "base_equals_tailwind": "blue-600",
+   "hex": [
+    "EDF2FD",
+    "D2DEFA",
+    "ADC4F7",
+    "80A4F3",
+    "5283EF",
+    "2563EB",
+    "1E4FBC",
+    "183C8D",
+    "12285E",
+    "0C1530"
+   ]
+  },
+  {
+   "token": "indigo",
+   "name": "Indigo",
+   "card": 13,
+   "base": 500,
+   "base_printed": "4F46E5",
+   "base_equals_tailwind": "indigo-600",
+   "hex": [
+    "F0F0FC",
+    "DAD8F9",
+    "BDBAF5",
+    "9893EF",
+    "736CEA",
+    "4F46E5",
+    "3F38B7",
+    "302B8A",
+    "211E5C",
+    "12112F"
+   ]
+  },
+  {
+   "token": "violet",
+   "name": "Violet",
+   "card": 14,
+   "base": 500,
+   "base_printed": "7C3AED",
+   "base_equals_tailwind": "violet-600",
+   "hex": [
+    "F4EFFD",
+    "E4D6FB",
+    "CEB5F8",
+    "B28CF4",
+    "9763F0",
+    "7C3AED",
+    "632FBD",
+    "4A248E",
+    "321A5F",
+    "190F30"
+   ]
+  },
+  {
+   "token": "rose",
+   "name": "Rose",
+   "card": 17,
+   "base": 500,
+   "base_printed": "EC4899",
+   "base_equals_tailwind": "pink-500",
+   "hex": [
+    "FDF0F6",
+    "FBD9EA",
+    "F7BAD8",
+    "F394C3",
+    "EF6EAE",
+    "EC4899",
+    "BB3A7B",
+    "8B2C5E",
+    "5A1F41",
+    "2A1123"
+   ]
+  },
+  {
+   "token": "blush",
+   "name": "Blush",
+   "card": 18,
+   "base": 500,
+   "base_printed": "F43F5E",
+   "base_equals_tailwind": "rose-500",
+   "hex": [
+    "FEEFF2",
+    "FCD7DD",
+    "FAB7C2",
+    "F88FA1",
+    "F6677F",
+    "F43F5E",
+    "C1334D",
+    "8F273C",
+    "5D1B2B",
+    "2B101A"
+   ]
+  },
+  {
+   "token": "crimson",
+   "name": "Crimson",
+   "card": 19,
+   "base": 500,
+   "base_printed": "DC2626",
+   "base_equals_tailwind": "red-600",
+   "hex": [
+    "FCEDED",
+    "F7D2D2",
+    "F1AEAE",
+    "EA8080",
+    "E35353",
+    "DC2626",
+    "AE1F21",
+    "81191C",
+    "541217",
+    "270C12"
+   ]
+  }
+ ]
+}
