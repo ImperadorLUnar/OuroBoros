@@ -1,0 +1,1 @@
+document.querySelectorAll('.m-squash').forEach(b => b.addEventListener('click', () => { b.classList.remove('is-hit'); void b.offsetWidth; b.classList.add('is-hit'); clearTimeout(b._t); b._t = setTimeout(() => b.classList.remove('is-hit'), 600); }));

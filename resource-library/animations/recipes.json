@@ -234,6 +234,26 @@
     "feature highlights",
     "testimonials"
    ]
+  },
+  {
+   "folder": "squash-press",
+   "name": "Squash & stretch press",
+   "description": "Click feedback with squash, overshoot and an expanding impact ring (anime-style). Transform/opacity only; reduced motion gets a short outline instead.",
+   "tags": [
+    "button",
+    "feedback",
+    "spring",
+    "anime",
+    "squash-stretch"
+   ],
+   "cost": "light",
+   "inspired_by": "Anime-style UI feedback (cf. Sakuga VFX, cited in a post); original CSS/JS, no code reused",
+   "post_handle": "0xPromptz",
+   "apps": [
+    "Primary buttons",
+    "Like/confirm actions",
+    "Playful onboarding"
+   ]
   }
  ]
 }

@@ -1,0 +1,10 @@
+/* Original - squash & stretch press with an impact ring (anime-style feedback). Compositor-only (transform/opacity).
+   Add class .is-hit on click (JS below), it removes itself. Reduced motion: no movement, only a short outline flash. */
+.m-squash{position:relative;display:inline-block;border:0;border-radius:999px;padding:12px 26px;font:600 15px system-ui;color:var(--accent-ink,#fff);background:var(--accent,#3a4fd1);cursor:pointer;transform-origin:50% 60%}
+.m-squash::after{content:"";position:absolute;inset:-2px;border-radius:inherit;border:2px solid var(--accent,#3a4fd1);opacity:0;pointer-events:none}
+.m-squash.is-hit{animation:m-squash 560ms cubic-bezier(.2,.8,.2,1)}
+.m-squash.is-hit::after{animation:m-ring 560ms cubic-bezier(.2,.8,.2,1)}
+@keyframes m-squash{0%{transform:scale(1,1)}18%{transform:scale(1.14,.82)}40%{transform:scale(.94,1.1)}64%{transform:scale(1.03,.97)}100%{transform:scale(1,1)}}
+@keyframes m-ring{0%{opacity:.9;transform:scale(.9)}100%{opacity:0;transform:scale(1.7,2.1)}}
+.m-squash:focus-visible{outline:2px solid var(--accent,#3a4fd1);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.m-squash.is-hit,.m-squash.is-hit::after{animation:none}.m-squash.is-hit{outline:2px solid currentColor;outline-offset:2px}}

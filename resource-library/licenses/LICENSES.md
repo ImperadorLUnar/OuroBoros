@@ -53,4 +53,16 @@ MIT (see `../LICENSE`): `animations/*`, `ui-components/*`, `catalog/*`, `tools/*
 | Scrolltide, Scroll Shaders | proprietary, paid (lifetime $299 and $239 offers seen 2026-12-02) | do not assume reuse rights beyond the plan |
 | Refero Styles, CTA Gallery, Footer Design | inspiration galleries; access model not stated | content belongs to its authors |
 
+### Added in run 5 (2026-12-02) - all referenced, none vendored
+| Resource group | License / terms | Notes |
+|---|---|---|
+| Sakuga VFX, line-art-animation, huashu-motion, cinetic, mg-styles-15, Manim, Motion Canvas, Find Skills / skills CLI, Liquid Glass UI | MIT | skills: review SKILL.md first |
+| **onetake** | **PolyForm Noncommercial 1.0.0** | **no commercial use**; the paid "onetake Pro" adds a commercial license (price not read) |
+| **Lemo-Opuscar** | per path: code MIT, films CC BY 4.0, docs/prompts CC BY-NC 4.0 | excluded from any license: six narration tracks, the "Clawd" character (Anthropic's), third-party logos/UI; films you make are yours |
+| HyperFrames | Apache-2.0 | HeyGen's hosted services are separate (terms not reviewed) |
+| Remotion Skills | no license file; falls under the Remotion license | free up to 3 employees, company license above |
+| **Garimpo** (post image: "ZapFlow OS") | MIT software | **legal/ToS risks**: Google Maps scraping + captcha workaround, unofficial WhatsApp client (Baileys), cold outreach (anti-spam, LGPD), AI messages written to look human; connected services cost money. Not legal advice |
+| liquid-glass UI | MIT | depends on @ui-sdk/* (licenses not read); the shadcn command pulls code from the author's domain |
+| skills.sh | directory | its install/star numbers are self-reported; Find Skills shows a Snyk warning |
+
 Rule of thumb for agents: if `license.commercial_use` is not `true`, ask the user before using a resource in a commercial project.

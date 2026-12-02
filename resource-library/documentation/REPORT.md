@@ -156,3 +156,39 @@ Adding 70 entries + Portuguese texts made the single `catalog/data.js` grow to 3
 - Tailwind equality checks were made with tailwindcss 3.4.19 in a scratch folder, not inside the library.
 - The WebGL shader was tested in headless Chromium with software rendering (SwiftShader); real-GPU and mobile-browser behaviour was not tested.
 - The other 11 of MONABLIZUIUX's 24 palettes are in thread replies that the public mirror does not return.
+
+
+---
+
+# Run 5 - 2026-12-02 (5 X links + 1 GitHub repository; 1 duplicate)
+
+## Input
+| Link | Result |
+|---|---|
+| @GaoShanZkk `2127793230221807797` | **Duplicate** (already analysed in run 4), skipped and recorded |
+| @0xPromptz | 17 repos: 11 new (Sakuga VFX, line-art-animation, huashu-motion, cinetic, onetake, Lemo-Opuscar, mg-styles-15, Manim, Motion Canvas, HyperFrames, Remotion Skills); 6 already known (Lottie, GSAP, Motion, anime.js, Remotion, FFmpeg) only got an "also cited in" note |
+| @RachidSettas | Find Skills (Vercel) + the `skills` CLI + skills.sh |
+| @bilalgursen777 | Liquid Glass UI (React, WebGL2) |
+| @mongarde_ + `github.com/matheusmongarde/garimpo` | the repository named in the user's list was cloned and inspected read-only (never executed): a prospecting + WhatsApp CRM system |
+
+## Numbers (cumulative)
+- Posts analysed: **26** (the garimpo repository is attached to @mongarde_'s post). Registry: **243 entries** (was 225): +18.
+- Status: 139 ready · 90 needs-setup · 14 reference-only. Cost: 194 light · 19 moderate · 30 heavy.
+- New original code: **`fx.glass-surface`** (CSS "liquid glass", opaque fallbacks for no `backdrop-filter`, `prefers-reduced-transparency` and more contrast) and **`anim.squash-press`** (squash & stretch with an impact ring).
+
+## What needs your attention
+- **onetake is NOT free for commercial use** (PolyForm Noncommercial 1.0.0; paid Pro for clients/businesses).
+- **Lemo-Opuscar** has per-path licenses (code MIT, films CC BY, docs/prompts CC BY-NC) and excludes the "Clawd" character (Anthropic's), six voice tracks and third-party logos.
+- **Garimpo** is MIT software, but it is built for cold outreach: it scrapes Google Maps with a browser (README mentions a captcha "warm-up"), can send WhatsApp through an unofficial client (Baileys), and one bundled skill tells the agent to write "like a real person typing on a phone". Spam rules, Google/WhatsApp terms and LGPD consent can apply. The library catalogs it as a reference and **does not run or recommend it for mass cold outreach**. No telemetry endpoint was seen; keys are stored AES-256-GCM encrypted; it ships blacklist/opt-out, pause, test mode and send limits. The post calls it ZapFlow OS while the repository is Garimpo v0.2.0; its "toll" (follow on X etc.) is not a license term.
+- **Find Skills**: the post's numbers match skills.sh (4.6M installs, 41.8K stars), but the page also shows a **Snyk "Warn"** the post does not mention, and a skill that installs other skills widens the supply-chain / prompt-injection surface.
+
+## Verification
+- Licenses read from each LICENSE file (13 repositories + garimpo); skills.sh page parsed for the Find Skills numbers and audits; garimpo grep for outbound hosts, `child_process`/`eval` and encryption (read-only).
+- **Tests:** `tools/test.mjs` **8,154 checks** (new: onetake must stay restricted/non-commercial, Lemo's exclusions, garimpo warning keywords, Find Skills' Snyk warning, "also cited in" notes, duplicate recorded, glass/squash accessibility fallbacks); `tools/browser-test.cjs` **82 checks** (new: glass blur, refraction toggle, pointer highlight, squash press lifecycle, drawers show the garimpo and onetake warnings). Lighthouse mobile: **EN 94 / PT 94 performance, 100/100/100**; `data.js` is **171 KB**, close to the 200 KB limit enforced by a test - the next growth step needs paging or virtualised cards.
+
+## Not done / limits
+- Garimpo, the skills and the libraries were **not installed or run**; no scraping or messaging was performed.
+- The post's link for garimpo (first comment) was not readable; the repository link came from your list.
+- Skills' SKILL.md and scripts were not reviewed; stars/forks could not be read (GitHub API blocked); videos not decoded.
+- The legal notes are general warnings, not legal advice; Brazilian (LGPD) and platform rules should be checked by someone qualified before any use.
+- The WebGL and glass effects were tested only in headless Chromium.

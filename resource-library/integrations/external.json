@@ -1692,7 +1692,10 @@
    "source": {
     "post": "https://x.com/Y0urDumble/status/2127464717589397954",
     "site": "https://gsap.com",
-    "repo": "https://github.com/greensock/GSAP"
+    "repo": "https://github.com/greensock/GSAP",
+    "also_cited_in": [
+     "https://x.com/0xPromptz/status/2127757184247230522"
+    ]
    },
    "install": "npm install gsap",
    "usage": "See gsap.com/docs",
@@ -1730,7 +1733,10 @@
    "source": {
     "post": "https://x.com/Y0urDumble/status/2127464717589397954",
     "site": "https://motion.dev",
-    "repo": "https://github.com/motiondivision/motion"
+    "repo": "https://github.com/motiondivision/motion",
+    "also_cited_in": [
+     "https://x.com/0xPromptz/status/2127757184247230522"
+    ]
    },
    "install": "npm install motion",
    "usage": "See motion.dev/docs",
@@ -1768,7 +1774,10 @@
    "source": {
     "post": "https://x.com/Y0urDumble/status/2127464717589397954",
     "site": "https://www.remotion.dev",
-    "repo": "https://github.com/remotion-dev/remotion"
+    "repo": "https://github.com/remotion-dev/remotion",
+    "also_cited_in": [
+     "https://x.com/0xPromptz/status/2127757184247230522"
+    ]
    },
    "install": "npm create video@latest   # scaffolds a project; review before running",
    "usage": "Skill available in this environment for Remotion best practices",
@@ -1806,7 +1815,10 @@
    "author": "Airbnb / Bodymovin",
    "source": {
     "post": "https://x.com/Y0urDumble/status/2127464717589397954",
-    "repo": "https://github.com/airbnb/lottie-web"
+    "repo": "https://github.com/airbnb/lottie-web",
+    "also_cited_in": [
+     "https://x.com/0xPromptz/status/2127757184247230522"
+    ]
    },
    "install": "npm install lottie-web",
    "usage": "See repo README",
@@ -2243,7 +2255,10 @@
    "source": {
     "post": "https://x.com/Y0urDumble/status/2127464717589397954",
     "site": "https://ffmpeg.org",
-    "repo": "https://github.com/FFmpeg/FFmpeg"
+    "repo": "https://github.com/FFmpeg/FFmpeg",
+    "also_cited_in": [
+     "https://x.com/0xPromptz/status/2127757184247230522"
+    ]
    },
    "install": "Use your OS package manager (e.g. apt install ffmpeg, brew install ffmpeg)",
    "usage": null,
@@ -2391,7 +2406,10 @@
    "source": {
     "post": "https://x.com/maxinspo/status/2127685286314275245",
     "site": "https://animejs.com/easing-editor",
-    "repo": "https://github.com/juliangarnier/anime"
+    "repo": "https://github.com/juliangarnier/anime",
+    "also_cited_in": [
+     "https://x.com/0xPromptz/status/2127757184247230522"
+    ]
    },
    "install": "npm install animejs",
    "usage": "See animejs.com/documentation",
@@ -3399,6 +3417,634 @@
     "Reference for footer design"
    ],
    "notes": "Pricing/access model not stated on the pages read."
+  },
+  {
+   "id": "kit.sakuga-vfx",
+   "name": "Sakuga VFX",
+   "type": "ui-kit",
+   "category": "integrations",
+   "description": "Ordinary UI controls (button, toggle…) that react like anime: squash and overshoot on springs plus drawn effects (smoke puffs, impact bursts, crystal chips, slashes, rings) with manga sound-effect lettering; installable with the shadcn CLI; README says no dependencies and no build step.",
+   "tags": [
+    "react",
+    "shadcn",
+    "anime",
+    "micro-interactions",
+    "effects"
+   ],
+   "author": "finktheartist",
+   "source": {
+    "post": "https://x.com/0xPromptz/status/2127757184247230522",
+    "repo": "https://github.com/finktheartist/sakuga-vfx"
+   },
+   "files": [],
+   "dependencies": [],
+   "install": "npx shadcn add finktheartist/sakuga-vfx/button",
+   "usage": null,
+   "license": {
+    "spdx": "MIT",
+    "class": "open-source",
+    "commercial_use": true,
+    "notes": "MIT (LICENSE read 2026-12-02). README: 'No dependencies, no build step for you, MIT licensed'."
+   },
+   "pricing": "free",
+   "cost_class": "moderate",
+   "cost_basis": "estimate (role); measure in the target project",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-license-file",
+   "applications": [
+    "Playful buttons and toggles"
+   ],
+   "notes": "Original lightweight alternative for the squash feedback: anim.squash-press."
+  },
+  {
+   "id": "lib.line-art-animation",
+   "name": "line-art-animation",
+   "type": "library",
+   "category": "integrations",
+   "description": "Agent plugin and small TypeScript library for animated line-art SVG components: ink-on-paper figures that walk, ride and react, in scenes from day to night; drawn live in SVG and responsive to the pointer.",
+   "tags": [
+    "svg",
+    "illustration",
+    "animation",
+    "agent-plugin"
+   ],
+   "author": "JDhruv14",
+   "source": {
+    "post": "https://x.com/0xPromptz/status/2127757184247230522",
+    "repo": "https://github.com/JDhruv14/line-art-animation"
+   },
+   "files": [],
+   "dependencies": [],
+   "install": "npm install   # plus: claude plugin marketplace add \"$PWD\" (see README)",
+   "usage": null,
+   "license": {
+    "spdx": "MIT",
+    "class": "open-source",
+    "commercial_use": true,
+    "notes": "MIT (LICENSE read 2026-12-02)."
+   },
+   "pricing": "free",
+   "cost_class": "moderate",
+   "cost_basis": "estimate (role); measure in the target project",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-license-file",
+   "applications": [
+    "Illustrated hero scenes"
+   ],
+   "notes": "package.json 0.1.0 (early version)."
+  },
+  {
+   "id": "ai-skill.huashu-motion",
+   "name": "huashu-motion",
+   "type": "ai-skill",
+   "category": "ai-skills",
+   "description": "Agent skill that makes product launch films: reads your product, proposes three directions, writes the film and its own music, then opens an in-browser editor where you click a frame to request a change; README in Chinese and English.",
+   "tags": [
+    "video",
+    "motion-graphics",
+    "music",
+    "agent-skill",
+    "claude-code"
+   ],
+   "author": "alchaincyf",
+   "source": {
+    "post": "https://x.com/0xPromptz/status/2127757184247230522",
+    "repo": "https://github.com/alchaincyf/huashu-motion"
+   },
+   "files": [],
+   "dependencies": [],
+   "install": "npx skills add alchaincyf/huashu-motion",
+   "usage": null,
+   "license": {
+    "spdx": "MIT",
+    "class": "open-source",
+    "commercial_use": true,
+    "notes": "MIT (LICENSE read 2026-12-02). v0.6.1. SECURITY: installing an agent skill gives it instructions that run with your agent's permissions - read SKILL.md and any scripts before installing (only README and LICENSE were read in this run)."
+   },
+   "pricing": "free",
+   "cost_class": "heavy",
+   "cost_basis": "estimate (role); measure in the target project",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-license-file",
+   "applications": [
+    "Product launch films"
+   ]
+  },
+  {
+   "id": "ai-skill.cinetic",
+   "name": "cinetic",
+   "type": "ai-skill",
+   "category": "ai-skills",
+   "description": "Agent skill that makes launch films, update videos and motion design from code, directed by your coding agent; the author's own launch video was made with it.",
+   "tags": [
+    "video",
+    "motion-graphics",
+    "agent-skill"
+   ],
+   "author": "Leonxlnx",
+   "source": {
+    "post": "https://x.com/0xPromptz/status/2127757184247230522",
+    "repo": "https://github.com/Leonxlnx/cinetic"
+   },
+   "files": [],
+   "dependencies": [],
+   "install": "npx skills add Leonxlnx/cinetic",
+   "usage": null,
+   "license": {
+    "spdx": "MIT",
+    "class": "open-source",
+    "commercial_use": true,
+    "notes": "MIT (LICENSE read 2026-12-02). SECURITY: installing an agent skill gives it instructions that run with your agent's permissions - read SKILL.md and any scripts before installing (only README and LICENSE were read in this run)."
+   },
+   "pricing": "free",
+   "cost_class": "heavy",
+   "cost_basis": "estimate (role); measure in the target project",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-license-file",
+   "applications": [
+    "Product trailers and update videos"
+   ]
+  },
+  {
+   "id": "ai-skill.onetake",
+   "name": "onetake",
+   "type": "ai-skill",
+   "category": "ai-skills",
+   "description": "Claude agent skill for product-launch films, teasers and feature demos where every beat grows out of the previous one: one continuous take instead of a stack of scenes.",
+   "tags": [
+    "video",
+    "motion-graphics",
+    "agent-skill",
+    "noncommercial"
+   ],
+   "author": "feitangyuan",
+   "source": {
+    "post": "https://x.com/0xPromptz/status/2127757184247230522",
+    "repo": "https://github.com/feitangyuan/onetake",
+    "site": "https://onetakemotion.com"
+   },
+   "files": [],
+   "dependencies": [],
+   "install": "git clone https://github.com/feitangyuan/onetake.git ~/.claude/skills/onetake   # writes into your home skills folder",
+   "usage": null,
+   "license": {
+    "spdx": "PolyForm-Noncommercial-1.0.0",
+    "class": "restricted",
+    "commercial_use": false,
+    "notes": "NOT free for commercial work: PolyForm Noncommercial 1.0.0 allows only personal, educational, research and other noncommercial use. Making films for clients or a business needs the paid 'onetake Pro' commercial license (onetakemotion.com, price not read). LICENSE read 2026-12-02. SECURITY: installing an agent skill gives it instructions that run with your agent's permissions - read SKILL.md and any scripts before installing (only README and LICENSE were read in this run)."
+   },
+   "pricing": "freemium",
+   "cost_class": "heavy",
+   "cost_basis": "estimate (role); measure in the target project",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-license-file",
+   "applications": [
+    "Personal/educational motion films"
+   ],
+   "notes": "Do not use in client or business work without the Pro license."
+  },
+  {
+   "id": "ai-skill.lemo-opuscar",
+   "name": "Lemo-Opuscar",
+   "type": "ai-skill",
+   "category": "ai-skills",
+   "description": "Claude Code plugin with 99 film styles (the post and README say 99; count not verified): each style ships a prompt and a demo film made entirely in code on a shared toolkit (playwright-core, three); README asks for Claude Fable/Opus/Sonnet at high effort.",
+   "tags": [
+    "video",
+    "film-styles",
+    "three",
+    "agent-skill",
+    "claude-code"
+   ],
+   "author": "lemomo-ai",
+   "source": {
+    "post": "https://x.com/0xPromptz/status/2127757184247230522",
+    "repo": "https://github.com/lemomo-ai/Lemo-Opuscar"
+   },
+   "files": [],
+   "dependencies": [],
+   "install": "claude plugin marketplace add lemomo-ai/lemo-opuscar   # then: claude plugin install lemo-opuscar@lemolab",
+   "usage": null,
+   "license": {
+    "spdx": "MIT (code) + CC BY 4.0 (films) + CC BY-NC 4.0 (docs/prompts) + exclusions",
+    "class": "mixed",
+    "commercial_use": null,
+    "notes": "License depends on the PATH: code (core/, tools/, plugin/, demo code) MIT; demo films, posters and stills CC BY 4.0; every Markdown file and the image-generation prompts CC BY-NC 4.0 (noncommercial) - the file adds a separate permission for docs that was not read in full; films you make with the library are yours, commercial included. EXCLUDED from any license: six narration voice tracks (Edge TTS / Doubao TTS terms), the 'Clawd' character (Anthropic's design and name) and all third-party logos/UI/trademarks shown in the demos. Read LICENSE and each demo's CREDITS before reuse (read 2026-12-02). SECURITY: installing an agent skill gives it instructions that run with your agent's permissions - read SKILL.md and any scripts before installing (only README and LICENSE were read in this run)."
+   },
+   "pricing": "free",
+   "cost_class": "heavy",
+   "cost_basis": "estimate (role); measure in the target project",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-license-file",
+   "applications": [
+    "Film-style references for agent-made videos"
+   ],
+   "notes": "The README claims '20,000 stars' and a gallery site; not verified (GitHub API blocked)."
+  },
+  {
+   "id": "prompt-pack.mg-styles-15",
+   "name": "15 Motion Design Styles (mg-styles-15)",
+   "type": "prompt-pack",
+   "category": "ai-skills",
+   "description": "15 motion-design styles, one 10-second film each, made by Claude Opus 5.5 writing code; every film ships its style notes, full prompt and complete source (d3, three, simplex-noise, opentype.js, puppeteer-core, topojson-client; Python requirements).",
+   "tags": [
+    "motion-design",
+    "prompts",
+    "three",
+    "d3",
+    "video"
+   ],
+   "author": "Vincentwei1021",
+   "source": {
+    "post": "https://x.com/0xPromptz/status/2127757184247230522",
+    "repo": "https://github.com/Vincentwei1021/mg-styles-15"
+   },
+   "files": [],
+   "dependencies": [],
+   "install": "npm install && pip install -r requirements.txt   # review first",
+   "usage": null,
+   "license": {
+    "spdx": "MIT",
+    "class": "open-source",
+    "commercial_use": true,
+    "notes": "MIT (LICENSE read 2026-12-02). Third-party material used inside demos may carry its own terms."
+   },
+   "pricing": "free",
+   "cost_class": "heavy",
+   "cost_basis": "estimate (role); measure in the target project",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-license-file",
+   "applications": [
+    "Prompt references for motion-graphics styles"
+   ]
+  },
+  {
+   "id": "lib.manim",
+   "name": "Manim (Community Edition)",
+   "type": "library",
+   "category": "integrations",
+   "description": "Python animation engine for explanatory math videos, as used by 3Blue1Brown; maintained by the community.",
+   "tags": [
+    "python",
+    "math",
+    "video",
+    "animation"
+   ],
+   "author": "ManimCommunity",
+   "source": {
+    "post": "https://x.com/0xPromptz/status/2127757184247230522",
+    "repo": "https://github.com/ManimCommunity/manim",
+    "site": "https://www.manim.community"
+   },
+   "files": [],
+   "dependencies": [],
+   "install": "pip install manim   # system deps: ffmpeg, Cairo, Pango (see docs)",
+   "usage": null,
+   "license": {
+    "spdx": "MIT",
+    "class": "open-source",
+    "commercial_use": true,
+    "notes": "MIT (LICENSE read 2026-12-02). Copyright (c) 2018 3Blue1Brown LLC (LICENSE read)."
+   },
+   "pricing": "free",
+   "cost_class": "heavy",
+   "cost_basis": "estimate (role); measure in the target project",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-license-file",
+   "applications": [
+    "Educational and math animations"
+   ]
+  },
+  {
+   "id": "lib.motion-canvas",
+   "name": "Motion Canvas",
+   "type": "library",
+   "category": "integrations",
+   "description": "TypeScript library that uses generators to program animations, plus a real-time preview editor; made for informative vector animations synchronized with voice-overs.",
+   "tags": [
+    "typescript",
+    "vector",
+    "animation",
+    "video"
+   ],
+   "author": "motion-canvas",
+   "source": {
+    "post": "https://x.com/0xPromptz/status/2127757184247230522",
+    "repo": "https://github.com/motion-canvas/motion-canvas",
+    "site": "https://motioncanvas.io"
+   },
+   "files": [],
+   "dependencies": [],
+   "install": "npm init @motion-canvas@latest   # per its docs; review first",
+   "usage": null,
+   "license": {
+    "spdx": "MIT",
+    "class": "open-source",
+    "commercial_use": true,
+    "notes": "MIT (LICENSE read 2026-12-02)."
+   },
+   "pricing": "free",
+   "cost_class": "heavy",
+   "cost_basis": "estimate (role); measure in the target project",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-license-file",
+   "applications": [
+    "Explainer animations in code"
+   ]
+  },
+  {
+   "id": "tool.hyperframes",
+   "name": "HyperFrames (HeyGen)",
+   "type": "tool",
+   "category": "integrations",
+   "description": "Open-source AI video editor: write HTML, render video, built for agents; desktop app plus agent skills ('npx skills add heygen-com/hyperframes').",
+   "tags": [
+    "video",
+    "html",
+    "agents",
+    "renderer"
+   ],
+   "author": "heygen-com",
+   "source": {
+    "post": "https://x.com/0xPromptz/status/2127757184247230522",
+    "repo": "https://github.com/heygen-com/hyperframes"
+   },
+   "files": [],
+   "dependencies": [],
+   "install": "npx skills add heygen-com/hyperframes   # or download the app (see README)",
+   "usage": null,
+   "license": {
+    "spdx": "Apache-2.0",
+    "class": "open-source",
+    "commercial_use": true,
+    "notes": "Apache-2.0 (LICENSE read 2026-12-02). HeyGen also operates paid hosted services around HyperFrames; their terms and prices were not reviewed."
+   },
+   "pricing": "freemium",
+   "cost_class": "heavy",
+   "cost_basis": "estimate (role); measure in the target project",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-license-file",
+   "applications": [
+    "HTML-to-video pipelines"
+   ]
+  },
+  {
+   "id": "ai-skill.remotion-skills",
+   "name": "Remotion Agent Skills",
+   "type": "ai-skill",
+   "category": "ai-skills",
+   "description": "Official Remotion skills with best practices for working in Remotion projects (Claude Code, Codex, Cursor, Kimi Code, OpenCode); installed by 'npx remotion skills add'.",
+   "tags": [
+    "remotion",
+    "video",
+    "agent-skill"
+   ],
+   "author": "remotion-dev",
+   "source": {
+    "post": "https://x.com/0xPromptz/status/2127757184247230522",
+    "repo": "https://github.com/remotion-dev/skills",
+    "site": "https://www.remotion.dev"
+   },
+   "files": [],
+   "dependencies": [],
+   "install": "npx remotion skills add   # inside a Remotion project (or npx skills add remotion-dev/skills)",
+   "usage": null,
+   "license": {
+    "spdx": "Remotion License (no separate file)",
+    "class": "free+paid",
+    "commercial_use": null,
+    "notes": "No LICENSE file in remotion-dev/skills (the package lives inside the Remotion monorepo); the Remotion license is the safest assumption - see lib.remotion: free for individuals and companies up to 3 employees, company license above that. Verify before commercial use. SECURITY: installing an agent skill gives it instructions that run with your agent's permissions - read SKILL.md and any scripts before installing (only README and LICENSE were read in this run)."
+   },
+   "pricing": "freemium",
+   "cost_class": "light",
+   "cost_basis": "estimate (role); measure in the target project",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-readme",
+   "applications": [
+    "Teaching an agent to use Remotion correctly"
+   ]
+  },
+  {
+   "id": "ai-skill.find-skills",
+   "name": "Find Skills (Vercel)",
+   "type": "ai-skill",
+   "category": "ai-skills",
+   "description": "Skill that lets the agent search for and install other agent skills for a task (ranking by installs, stars and publisher reputation); from vercel-labs/skills. The post (Chinese) claims #1 on skills.sh with 4.6M installs and 41K+ stars.",
+   "tags": [
+    "agent-skill",
+    "discovery",
+    "skills-cli",
+    "vercel"
+   ],
+   "author": "vercel-labs",
+   "source": {
+    "post": "https://x.com/RachidSettas/status/2127787304614084966",
+    "repo": "https://github.com/vercel-labs/skills",
+    "site": "https://skills.sh/vercel-labs/skills/find-skills"
+   },
+   "files": [],
+   "dependencies": [],
+   "install": "npx skills add https://github.com/vercel-labs/skills --skill find-skills -g   # -g = user-level (global) skills folder",
+   "usage": null,
+   "license": {
+    "spdx": "MIT",
+    "class": "open-source",
+    "commercial_use": true,
+    "notes": "MIT (LICENSE read 2026-12-02). skills.sh page read 2026-12-02: Installs 4.6M, GitHub stars 41.8K (matches the post); security audits shown: Gen Agent Trust Hub Pass, Socket Pass, Snyk WARN (the post does not mention the warning). SECURITY: installing an agent skill gives it instructions that run with your agent's permissions - read SKILL.md and any scripts before installing (only README and LICENSE were read in this run). EXTRA RISK: a skill that lets the agent install other skills by itself widens the supply-chain and prompt-injection surface - require your approval before every install."
+   },
+   "pricing": "free",
+   "cost_class": "light",
+   "cost_basis": "estimate (role); measure in the target project",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-license-file",
+   "applications": [
+    "Discovering skills for a task"
+   ],
+   "notes": "The 'strongly recommended' framing in the post is the author's opinion; treat auto-installation with care."
+  },
+  {
+   "id": "tool.skills-cli",
+   "name": "skills (open agent skills CLI)",
+   "type": "tool",
+   "category": "integrations",
+   "description": "The CLI behind 'npx skills add': installs reusable agent skills (SKILL.md folders) into 75+ agents (per README) such as Claude Code, Codex, Cursor and OpenCode; npm package 'skills' v1.10.0 by Vercel.",
+   "tags": [
+    "cli",
+    "agent-skills",
+    "npm",
+    "vercel"
+   ],
+   "author": "vercel-labs",
+   "source": {
+    "post": "https://x.com/RachidSettas/status/2127787304614084966",
+    "repo": "https://github.com/vercel-labs/skills",
+    "site": "https://skills.sh"
+   },
+   "files": [],
+   "dependencies": [],
+   "install": "npx skills add <owner/repo> [--skill name] [-a agent] [-g]",
+   "usage": null,
+   "license": {
+    "spdx": "MIT",
+    "class": "open-source",
+    "commercial_use": true,
+    "notes": "MIT. 3 direct dependencies (nostics, tar, yaml). It downloads skill files from the repositories you name and writes them into agent skill folders (global with -g): only add skills from sources you have reviewed."
+   },
+   "pricing": "free",
+   "cost_class": "light",
+   "cost_basis": "estimate (role); measure in the target project",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-registry",
+   "applications": [
+    "Installing and removing agent skills"
+   ]
+  },
+  {
+   "id": "site.skills-sh",
+   "name": "skills.sh",
+   "type": "website",
+   "category": "integrations",
+   "description": "Directory and leaderboard of agent skills with install counts, repository stars and security-audit badges (Gen Agent Trust Hub, Socket, Snyk).",
+   "tags": [
+    "directory",
+    "agent-skills",
+    "leaderboard"
+   ],
+   "author": null,
+   "source": {
+    "post": "https://x.com/RachidSettas/status/2127787304614084966",
+    "site": "https://skills.sh"
+   },
+   "files": [],
+   "dependencies": [],
+   "install": null,
+   "usage": null,
+   "license": {
+    "spdx": "n/a",
+    "class": "unspecified",
+    "commercial_use": null,
+    "notes": "Directory site; each skill has its own license. Install and star counts are self-reported by the site and were read 2026-12-02."
+   },
+   "pricing": "free",
+   "cost_class": "light",
+   "cost_basis": "estimate (role); measure in the target project",
+   "mobile_ok": null,
+   "status": "ready",
+   "origin": "third-party-reference",
+   "verification": "verified-site-reachable",
+   "applications": [
+    "Finding skills and checking their audits"
+   ]
+  },
+  {
+   "id": "kit.liquid-glass",
+   "name": "Liquid Glass UI (React)",
+   "type": "ui-kit",
+   "category": "integrations",
+   "description": "Glass components for React drawn in WebGL2 with spring behaviour from UI SDK (@ui-sdk/core, @ui-sdk/react); named by what they do (press, merge, travel, flow, drag, hold); install via the shadcn registry of the author's domain or an agent skill; has an llms.txt for AI.",
+   "tags": [
+    "react",
+    "webgl2",
+    "glass",
+    "spring",
+    "shadcn"
+   ],
+   "author": "bilalgursen",
+   "source": {
+    "post": "https://x.com/bilalgursen777/status/2127767016107102455",
+    "repo": "https://github.com/bilalgursen/liquid-glass",
+    "site": "https://liquidglass.onemorethink.dev"
+   },
+   "files": [],
+   "dependencies": [],
+   "install": "npx shadcn@latest add https://liquidglass.onemorethink.dev/r/liquid-glass.json   # pulls code from the author's domain: review it",
+   "usage": null,
+   "license": {
+    "spdx": "MIT",
+    "class": "open-source",
+    "commercial_use": true,
+    "notes": "MIT (LICENSE read 2026-12-02). Depends on @ui-sdk/core and @ui-sdk/react (their licenses were not read). The shadcn command downloads code from the author's own domain."
+   },
+   "pricing": "free",
+   "cost_class": "heavy",
+   "cost_basis": "estimate (role); measure in the target project",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-license-file",
+   "applications": [
+    "Showpiece glass UI on capable devices"
+   ],
+   "notes": "WebGL2 glass is GPU-heavy: lazy-load it and keep a fallback. Light CSS alternative: fx.glass-surface (original)."
+  },
+  {
+   "id": "app.garimpo",
+   "name": "Garimpo (post image calls it 'ZapFlow OS')",
+   "type": "app",
+   "category": "systems",
+   "description": "Open-source prospecting and WhatsApp-CRM system (Next.js 16 + Prisma + SQLite/Postgres): finds businesses on Google Maps, builds HTML previews, chats on WhatsApp (QR/Baileys, Evolution, Meta or Z-API), answers with AI (Claude, GPT, Gemini, Grok, DeepSeek, OpenRouter, local models) and voice, runs a sales funnel and charges via Pix, Mercado Pago, Stripe or Asaas; exposes a full /api/v1 and ships 8 sales skills. The post (Portuguese) calls it a free 0800 WhatsApp CRM; the author's 'toll' is following him on X and similar promotion links (not a license condition).",
+   "tags": [
+    "crm",
+    "whatsapp",
+    "prospecting",
+    "nextjs",
+    "prisma",
+    "ai-agents",
+    "self-hosted"
+   ],
+   "author": "matheusmongarde",
+   "source": {
+    "post": "https://x.com/mongarde_/status/2128070112502599954",
+    "repo": "https://github.com/matheusmongarde/garimpo"
+   },
+   "files": [],
+   "dependencies": [],
+   "install": "git clone https://github.com/matheusmongarde/garimpo.git && cd garimpo && npm install && npm run setup && npm run tudo   # Node >= 20.19; DO NOT run before reading the legal risks in the license notes",
+   "usage": "Opens at http://localhost:3000; docker compose and PM2 examples in the README",
+   "license": {
+    "spdx": "MIT",
+    "class": "open-source",
+    "commercial_use": true,
+    "notes": "MIT (LICENSE read 2026-12-02; package.json 0.2.0). OPERATIONAL AND LEGAL RISKS (read before any use): (1) the 'Rastro' service scrapes Google Maps with a real browser (Playwright) and the README tells you to 'warm up' the browser profile when Google asks for a captcha - scraping Google Maps conflicts with Google's terms and the captcha workaround is anti-bot evasion; (2) WhatsApp sending can use Baileys (an UNOFFICIAL WhatsApp Web client, risk of number bans and breach of WhatsApp's terms), Evolution API, Z-API or the official Meta API; (3) the product is built for COLD outreach ('mensagens frias'): unsolicited marketing messages can breach anti-spam rules and Brazil's LGPD (consent/legal basis) - check the law and prefer opted-in contacts and the official Meta API; (4) skill 01 tells the agent to rewrite messages 'like a real person typing on the phone' - disclose automation/AI where required; (5) it stores third-party API keys (encrypted with AES-256-GCM using APP_SECRET) and can spend money on AI, voice, payments and WhatsApp APIs - set the daily spending cap ('Travas'). Positive: it ships a blacklist/opt-out ('lista negra', cross-channel), pause, test mode, daily send limits and send windows. This is not legal advice."
+   },
+   "pricing": "free",
+   "cost_class": "heavy",
+   "cost_basis": "estimate (role); measure in the target project",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-from-repo-readonly",
+   "applications": [
+    "Studying a complete Next.js app with a plugin/skill architecture",
+    "Self-hosted CRM for opted-in customers (with the official Meta API)"
+   ],
+   "notes": "Software is free; the services it connects to are not (AI tokens, ElevenLabs, WhatsApp providers, Meta conversation fees, payment fees). Read-only inspection: README, package.json, Dockerfile/compose, scripts, .env.example, skills; the code was NOT executed. Outbound hosts in the code are the integrations (OpenAI, Anthropic, Google, Meta Graph, Stripe, Mercado Pago, Asaas, ElevenLabs, Resend, OpenRouter) plus promo links; no telemetry endpoint was seen in a grep of src/, servicos/ and scripts/. `npm install` runs a postinstall script (scripts/db.mjs --gerar) and `npm run setup/tudo` run npm commands and download voice models from github.com/k2-fsa/sherpa-onnx releases. 12 MB, 252 files, last commit 2026-11-30."
   }
  ]
 }

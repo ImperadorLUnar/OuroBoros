@@ -400,6 +400,78 @@
     "pair.crypto-display"
    ],
    "limits": "Brand-font attributions are the author's claims, not verified; brand palettes read from small labels. 4 of the 6 are paid or proprietary (reference-only)."
+  },
+  {
+   "id": "src.0xpromptz.2127757184247230522",
+   "author": "@0xPromptz",
+   "url": "https://x.com/0xPromptz/status/2127757184247230522",
+   "posted": "2026-12-01",
+   "type": "text (17 GitHub repo links) + 1 video",
+   "accessed": true,
+   "summary": "'17 GitHub repos' for animation and video with Claude: Sakuga VFX, line-art-animation, huashu-motion, cinetic, onetake, Lemo-Opuscar, mg-styles-15, Lottie, Manim, Motion Canvas, GSAP, Motion, anime.js, HyperFrames, Remotion, Remotion Skills, FFmpeg.",
+   "resources": [
+    "kit.sakuga-vfx",
+    "lib.line-art-animation",
+    "ai-skill.huashu-motion",
+    "ai-skill.cinetic",
+    "ai-skill.onetake",
+    "ai-skill.lemo-opuscar",
+    "prompt-pack.mg-styles-15",
+    "lib.lottie-web",
+    "lib.manim",
+    "lib.motion-canvas",
+    "lib.gsap",
+    "lib.motion",
+    "lib.animejs",
+    "tool.hyperframes",
+    "lib.remotion",
+    "ai-skill.remotion-skills",
+    "tool.ffmpeg",
+    "anim.squash-press"
+   ],
+   "limits": "6 of the 17 were already in the library (Lottie, GSAP, Motion, anime.js, Remotion, FFmpeg) and only got an 'also cited in' note. Only LICENSE and README were read; nothing installed. onetake is NONCOMMERCIAL (PolyForm) and Lemo-Opuscar has per-path licenses. The quoted post about 'Fable 5.2 films' was not analysed. Video not decoded."
+  },
+  {
+   "id": "src.rachidsettas.2127787304614084966",
+   "author": "@RachidSettas",
+   "url": "https://x.com/RachidSettas/status/2127787304614084966",
+   "posted": "2026-12-01",
+   "type": "text in Chinese (1 skill) ",
+   "accessed": true,
+   "summary": "Recommends installing only one skill: Find Skills by Vercel, which finds and installs other skills; claims 4.6M installs, #1 on the skills.sh ranking and 41K+ GitHub stars; install command 'npx skills add https://github.com/vercel-labs/skills --skill find-skills -g'.",
+   "resources": [
+    "ai-skill.find-skills",
+    "tool.skills-cli",
+    "site.skills-sh"
+   ],
+   "limits": "Install and star numbers match the skills.sh page read on 2026-12-02 (4.6M, 41.8K), but the page also shows a Snyk 'Warn' audit that the post does not mention. 'You should install only this one' is an opinion; auto-installing skills is a supply-chain risk."
+  },
+  {
+   "id": "src.bilalgursen777.2127767016107102455",
+   "author": "@bilalgursen777",
+   "url": "https://x.com/bilalgursen777/status/2127767016107102455",
+   "posted": "2026-12-01",
+   "type": "text + 1 video",
+   "accessed": true,
+   "summary": "Open-source Liquid Glass in React: fluid glass effect with springs, built on UI SDK; demo site and GitHub repo.",
+   "resources": [
+    "kit.liquid-glass",
+    "fx.glass-surface"
+   ],
+   "limits": "Repo license and README read (MIT, WebGL2, depends on @ui-sdk); the demo site was not exercised; video not decoded."
+  },
+  {
+   "id": "src.mongarde.2128070112502599954",
+   "author": "@mongarde_",
+   "url": "https://x.com/mongarde_/status/2128070112502599954",
+   "posted": "2026-12-02",
+   "type": "text in Portuguese + 1 image",
+   "accessed": true,
+   "summary": "Announces a free, open-source 'WhatsApp CRM 0800' (image title: ZapFlow OS): automatic replies, AI agents with your own key, sales funnel, Pix billing, Google Calendar/Meet, official Meta API or QR code; the repository link is the user's matheusmongarde/garimpo.",
+   "resources": [
+    "app.garimpo"
+   ],
+   "limits": "The post's link (first comment) was not readable; the repository named garimpo was inspected read-only (README, package.json, Docker, scripts, .env.example, skills) and not executed. The post's product name (ZapFlow OS) differs from the repository name (Garimpo v0.2.0). Legal/ToS risks documented in the entry."
   }
  ],
  "inaccessible": [
@@ -418,6 +490,11 @@
    "url": "https://x.com/RealMarvelX/status/2127765950774550834",
    "same_as": "src.viktoroddy.2127568531659330044",
    "note": "Same 7 sites in the same order as @viktoroddy's post (MotionSites, 60fps, MotionSites Studio, Retouche, Curated Design, Fontshare, Spline); skipped on 2026-12-02, nothing re-added."
+  },
+  {
+   "url": "https://x.com/GaoShanZkk/status/2127793230221807797?a=zit7lLBFegQ3aplgf0I&s=19",
+   "same_as": "src.gaoshanzkk.2127793230221807797",
+   "note": "Submitted again on 2026-12-02 with a different tracking query; same status id - skipped, nothing re-added."
   }
  ]
 }

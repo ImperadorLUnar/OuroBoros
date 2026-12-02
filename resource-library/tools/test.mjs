@@ -161,4 +161,22 @@ for (const id of ['model.hunyuan3d-2', 'lib.remotion', 'model.flux', 'lib.gsap',
   ok(fs.readFileSync(path.join(ROOT, 'shaders/fluid-gradient/recipe.js'), 'utf8').includes('visibilitychange') && fs.readFileSync(path.join(ROOT, 'shaders/fluid-gradient/recipe.js'), 'utf8').includes('IntersectionObserver'), 'shader must pause when hidden/offscreen');
 }
 
+// 13. run-5: license restrictions and risk notes that must never be lost
+{
+  const byId = new Map(reg.resources.map(r => [r.id, r]));
+  const one = byId.get('ai-skill.onetake'); ok(one && one.license.class === 'restricted' && one.license.commercial_use === false && /Noncommercial/i.test(one.license.spdx) && /Pro/.test(one.license.notes), 'onetake must be restricted, NOT commercial (PolyForm Noncommercial) and mention the Pro license');
+  const lm = byId.get('ai-skill.lemo-opuscar'); ok(lm && lm.license.class === 'mixed' && /CC BY-NC/.test(lm.license.notes) && /Clawd/.test(lm.license.notes) && /EXCLUDED/.test(lm.license.notes), 'lemo-opuscar must list per-path licenses and the Clawd/voice exclusions');
+  const g = byId.get('app.garimpo'); ok(g && g.type === 'app', 'app.garimpo must exist as type app');
+  for (const k of ['Google', 'Baileys', 'UNOFFICIAL', 'LGPD', 'cold', 'not legal advice', 'captcha', 'API keys']) ok(g && g.license.notes.toLowerCase().includes(k.toLowerCase()), `app.garimpo license notes must mention "${k}"`);
+  ok(g && g.pricing === 'free' && /services it connects to are not/i.test(g.notes), 'garimpo: software free but connected services cost money (must say so)');
+  const fs_ = byId.get('ai-skill.find-skills'); ok(fs_ && /Snyk WARN/.test(fs_.license.notes) && /EXTRA RISK/.test(fs_.license.notes), 'find-skills must record the Snyk warning and the auto-install risk');
+  ok(byId.get('tool.skills-cli')?.license.spdx === 'MIT' && /only add skills from sources you have reviewed/.test(byId.get('tool.skills-cli').license.notes), 'skills CLI must carry the review warning');
+  ok(byId.get('ai-skill.remotion-skills')?.license.commercial_use === null, 'remotion-skills commercial use must stay unknown (no license file)');
+  ok(byId.get('fx.glass-surface')?.alternative_to?.includes('kit.liquid-glass'), 'glass-surface must declare alternative_to kit.liquid-glass');
+  const css = fs.readFileSync(path.join(ROOT, 'effects/glass-surface/recipe.css'), 'utf8'); ok(/prefers-reduced-transparency/.test(css) && /@supports not/.test(css) && /prefers-contrast/.test(css), 'glass-surface needs opaque fallbacks (reduced transparency, no backdrop-filter, high contrast)');
+  ok(/prefers-reduced-motion/.test(fs.readFileSync(path.join(ROOT, 'animations/squash-press/recipe.css'), 'utf8')), 'squash-press must honour prefers-reduced-motion');
+  for (const id of ['lib.lottie-web', 'lib.gsap', 'lib.motion', 'lib.animejs', 'lib.remotion', 'tool.ffmpeg']) ok((byId.get(id).source.also_cited_in || []).some(u => u.includes('0xPromptz')), `${id}: must note it was also cited by @0xPromptz`);
+  const pub = rj('sources/publications.json'); ok(pub.duplicates.some(d => d.same_as === 'src.gaoshanzkk.2127793230221807797'), 'duplicate GaoShanZkk link must be recorded');
+}
+
 console.log(`tests: ${pass} passed, ${fail} failed`); failures.forEach(f => console.log(' ✗', f)); process.exit(fail ? 1 : 0);

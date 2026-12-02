@@ -2,16 +2,16 @@
 
 A persistent, reusable, agent-readable library of design, UI/UX and web-development resources collected from public posts, plus original implementations and a live visual catalog. It lives **outside your projects** and never touches them.
 
-> Current content: 22 analysed X posts → **225 catalog entries** (8 palettes / 43 color ramps / 30 gradients, 32 fonts, 7 pairings, 14 animation recipes + 2 effects + 1 WebGL shader (all original), 2 UI components, 1 design system, plus third-party libraries, UI kits, agent skills, sites, tools and AI models that are referenced, not copied). See `documentation/REPORT.md`. **Português:** [README.pt-BR.md](README.pt-BR.md).
+> Current content: 26 analysed X posts (one with its GitHub repository inspected) → **243 catalog entries** (8 palettes / 43 color ramps / 30 gradients, 32 fonts, 7 pairings, 15 animation recipes + 3 effects + 1 WebGL shader (all original), 2 UI components, 1 design system, plus third-party libraries, UI kits, agent skills, apps, sites, tools and AI models that are referenced, not copied). See `documentation/REPORT.md`. **Português:** [README.pt-BR.md](README.pt-BR.md).
 
 ## Language (EN / PT-BR)
-The catalog has an **EN | PT** switch in the header (remembered in the browser; `catalog/index.html?lang=pt` forces Portuguese). The UI and **all 225 descriptions, applications and license notes** are translated. `registry.json` keeps English as the main text and Portuguese in each entry's `i18n.pt`; the source of manual translations is `i18n/pt.json` (tests fail if an entry lacks a translation). CLI: `node tools/lookup.mjs --q tabs --lang pt`. Docs in Portuguese: `README.pt-BR.md`, `AGENTS.pt-BR.md`, `documentation/ADDING-SOURCES.pt-BR.md`.
+The catalog has an **EN | PT** switch in the header (remembered in the browser; `catalog/index.html?lang=pt` forces Portuguese). The UI and **all 243 descriptions, applications and license notes** are translated. `registry.json` keeps English as the main text and Portuguese in each entry's `i18n.pt`; the source of manual translations is `i18n/pt.json` (tests fail if an entry lacks a translation). CLI: `node tools/lookup.mjs --q tabs --lang pt`. Docs in Portuguese: `README.pt-BR.md`, `AGENTS.pt-BR.md`, `documentation/ADDING-SOURCES.pt-BR.md`.
 
 ## Quick start
 ```bash
 node tools/build.mjs          # regenerate registry.json, design tokens, catalog data
-node tools/test.mjs           # 7,500+ static checks
-node tools/browser-test.cjs   # 75 Chromium checks: catalog, every live demo (incl. the WebGL shader), EN/PT switch (needs Playwright)
+node tools/test.mjs           # 8,100+ static checks
+node tools/browser-test.cjs   # 82 Chromium checks: catalog, every live demo (incl. the WebGL shader), EN/PT switch (needs Playwright)
 node tools/lookup.mjs --q tabs
 open catalog/index.html       # or serve statically: python3 -m http.server -d . 8080
 ```

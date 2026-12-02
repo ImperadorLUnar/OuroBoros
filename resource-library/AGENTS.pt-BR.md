@@ -54,10 +54,14 @@ Ou abra `catalog/index.html` (estático) e use o seletor **EN | PT**.
 Siga `documentation/ADDING-SOURCES.pt-BR.md`: investigar → extrair → verificar → implementar (código original se a licença não for permissiva) → arquivos de dados → `node tools/build.mjs` → `node tools/test.mjs` → atualizar `sources/publications.json`. **Evite duplicatas** (`lookup --q <nome>`; compare URL da publicação, repositório e valores hex; confira se uma rampa já existe, p. ex. igual ao Tailwind). Não apague entradas; marque `status: "deprecated"` + `notes`.
 **Toda entrada nova precisa de tradução PT** (`i18n/pt.json` para texto manual; os testes falham se faltar).
 
+## 5.0 Ferramentas que raspam, contatam ou perfilam pessoas
+Ferramentas como `app.garimpo` (raspagem do Google Maps + prospecção fria por WhatsApp + respostas por IA) **nunca** devem ser instaladas ou executadas sem pedido explícito do usuário, e só depois de mostrar a ele os riscos jurídicos/de termos de uso em `license.notes` (termos das plataformas, regras antispam, consentimento pela LGPD/GDPR, clientes de WhatsApp não oficiais). Não use para contatar quem não aceitou receber mensagens.
+Licenças `restricted` / não comerciais bloqueiam trabalho comercial (ex.: `ai-skill.onetake` = PolyForm Noncommercial): pare e pergunte antes de usar em cliente ou empresa. Instalar skills automaticamente (`ai-skill.find-skills`, `tool.skills-cli`) é risco de cadeia de suprimentos: nunca deixe um agente instalar uma skill sem a aprovação do usuário para aquela skill específica.
+
 ## 5.1 Skills de agentes de terceiros
 Entradas `ai-skill.*` de terceiros são instruções que rodam com as permissões do agente: leia o SKILL.md e os scripts antes de instalar, nunca instale sem autorização do usuário e avise sobre a nota JURÍDICA do `ai-skill.website-cloner` (clonar sites de outras pessoas).
 
 ## 6. Convenções
 - `registry.json`, `design-tokens/{tokens.css,tokens.json,tokens.dtcg.json,palettes.generated.json,fonts.css,tailwind.preset.cjs,dist/}` e `catalog/data.js` são **gerados**: edite as fontes e rode o build.
-- IDs: `palette.*`, `color.<paleta>.<rampa>`, `gradient.*`, `font.*`, `pair.*`, `anim.*`, `fx.*`, `shader.*`, `ui.*`, `system.*`, `tool.*`, `ai-skill.*`, `lib.*`, `kit.*`, `site.*`, `model.*`, `asset.*`.
+- IDs: `palette.*`, `color.<paleta>.<rampa>`, `gradient.*`, `font.*`, `pair.*`, `anim.*`, `fx.*`, `shader.*`, `app.*`, `prompt-pack.*`, `ui.*`, `system.*`, `tool.*`, `ai-skill.*`, `lib.*`, `kit.*`, `site.*`, `model.*`, `asset.*`.
 - Sem dependências de runtime. Node ≥ 18.

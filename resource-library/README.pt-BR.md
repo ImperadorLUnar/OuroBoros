@@ -4,16 +4,16 @@
 
 Uma biblioteca persistente, reutilizável e legível por agentes de IA, com recursos de design, UI/UX e desenvolvimento web coletados de publicações públicas, mais implementações originais e um catálogo visual ao vivo. Ela fica **fora dos seus projetos** e nunca mexe neles.
 
-> Conteúdo atual: 22 publicações do X analisadas → **225 entradas no catálogo** (8 paletas, 43 rampas de cor, 30 gradientes, 32 fontes, 7 combinações tipográficas, 14 animações, 2 efeitos e 1 shader WebGL originais, 2 componentes de UI, 1 design system, mais bibliotecas, kits de UI, skills de agentes, sites, ferramentas e modelos de IA de terceiros, apenas referenciados). Veja o relatório completo em `documentation/REPORT.md` (em inglês). O catálogo carrega os dados em 3 arquivos (`data.js`, `data-detail.js` e `data-pt.js`) sob demanda, para abrir rápido em dispositivos fracos.
+> Conteúdo atual: 26 publicações do X analisadas (uma com o repositório do GitHub inspecionado) → **243 entradas no catálogo** (8 paletas, 43 rampas de cor, 30 gradientes, 32 fontes, 7 combinações tipográficas, 15 animações, 3 efeitos e 1 shader WebGL originais, 2 componentes de UI, 1 design system, mais bibliotecas, kits de UI, skills de agentes, aplicativos, sites, ferramentas e modelos de IA de terceiros, apenas referenciados). Veja o relatório completo em `documentation/REPORT.md` (em inglês). O catálogo carrega os dados em 3 arquivos (`data.js`, `data-detail.js` e `data-pt.js`) sob demanda, para abrir rápido em dispositivos fracos.
 
 ## Idioma
-O catálogo tem um seletor **EN | PT** no cabeçalho (a escolha fica salva no navegador; `catalog/index.html?lang=pt` força o português). A interface e **todas as 225 descrições, aplicações e notas de licença** estão traduzidas. O registro (`registry.json`) guarda o inglês como texto principal e o português em `i18n.pt` de cada entrada. Para consultar em português pela linha de comando: `node tools/lookup.mjs --q abas --lang pt`.
+O catálogo tem um seletor **EN | PT** no cabeçalho (a escolha fica salva no navegador; `catalog/index.html?lang=pt` força o português). A interface e **todas as 243 descrições, aplicações e notas de licença** estão traduzidas. O registro (`registry.json`) guarda o inglês como texto principal e o português em `i18n.pt` de cada entrada. Para consultar em português pela linha de comando: `node tools/lookup.mjs --q abas --lang pt`.
 
 ## Início rápido
 ```bash
 node tools/build.mjs          # regenera registry.json, design tokens e dados do catálogo
-node tools/test.mjs           # 7.500+ verificações estáticas (paletas, contraste WCAG, licenças, registro, traduções)
-node tools/browser-test.cjs   # 75 verificações no Chromium do catálogo e de cada demo ao vivo (inclusive o shader WebGL) (precisa do Playwright)
+node tools/test.mjs           # 8.100+ verificações estáticas (paletas, contraste WCAG, licenças, registro, traduções)
+node tools/browser-test.cjs   # 82 verificações no Chromium do catálogo e de cada demo ao vivo (inclusive o shader WebGL) (precisa do Playwright)
 node tools/lookup.mjs --q tabs --lang pt
 python3 -m http.server -d . 8080   # depois abra http://localhost:8080/catalog/
 ```
