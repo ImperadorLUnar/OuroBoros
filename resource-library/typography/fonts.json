@@ -656,7 +656,14 @@
    "free": true,
    "source_url": "https://fonts.google.com/specimen/Plus+Jakarta+Sans",
    "provider": "google-fonts",
-   "role": "named in a font+color card (see palette.damini-font-color)"
+   "role": "named in a font+color card (see palette.damini-font-color)",
+   "also_used_by": [
+    {
+     "brand": "ZapFlow OS",
+     "domain": "github.com/matheusmongarde/zapflow",
+     "note": "reading font (>=15px) in its DESIGN.md"
+    }
+   ]
   },
   {
    "id": "font.sora",
@@ -921,6 +928,60 @@
    "stand_in_for": [
     "font.phantom-sans"
    ]
+  },
+  {
+   "id": "font.fraunces",
+   "name": "Fraunces",
+   "family": "Fraunces",
+   "generic": "serif",
+   "classification": "soft-serif display",
+   "post": "mongarde_",
+   "designer": "Undercase Type (Phaedra Charles, Flavia Zimbardi)",
+   "styles": "Variable 100-900",
+   "weights": [
+    100,
+    200,
+    300,
+    400,
+    500,
+    600,
+    700,
+    800,
+    900
+   ],
+   "license": "OFL 1.1",
+   "license_class": "open-source",
+   "commercial_use": true,
+   "free": true,
+   "source_url": "https://fonts.google.com/specimen/Fraunces",
+   "provider": "google-fonts",
+   "role": "titles of the ZapFlow OS design (warm 'old-style soft' serif)"
+  },
+  {
+   "id": "font.ibm-plex-mono",
+   "name": "IBM Plex Mono",
+   "family": "IBM Plex Mono",
+   "generic": "monospace",
+   "classification": "mono",
+   "post": "mongarde_",
+   "designer": "Mike Abbink / IBM (Bold Monday)",
+   "styles": "Variable 100-700",
+   "weights": [
+    100,
+    200,
+    300,
+    400,
+    500,
+    600,
+    700
+   ],
+   "license": "OFL 1.1",
+   "license_class": "open-source",
+   "commercial_use": true,
+   "free": true,
+   "source_url": "https://fonts.google.com/specimen/IBM+Plex+Mono",
+   "provider": "google-fonts",
+   "role": "phones, tokens and codes with tabular numerals (ZapFlow OS design)"
   }
  ],
  "pairings": [
@@ -979,6 +1040,14 @@
    "body": "font.geist",
    "mono": "font.jetbrains-mono",
    "use": "Loud, meme-era landing pages and consumer finance; condensed headline in Big Shoulders, Geist for body (as seen on the Pump.fun card)."
+  },
+  {
+   "id": "pair.linen-notebook",
+   "name": "Linen notebook (Fraunces + Plus Jakarta Sans + Plex Mono)",
+   "display": "font.fraunces",
+   "body": "font.plus-jakarta-sans",
+   "mono": "font.ibm-plex-mono",
+   "use": "Calm, paper-like business apps (CRMs, back offices): soft serif titles with a colored final period, a humanist sans for reading and mono only for numbers and codes."
   }
  ]
 }

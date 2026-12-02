@@ -65,12 +65,12 @@ const loadedFonts = new Set();
 function loadFont(f) { if (!f || f.provider !== 'google-fonts' || loadedFonts.has(f.family)) return; loadedFonts.add(f.family); const w = (f.weights || [400]).filter(x => [400, 700].includes(x)); document.head.append(el('link', { rel: 'stylesheet', href: `https://fonts.googleapis.com/css2?family=${f.family.replace(/ /g, '+')}${w.length > 1 ? ':wght@' + w.join(';') : ''}&display=swap` })); }
 const fontOf = r => L.fonts.find(f => f.id === r.id);
 const io = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { loadFont(fontOf({ id: e.target.dataset.fid })); io.unobserve(e.target); } }), { rootMargin: '200px' }) : null;
-const PAL_SRC = { volkan: ['volkan', 'v'], yassine: ['yassine', 'yg'], damini: ['damini', 'dm'], monablizuiux: ['monablizuiux', 'mz'], arklink: ['arklink', 'ark'] };
+const PAL_SRC = { volkan: ['volkan', 'v'], yassine: ['yassine', 'yg'], damini: ['damini', 'dm'], monablizuiux: ['monablizuiux', 'mz'], zapflow: ['zapflow', 'zf'], arklink: ['arklink', 'ark'] };
 const GRAD_SETS = { abu: ['gradients', 'grad'], cm: ['colormaps', 'cm'], metal: ['metal', 'metal'] };
 function palOf(r) {   // -> { key, prefix, only? } for ramps | { gradients:true, set, prefix, only? } for gradients | null
   const m = /^color\.(volkan|yassine|damini|monablizuiux)\.(.+)$/.exec(r.id); if (m) return { key: m[1], prefix: PAL_SRC[m[1]][1], only: m[2] };
   const g = /^gradient\.(abu|cm|metal)\.(.+)$/.exec(r.id); if (g) return { gradients: true, set: GRAD_SETS[g[1]][0], prefix: GRAD_SETS[g[1]][1], only: g[2] };
-  return { 'palette.volkan-clean': { key: 'volkan', prefix: 'v' }, 'palette.arklink': { key: 'arklink', prefix: 'ark' }, 'palette.yassine-gradients': { key: 'yassine', prefix: 'yg' }, 'palette.damini-font-color': { key: 'damini', prefix: 'dm' }, 'palette.monablizuiux': { key: 'monablizuiux', prefix: 'mz' },
+  return { 'palette.volkan-clean': { key: 'volkan', prefix: 'v' }, 'palette.arklink': { key: 'arklink', prefix: 'ark' }, 'palette.yassine-gradients': { key: 'yassine', prefix: 'yg' }, 'palette.damini-font-color': { key: 'damini', prefix: 'dm' }, 'palette.zapflow-os': { key: 'zapflow', prefix: 'zf' }, 'palette.monablizuiux': { key: 'monablizuiux', prefix: 'mz' },
     'palette.abu-gradients': { gradients: true, set: 'gradients', prefix: 'grad' }, 'palette.scientific-colormaps': { gradients: true, set: 'colormaps', prefix: 'cm' }, 'palette.metal-gradients': { gradients: true, set: 'metal', prefix: 'metal' } }[r.id] || null;
 }
 const badgeKind = r => r.status === 'ready' ? 'ok' : r.status === 'reference-only' ? 'bad' : 'warn';
@@ -110,14 +110,14 @@ function ramps(r) {
     return sec;
   }
   const palette = D.palettes[po.key]; const entries = Object.entries(palette).filter(([k]) => !po.only || k === po.only); const wrap = el('div', { class: 'ramps' });
-  entries.forEach(([k, p]) => { const c = el('div'); wrap.append(c); import_ramp(c, { name: p.name + (p.font ? ' · ' + p.font : ''), role: p.role, steps: p.steps.map(s => s.step), hex: p.steps.map(s => s.hex.slice(1)), base: p.base }); });
+  entries.forEach(([k, p]) => { const c = el('div'); wrap.append(c); import_ramp(c, { name: p.name + (p.font ? ' · ' + p.font : ''), role: p.role, steps: p.steps.map(s => s.step), hex: p.steps.map(s => s.hex.slice(1)), base: p.base, cols: p.cols }); });
   const info = el('details', {}, el('summary', { text: tr('showValues') }), el('pre', { class: 'code', tabindex: '0', text: entries.map(([k, p]) => `${p.name}\n` + p.steps.map(s => `  ${String(s.step).padEnd(4)} ${s.hex}  rgb(${s.rgb})  hsl(${s.hsl})  oklch(${s.oklch})`).join('\n')).join('\n\n') }));
   const cp = el('div', { class: 'row' }, el('button', { class: 'btn', type: 'button', text: tr('copyVars'), onclick: () => copy(entries.map(([k, p]) => p.steps.map(s => `--${po.prefix}-${k}-${s.step}: ${s.hex};`).join('\n')).join('\n'), tr('varsCopied')) }));
   sec.append(el('h3', { text: tr('colorsTitle') }), wrap, cp, info); return sec;
 }
 function import_ramp(container, ramp) {
   const lum = h => { const c = [0, 2, 4].map(i => parseInt(h.slice(i, i + 2), 16) / 255).map(v => v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4); return .2126 * c[0] + .7152 * c[1] + .0722 * c[2]; };
-  container.className = 'ramp'; container.append(el('div', { class: 'ramp__head' }, el('span', { class: 'ramp__name', text: ramp.name }), el('span', { class: 'ramp__role', text: ramp.role || '' })));
+  container.className = 'ramp'; if (ramp.cols) container.style.setProperty('--cols', ramp.cols); container.append(el('div', { class: 'ramp__head' }, el('span', { class: 'ramp__name', text: ramp.name }), el('span', { class: 'ramp__role', text: ramp.role || '' })));
   const g = el('div', { class: 'ramp__steps' }); ramp.hex.forEach((h, i) => { const b = el('button', { class: 'ramp__step', type: 'button', 'aria-label': `${ramp.name} ${ramp.steps[i]}, copy #${h}`, 'data-base': ramp.steps[i] === ramp.base || undefined, style: `background:#${h};color:${lum(h) > .35 ? '#1f1e1c' : '#fff'}`, onclick: () => copy('#' + h, '#' + h + ' copied') }, el('span', { text: ramp.steps[i] }), el('span', { text: '#' + h })); g.append(b); }); container.append(g);
 }
 function fontTester(f) {

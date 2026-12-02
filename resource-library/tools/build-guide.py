@@ -94,7 +94,7 @@ html_doc = f"""<!doctype html>
 <style>{CSS}</style></head><body>
 
 <section class="cover">
-  <div class="kicker">Guia completo · versão 5</div>
+  <div class="kicker">Guia completo · versão 6</div>
   <h1>Biblioteca de Recursos de Design e Desenvolvimento Web</h1>
   <p class="sub">Um acervo organizado de paletas, fontes, animações, componentes, bibliotecas e ferramentas, com licenças conferidas, exemplos testados e instruções para pessoas e agentes de IA.</p>
   <div class="meta">Catálogo com {n} entradas · {n_pub} publicações analisadas · 2 de dezembro de 2026<br>
@@ -417,7 +417,8 @@ module.exports = {{
   <tr><td>yt-dlp</td><td>A ferramenta é de domínio público, mas baixar conteúdo de terceiros pode violar termos e direitos. Não recomendado para material de referência de outros autores.</td></tr>
   <tr><td>onetake (skill de vídeo)</td><td><strong>Não é gratuito para uso comercial</strong> (PolyForm Noncommercial 1.0.0). Trabalho para clientes ou empresas exige a licença paga "Pro".</td></tr>
   <tr><td>Lemo-Opuscar (99 estilos de filme)</td><td>Licença por caminho: código MIT, filmes CC BY 4.0, docs e prompts CC BY-NC 4.0. Ficam de fora o personagem "Clawd" (da Anthropic), seis faixas de narração e logos/interfaces de terceiros.</td></tr>
-  <tr><td>Garimpo (CRM e prospecção por WhatsApp)</td><td>Software MIT, mas feito para prospecção <strong>fria</strong>: raspa o Google Maps (com contorno de captcha), pode usar um cliente de WhatsApp <strong>não oficial</strong> (Baileys) e uma skill manda a IA escrever "como uma pessoa real". Termos das plataformas, regras antispam e a LGPD podem se aplicar. A biblioteca só o cataloga; não o executa nem o recomenda para envio em massa. Não é parecer jurídico.</td></tr>
+  <tr><td>ZapFlow OS (CRM local para WhatsApp)</td><td>Software MIT com Termos de Uso próprios: você é o controlador de dados (LGPD); o modo QR code (Baileys) não é oficial e o número pode ser banido; escuta em 0.0.0.0 por padrão (use HOST=127.0.0.1); a IA envia o texto das conversas ao provedor escolhido; a pasta <code>data/</code> guarda banco, sessão e chave e nunca deve ser publicada. Só inspecionado, nunca executado. Não é parecer jurídico.</td></tr>
+  <tr><td>Garimpo (prospecção por WhatsApp; produto separado do ZapFlow OS)</td><td>Software MIT, mas feito para prospecção <strong>fria</strong>: raspa o Google Maps (com contorno de captcha), pode usar um cliente de WhatsApp <strong>não oficial</strong> (Baileys) e uma skill manda a IA escrever "como uma pessoa real". Termos das plataformas, regras antispam e a LGPD podem se aplicar. A biblioteca só o cataloga; não o executa nem o recomenda para envio em massa. Não é parecer jurídico.</td></tr>
   <tr><td>Find Skills / CLI de skills</td><td>Os números do post conferem com o skills.sh, mas a página mostra um alerta "Warn" do Snyk que o post omite. Deixar um agente instalar skills sozinho amplia o risco de cadeia de suprimentos: aprove cada instalação.</td></tr>
   <tr><td>Skills de agentes de terceiros (10 do @BenjaminUIX)</td><td>São instruções que rodam com as permissões do seu agente: leia o SKILL.md e os scripts antes de instalar. O "AI Website Cloner" pode violar direitos autorais se usado em sites de outras pessoas.</td></tr>
   <tr><td>Colormaps científicos</td><td>Rótulos CC0, BSD-3 e Apache-2.0 vêm da publicação; só o BSD-3 do seaborn foi confirmado em arquivo de licença.</td></tr>
@@ -456,7 +457,7 @@ module.exports = {{
 <p>A biblioteca tem três camadas de verificação (mais comparações com fontes oficiais quando elas existem). Nenhuma funcionalidade foi declarada concluída sem ser executada.</p>
 <table>
   <tr><th>Camada</th><th>O que cobre</th><th class="num">Resultado</th></tr>
-  <tr><td>Estática (<code>test.mjs</code>)</td><td>Paletas vs. OKLCH impresso, monotonia, contraste WCAG, registro, dependências, arquivos, licenças, traduções, Style Dictionary, tamanho dos dados</td><td class="num">8.154 aprovadas</td></tr>
+  <tr><td>Estática (<code>test.mjs</code>)</td><td>Paletas vs. OKLCH impresso, monotonia, contraste WCAG, registro, dependências, arquivos, licenças, traduções, Style Dictionary, tamanho dos dados</td><td class="num">8.328 aprovadas</td></tr>
   <tr><td>Navegador (<code>browser-test.cjs</code>)</td><td>Catálogo, cada demo ao vivo, idioma, favoritos, tema, acessibilidade, celular de 360 px, reduced motion</td><td class="num">82 aprovadas</td></tr>
   <tr><td>Imagens (<code>verify-swatches.py</code>)</td><td>420 valores de cor conferidos contra os pixels das imagens originais</td><td class="num">0 divergências</td></tr>
 </table>
@@ -576,7 +577,7 @@ module.exports = {{
   <tr><td><code>i18n/pt.json</code></td><td>Traduções manuais para português.</td></tr>
   <tr><td><code>examples/landing.html</code></td><td>Exemplo completo de página.</td></tr>
 </table>
-<p class="small">Gerado a partir do repositório em 2 de dezembro de 2026 (versão 5). Para atualizar este guia depois de mudanças: python3 tools/build-guide.py && node tools/print-guide.cjs.</p>
+<p class="small">Gerado a partir do repositório em 2 de dezembro de 2026 (versão 6). Para atualizar este guia depois de mudanças: python3 tools/build-guide.py && node tools/print-guide.cjs.</p>
 </section>
 
 </body></html>

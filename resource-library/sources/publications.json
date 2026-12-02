@@ -467,11 +467,42 @@
    "posted": "2026-12-02",
    "type": "text in Portuguese + 1 image",
    "accessed": true,
-   "summary": "Announces a free, open-source 'WhatsApp CRM 0800' (image title: ZapFlow OS): automatic replies, AI agents with your own key, sales funnel, Pix billing, Google Calendar/Meet, official Meta API or QR code; the repository link is the user's matheusmongarde/garimpo.",
+   "summary": "Announces ZapFlow OS, a free, open-source 'WhatsApp CRM 0800' (image title): automatic replies, AI agents with your own key, sales funnel, Pix billing, Google Calendar/Meet, official Meta API or QR code.",
+   "resources": [
+    "app.zapflow-os",
+    "palette.zapflow-os"
+   ],
+   "limits": "The post's own link (first comment) was not readable; the repository given by the user (github.com/matheusmongarde/zapflow) matches the product in the image and was inspected read-only. CORRECTION: an earlier note said this post was about the Garimpo repository - it is a different product by the same author (see src.github.garimpo)."
+  },
+  {
+   "id": "src.github.garimpo",
+   "author": "github.com/matheusmongarde",
+   "url": "https://github.com/matheusmongarde/garimpo",
+   "posted": "2026-11-30",
+   "type": "GitHub repository (given by the user)",
+   "accessed": true,
+   "summary": "Garimpo v0.2.0: open-source prospecting system (Google Maps search, previews, WhatsApp chat, AI, funnel, payments, 8 sales skills).",
    "resources": [
     "app.garimpo"
    ],
-   "limits": "The post's link (first comment) was not readable; the repository named garimpo was inspected read-only (README, package.json, Docker, scripts, .env.example, skills) and not executed. The post's product name (ZapFlow OS) differs from the repository name (Garimpo v0.2.0). Legal/ToS risks documented in the entry."
+   "limits": "Inspected read-only (README, package.json, Docker, scripts, .env.example, skills); never executed. Legal/ToS risks documented in the entry."
+  },
+  {
+   "id": "src.github.zapflow",
+   "author": "github.com/matheusmongarde",
+   "url": "https://github.com/matheusmongarde/zapflow#instalação-e-execução",
+   "posted": "2026-12-02",
+   "type": "GitHub repository (given by the user)",
+   "accessed": true,
+   "summary": "ZapFlow OS v1.0.0: open-source local-first CRM for WhatsApp (React 19, Express 5, SQLite), with Terms of Use and a DESIGN.md design spec.",
+   "resources": [
+    "app.zapflow-os",
+    "palette.zapflow-os",
+    "font.fraunces",
+    "font.ibm-plex-mono",
+    "pair.linen-notebook"
+   ],
+   "limits": "Read-only inspection; not executed. Claims such as '116 integrations' and 'MCP with 9 tools' come from its README/DESIGN.md and were not counted. The DESIGN.md gives no dark ink colors."
   }
  ],
  "inaccessible": [

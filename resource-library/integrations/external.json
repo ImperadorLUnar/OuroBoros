@@ -4005,10 +4005,10 @@
   },
   {
    "id": "app.garimpo",
-   "name": "Garimpo (post image calls it 'ZapFlow OS')",
+   "name": "Garimpo (prospecting system)",
    "type": "app",
    "category": "systems",
-   "description": "Open-source prospecting and WhatsApp-CRM system (Next.js 16 + Prisma + SQLite/Postgres): finds businesses on Google Maps, builds HTML previews, chats on WhatsApp (QR/Baileys, Evolution, Meta or Z-API), answers with AI (Claude, GPT, Gemini, Grok, DeepSeek, OpenRouter, local models) and voice, runs a sales funnel and charges via Pix, Mercado Pago, Stripe or Asaas; exposes a full /api/v1 and ships 8 sales skills. The post (Portuguese) calls it a free 0800 WhatsApp CRM; the author's 'toll' is following him on X and similar promotion links (not a license condition).",
+   "description": "Open-source prospecting and WhatsApp-CRM system (Next.js 16 + Prisma + SQLite/Postgres): finds businesses on Google Maps, builds HTML previews, chats on WhatsApp (QR/Baileys, Evolution, Meta or Z-API), answers with AI (Claude, GPT, Gemini, Grok, DeepSeek, OpenRouter, local models) and voice, runs a sales funnel and charges via Pix, Mercado Pago, Stripe or Asaas; exposes a full /api/v1 and ships 8 sales skills. Same author as ZapFlow OS (app.zapflow-os), a different product; the author's 'toll' (follow him on X, join a WhatsApp group...) is promotion, not a license condition.",
    "tags": [
     "crm",
     "whatsapp",
@@ -4020,7 +4020,7 @@
    ],
    "author": "matheusmongarde",
    "source": {
-    "post": "https://x.com/mongarde_/status/2128070112502599954",
+    "post": "https://github.com/matheusmongarde/garimpo",
     "repo": "https://github.com/matheusmongarde/garimpo"
    },
    "files": [],
@@ -4044,7 +4044,54 @@
     "Studying a complete Next.js app with a plugin/skill architecture",
     "Self-hosted CRM for opted-in customers (with the official Meta API)"
    ],
-   "notes": "Software is free; the services it connects to are not (AI tokens, ElevenLabs, WhatsApp providers, Meta conversation fees, payment fees). Read-only inspection: README, package.json, Dockerfile/compose, scripts, .env.example, skills; the code was NOT executed. Outbound hosts in the code are the integrations (OpenAI, Anthropic, Google, Meta Graph, Stripe, Mercado Pago, Asaas, ElevenLabs, Resend, OpenRouter) plus promo links; no telemetry endpoint was seen in a grep of src/, servicos/ and scripts/. `npm install` runs a postinstall script (scripts/db.mjs --gerar) and `npm run setup/tudo` run npm commands and download voice models from github.com/k2-fsa/sherpa-onnx releases. 12 MB, 252 files, last commit 2026-11-30."
+   "notes": "Software is free; the services it connects to are not (AI tokens, ElevenLabs, WhatsApp providers, Meta conversation fees, payment fees). Read-only inspection: README, package.json, Dockerfile/compose, scripts, .env.example, skills; the code was NOT executed. Outbound hosts in the code are the integrations (OpenAI, Anthropic, Google, Meta Graph, Stripe, Mercado Pago, Asaas, ElevenLabs, Resend, OpenRouter) plus promo links; no telemetry endpoint was seen in a grep of src/, servicos/ and scripts/. `npm install` runs a postinstall script (scripts/db.mjs --gerar) and `npm run setup/tudo` run npm commands and download voice models from github.com/k2-fsa/sherpa-onnx releases. 12 MB, 252 files, last commit 2026-11-30. CORRECTION (2026-12-02): an earlier version of this entry said the post image 'ZapFlow OS' was this repository; it is not - ZapFlow OS is app.zapflow-os."
+  },
+  {
+   "id": "app.zapflow-os",
+   "name": "ZapFlow OS",
+   "type": "app",
+   "category": "systems",
+   "description": "Open-source, local-first CRM for WhatsApp and commercial operations (React 19 + Vite + Express 5 + SQLite): inbox with automatic replies, Kanban funnel, universal catalog and stock, finance, agenda with Google Calendar/Meet, tracking and attribution, a visual agent flow (React Flow), 'Consulta' (conversational search over the CRM plus a catalog of public APIs - the README says 116 integrations), BYOK AI providers, voice and an MCP endpoint (DESIGN.md says 9 tools). This is the product shown in the @mongarde_ post ('Seu WhatsApp virou CRM').",
+   "tags": [
+    "crm",
+    "whatsapp",
+    "react",
+    "express",
+    "sqlite",
+    "mcp",
+    "byok",
+    "self-hosted",
+    "design-md"
+   ],
+   "author": "Matheus Mongarde",
+   "source": {
+    "post": "https://x.com/mongarde_/status/2128070112502599954",
+    "repo": "https://github.com/matheusmongarde/zapflow"
+   },
+   "files": [],
+   "dependencies": [
+    "palette.zapflow-os"
+   ],
+   "install": "git clone https://github.com/matheusmongarde/zapflow.git && cd zapflow && npm install && npm run build && npm start   # opens http://127.0.0.1:4180; use HOST=127.0.0.1 npm start to keep it off the network",
+   "usage": "First access creates the admin account (public sign-up is then blocked); connect WhatsApp, AI key and Pix in Settings -> Connections",
+   "license": {
+    "spdx": "MIT",
+    "class": "open-source",
+    "commercial_use": true,
+    "notes": "MIT (LICENSE read 2026-12-02, package.json 1.0.0). The repository also ships TERMOS-DE-USO.md (read): you act as the LGPD controller of your customers' data; Baileys (QR code) is UNOFFICIAL and the number can be restricted or banned; the official WhatsApp Cloud API requires customer opt-in and message-template rules; spam, bought lists, phishing and data resale are prohibited; with AI on, conversation text is sent to the provider you choose; Pix charges are only generated, not processed. SECURITY / OPERATIONS: the server binds to 0.0.0.0 by default (port 4180) - set HOST=127.0.0.1 unless it sits behind HTTPS and a firewall; admin password hashed with scrypt, session tokens stored hashed, login rate limiter, MCP token compared in constant time, stored credentials encrypted with AES-256-GCM; data/ (database, WhatsApp session and local key) is git-ignored: back it up and never publish it; no database or secret was found committed. The 'Consulta' module queries public APIs (BrasilAPI, IBGE, DataJud/CNJ court records, Câmara/Senado, OpenStreetMap...): looking up individuals is personal-data processing under LGPD. The voice module uses msedge-tts (Microsoft Edge's online TTS service, unofficial). The 'toll' (follow accounts, join a WhatsApp group) is promotion, not a license term. Not legal advice."
+   },
+   "pricing": "free",
+   "cost_class": "moderate",
+   "cost_basis": "estimate (Node server + SQLite; AI/voice/WhatsApp APIs cost money separately)",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-from-repo-readonly",
+   "applications": [
+    "Studying a local-first CRM with MCP and a DESIGN.md",
+    "Self-hosted CRM for opted-in customers (prefer the official Meta API)"
+   ],
+   "notes": "Not executed; inspected read-only: README, package.json, TERMOS-DE-USO.md, DESIGN.md, server auth/MCP/skills-fetch code, greps for secrets, outbound hosts and exec calls. Includes server/garimpo-system.mjs (connections for the separate Garimpo project, app.garimpo). 6.5 MB, 143 files, last commit 2026-12-02. Third-party service availability (public APIs, Google, Meta) varies; no regression tests are wired to npm test (the README says so)."
   }
  ]
 }

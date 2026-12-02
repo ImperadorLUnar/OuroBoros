@@ -3983,5 +3983,112 @@
         }
       ]
     }
+  },
+  "zapflow": {
+    "light": {
+      "name": "ZapFlow OS · light (linen paper)",
+      "role": "DESIGN.md",
+      "cols": 4,
+      "steps": [
+        {
+          "step": "fundo",
+          "hex": "#F4F1EA",
+          "rgb": "244 241 234",
+          "hsl": "42 31% 94%",
+          "oklch": "95.9% 0.010 87"
+        },
+        {
+          "step": "superficie",
+          "hex": "#FDFCF9",
+          "rgb": "253 252 249",
+          "hsl": "45 50% 98%",
+          "oklch": "99.1% 0.004 91"
+        },
+        {
+          "step": "rebaixo",
+          "hex": "#EAE5DA",
+          "rgb": "234 229 218",
+          "hsl": "41 28% 89%",
+          "oklch": "92.3% 0.016 86"
+        },
+        {
+          "step": "tinta_1",
+          "hex": "#1C1917",
+          "rgb": "28 25 23",
+          "hsl": "24 10% 10%",
+          "oklch": "21.6% 0.006 56"
+        },
+        {
+          "step": "tinta_2",
+          "hex": "#57534E",
+          "rgb": "87 83 78",
+          "hsl": "33 5% 32%",
+          "oklch": "44.4% 0.010 74"
+        },
+        {
+          "step": "tinta_3",
+          "hex": "#6B655E",
+          "rgb": "107 101 94",
+          "hsl": "32 6% 39%",
+          "oklch": "51.0% 0.013 72"
+        },
+        {
+          "step": "linha",
+          "hex": "#DDD6C8",
+          "rgb": "221 214 200",
+          "hsl": "40 24% 83%",
+          "oklch": "87.8% 0.020 85"
+        },
+        {
+          "step": "linha_forte",
+          "hex": "#C2B9A7",
+          "rgb": "194 185 167",
+          "hsl": "40 18% 71%",
+          "oklch": "78.8% 0.027 85"
+        },
+        {
+          "step": "acao",
+          "hex": "#14532D",
+          "rgb": "20 83 45",
+          "hsl": "144 61% 20%",
+          "oklch": "39.3% 0.090 153"
+        },
+        {
+          "step": "acao_suave",
+          "hex": "#E4EFE7",
+          "rgb": "228 239 231",
+          "hsl": "136 26% 92%",
+          "oklch": "94.2% 0.016 154"
+        },
+        {
+          "step": "acao_texto",
+          "hex": "#FDFCF9",
+          "rgb": "253 252 249",
+          "hsl": "45 50% 98%",
+          "oklch": "99.1% 0.004 91"
+        }
+      ]
+    },
+    "dark": {
+      "name": "ZapFlow OS · dark surfaces",
+      "role": "DESIGN.md",
+      "cols": 2,
+      "steps": [
+        {
+          "step": "fundo_escuro",
+          "hex": "#161614",
+          "rgb": "22 22 20",
+          "hsl": "60 5% 8%",
+          "oklch": "19.9% 0.004 107"
+        },
+        {
+          "step": "superficie_escura",
+          "hex": "#1E1D1A",
+          "rgb": "30 29 26",
+          "hsl": "45 7% 11%",
+          "oklch": "23.1% 0.006 92"
+        }
+      ]
+    }
   }
 }

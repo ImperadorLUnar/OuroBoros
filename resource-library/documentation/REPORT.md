@@ -179,7 +179,7 @@ Adding 70 entries + Portuguese texts made the single `catalog/data.js` grow to 3
 ## What needs your attention
 - **onetake is NOT free for commercial use** (PolyForm Noncommercial 1.0.0; paid Pro for clients/businesses).
 - **Lemo-Opuscar** has per-path licenses (code MIT, films CC BY, docs/prompts CC BY-NC) and excludes the "Clawd" character (Anthropic's), six voice tracks and third-party logos.
-- **Garimpo** is MIT software, but it is built for cold outreach: it scrapes Google Maps with a browser (README mentions a captcha "warm-up"), can send WhatsApp through an unofficial client (Baileys), and one bundled skill tells the agent to write "like a real person typing on a phone". Spam rules, Google/WhatsApp terms and LGPD consent can apply. The library catalogs it as a reference and **does not run or recommend it for mass cold outreach**. No telemetry endpoint was seen; keys are stored AES-256-GCM encrypted; it ships blacklist/opt-out, pause, test mode and send limits. The post calls it ZapFlow OS while the repository is Garimpo v0.2.0; its "toll" (follow on X etc.) is not a license term.
+- **Garimpo** is MIT software, but it is built for cold outreach: it scrapes Google Maps with a browser (README mentions a captcha "warm-up"), can send WhatsApp through an unofficial client (Baileys), and one bundled skill tells the agent to write "like a real person typing on a phone". Spam rules, Google/WhatsApp terms and LGPD consent can apply. The library catalogs it as a reference and **does not run or recommend it for mass cold outreach**. No telemetry endpoint was seen; keys are stored AES-256-GCM encrypted; it ships blacklist/opt-out, pause, test mode and send limits. **CORRECTION (run 6):** this run-5 note wrongly said the @mongarde_ post called Garimpo "ZapFlow OS". The post is about **ZapFlow OS**, a different repository (see run 6); Garimpo v0.2.0 is a separate product by the same author. Its "toll" (follow on X etc.) is not a license term.
 - **Find Skills**: the post's numbers match skills.sh (4.6M installs, 41.8K stars), but the page also shows a **Snyk "Warn"** the post does not mention, and a skill that installs other skills widens the supply-chain / prompt-injection surface.
 
 ## Verification
@@ -192,3 +192,44 @@ Adding 70 entries + Portuguese texts made the single `catalog/data.js` grow to 3
 - Skills' SKILL.md and scripts were not reviewed; stars/forks could not be read (GitHub API blocked); videos not decoded.
 - The legal notes are general warnings, not legal advice; Brazilian (LGPD) and platform rules should be checked by someone qualified before any use.
 - The WebGL and glass effects were tested only in headless Chromium.
+
+
+---
+
+# Run 6 - 2026-12-02 (1 GitHub repository: ZapFlow OS)
+
+## Input
+| Link | Result |
+|---|---|
+| `github.com/matheusmongarde/zapflow` | cloned shallowly into a scratch folder and inspected **read-only** (never installed or run): README, package.json, TERMOS-DE-USO.md, DESIGN.md, server code for auth / MCP / skills fetching, greps for secrets, outbound hosts, `exec`/`eval` and encryption. MIT, 143 files, 6.5 MB. |
+
+## Correction of my earlier statement
+In run 5 I said the post image "ZapFlow OS" was the Garimpo repository. That was wrong: **ZapFlow OS is the repository you just sent; Garimpo is a different product** (its ZapFlow code only contains a connector, `server/garimpo-system.mjs`). `app.garimpo`, its Portuguese text, the publication record, LICENSES.md and the guide were fixed, and a test now fails if the old wording comes back.
+
+## Added
+- **`app.zapflow-os`**: open-source local-first WhatsApp CRM (React 19, Vite, Express 5, SQLite, React Flow, BYOK AI, MCP endpoint). Status `needs-setup`, cost `moderate` (estimate), MIT, not vendored.
+- **`palette.zapflow-os`**: the 11 light and 2 dark colors of its DESIGN.md as `--zf-light-*` / `--zf-dark-*` tokens, with fonts, radii and the design rules paraphrased. The DESIGN.md gives no dark ink colors, so none were invented.
+- **Fonts** Fraunces and IBM Plex Mono (OFL 1.1) and the pairing `pair.linen-notebook`.
+- Sources `src.github.garimpo` and `src.github.zapflow`.
+- Catalog: the color grid now takes a column count (`--cols`), so 11 named colors are readable.
+
+## Numbers (cumulative)
+Registry: **248 entries** (was 243): +5. Sources: 28. Status: 143 ready / 91 needs-setup / 14 reference-only. Cost: 198 light / 20 moderate / 30 heavy.
+
+## What needs your attention before running ZapFlow
+- **Bind address:** it listens on `0.0.0.0:4180` by default. Use `HOST=127.0.0.1` unless it is behind HTTPS and a firewall.
+- **WhatsApp:** the QR-code mode (Baileys) is unofficial and the number can be banned; the official Meta Cloud API needs customer opt-in. Its own TERMOS-DE-USO.md forbids spam and bought lists and makes you the LGPD controller.
+- **AI:** with an AI key set, conversation text goes to that provider.
+- **Consulta / DataJud:** looking up people in court records is personal-data processing.
+- **Back up and never publish `data/`** (database, WhatsApp session, local encryption key).
+- Positives seen in the code: scrypt password hashing, hashed session tokens, login rate limiter, constant-time MCP token check, AES-256-GCM for stored credentials, GitHub-only skill downloads with a 64 KB cap; no database or secret committed.
+
+## Verification
+- Contrast computed from the DESIGN.md colors (tested): ink-1 on paper 15.50, ink-2 6.76, ink-3 5.10, action-text on action 8.88, action on surface 8.88 - all above WCAG AA 4.5, so its text claims hold for the light theme. The dark theme cannot be checked (no dark inks given).
+- `tools/test.mjs`: **8,328 checks passing** (new: contrast, MIT/not-vendored, warning keywords, the correction, both sources recorded).
+
+## Not done / limits
+- ZapFlow was **not installed or run**; no WhatsApp, AI or public-API calls were made.
+- "116 integrations" (README) and "9 MCP tools" (DESIGN.md) are the project's claims; I did not count them.
+- The post's own link was not readable; the repository link came from you. Stars/forks unreadable (GitHub API blocked).
+- Legal notes are general warnings, not legal advice.

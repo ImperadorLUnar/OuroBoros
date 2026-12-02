@@ -18,7 +18,7 @@ window.I18N = {
     'status.ready': 'ready', 'status.needs-setup': 'needs setup', 'status.reference-only': 'reference only',
     'license.open-source': 'open source', 'license.free-commercial': 'free commercial', 'license.free+paid': 'free + paid', 'license.free': 'free', 'license.mixed': 'mixed', 'license.proprietary': 'proprietary', 'license.unknown': 'unknown', 'license.unspecified': 'unspecified', 'license.restricted': 'restricted', 'license.source-available': 'source available', 'license.free-with-conditions': 'free with conditions',
     'cost.light': 'light', 'cost.moderate': 'moderate', 'cost.heavy': 'heavy', 'pricing.free': 'free', 'pricing.freemium': 'freemium', 'pricing.paid': 'paid', 'pricing.proprietary': 'proprietary', 'pricing.unknown': 'unknown',
-    'origin.original-implementation': 'original implementation', 'origin.transcribed-from-image': 'transcribed from image', 'origin.image-claim': 'claim from image', 'origin.third-party-reference': 'third-party reference'
+    'origin.original-implementation': 'original implementation', 'origin.transcribed-from-image': 'transcribed from image', 'origin.transcribed-from-repo': 'values read from a repository', 'origin.image-claim': 'claim from image', 'origin.third-party-reference': 'third-party reference'
   },
   pt: {
     loading: 'Carregando…', loadError: 'Não foi possível carregar os arquivos de dados (abra o catálogo por um servidor local ou pela pasta do repositório).',
@@ -37,6 +37,6 @@ window.I18N = {
     'status.ready': 'pronto', 'status.needs-setup': 'requer instalação', 'status.reference-only': 'só referência',
     'license.open-source': 'código aberto', 'license.free-commercial': 'gratuita comercial', 'license.free+paid': 'gratuito + pago', 'license.free': 'gratuita', 'license.mixed': 'mista', 'license.proprietary': 'proprietária', 'license.unknown': 'desconhecida', 'license.unspecified': 'não especificada', 'license.restricted': 'restrita', 'license.source-available': 'código disponível', 'license.free-with-conditions': 'gratuita com condições',
     'cost.light': 'leve', 'cost.moderate': 'moderado', 'cost.heavy': 'pesado', 'pricing.free': 'gratuito', 'pricing.freemium': 'freemium', 'pricing.paid': 'pago', 'pricing.proprietary': 'proprietário', 'pricing.unknown': 'desconhecido',
-    'origin.original-implementation': 'implementação original', 'origin.transcribed-from-image': 'transcrito de imagem', 'origin.image-claim': 'afirmação em imagem', 'origin.third-party-reference': 'referência de terceiros'
+    'origin.original-implementation': 'implementação original', 'origin.transcribed-from-image': 'transcrito de imagem', 'origin.transcribed-from-repo': 'valores lidos de um repositório', 'origin.image-claim': 'afirmação em imagem', 'origin.third-party-reference': 'referência de terceiros'
   }
 };

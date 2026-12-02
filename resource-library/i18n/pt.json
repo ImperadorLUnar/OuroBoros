@@ -970,13 +970,31 @@
    "license_notes": "MIT (LICENSE lida em 2026-12-02). Depende de @ui-sdk/core e @ui-sdk/react (as licenças deles não foram lidas). O comando do shadcn baixa código do domínio do próprio autor."
   },
   "app.garimpo": {
-   "description": "Sistema open source de prospecção e CRM de WhatsApp (Next.js 16 + Prisma + SQLite/Postgres): acha negócios no Google Maps, monta prévias em HTML, conversa no WhatsApp (QR/Baileys, Evolution, Meta ou Z-API), responde com IA (Claude, GPT, Gemini, Grok, DeepSeek, OpenRouter, modelos locais) e voz, roda um funil de vendas e cobra por Pix, Mercado Pago, Stripe ou Asaas; expõe uma /api/v1 completa e traz 8 skills de vendas. A publicação (em português) o chama de CRM de WhatsApp 0800 gratuito; o 'pedágio' do autor é segui-lo no X e links de divulgação (não é condição de licença).",
+   "description": "Sistema open source de prospecção e CRM de WhatsApp (Next.js 16 + Prisma + SQLite/Postgres): acha negócios no Google Maps, monta prévias em HTML, conversa no WhatsApp (QR/Baileys, Evolution, Meta ou Z-API), responde com IA (Claude, GPT, Gemini, Grok, DeepSeek, OpenRouter, modelos locais) e voz, roda um funil de vendas e cobra por Pix, Mercado Pago, Stripe ou Asaas; expõe uma /api/v1 completa e traz 8 skills de vendas. Mesmo autor do ZapFlow OS (app.zapflow-os), que é um produto diferente; o 'pedágio' do autor (segui-lo no X, entrar em um grupo de WhatsApp…) é divulgação, não condição de licença.",
    "applications": [
     "Estudar um app Next.js completo com arquitetura de plugins/skills",
     "CRM próprio para clientes que aceitaram contato (com a API oficial da Meta)"
    ],
-   "notes": "O software é gratuito; os serviços aos quais ele se conecta não são (tokens de IA, ElevenLabs, provedores de WhatsApp, tarifas de conversa da Meta, taxas de pagamento). Inspeção somente leitura: README, package.json, Dockerfile/compose, scripts, .env.example, skills; o código NÃO foi executado. Os hosts de saída no código são as integrações (OpenAI, Anthropic, Google, Meta Graph, Stripe, Mercado Pago, Asaas, ElevenLabs, Resend, OpenRouter) mais links de divulgação; nenhum endpoint de telemetria apareceu em uma busca em src/, servicos/ e scripts/. O `npm install` roda um script postinstall (scripts/db.mjs --gerar) e `npm run setup/tudo` executam comandos npm e baixam modelos de voz de releases do github.com/k2-fsa/sherpa-onnx. 12 MB, 252 arquivos, último commit em 2026-11-30.",
+   "notes": "O software é gratuito; os serviços aos quais ele se conecta não são (tokens de IA, ElevenLabs, provedores de WhatsApp, tarifas de conversa da Meta, taxas de pagamento). Inspeção somente leitura: README, package.json, Dockerfile/compose, scripts, .env.example, skills; o código NÃO foi executado. Os hosts de saída no código são as integrações (OpenAI, Anthropic, Google, Meta Graph, Stripe, Mercado Pago, Asaas, ElevenLabs, Resend, OpenRouter) mais links de divulgação; nenhum endpoint de telemetria apareceu em uma busca em src/, servicos/ e scripts/. O `npm install` roda um script postinstall (scripts/db.mjs --gerar) e `npm run setup/tudo` executam comandos npm e baixam modelos de voz de releases do github.com/k2-fsa/sherpa-onnx. 12 MB, 252 arquivos, último commit em 2026-11-30. CORREÇÃO (2026-12-02): uma versão anterior desta entrada dizia que a imagem 'ZapFlow OS' do post era este repositório; não é: o ZapFlow OS é o app.zapflow-os.",
    "license_notes": "MIT (LICENSE lida em 2026-12-02; package.json 0.2.0). RISCOS OPERACIONAIS E JURÍDICOS (leia antes de qualquer uso): (1) o serviço 'Rastro' raspa o Google Maps com um navegador real (Playwright) e o README manda 'aquecer' o perfil do navegador quando o Google pede captcha: raspar o Google Maps conflita com os termos do Google e o contorno do captcha é evasão de anti-bot; (2) o envio de WhatsApp pode usar o Baileys (cliente NÃO oficial do WhatsApp Web, com risco de banimento do número e quebra dos termos do WhatsApp), Evolution API, Z-API ou a API oficial da Meta; (3) o produto é feito para prospecção FRIA ('mensagens frias'): mensagens de marketing não solicitadas podem violar regras antispam e a LGPD (consentimento/base legal): consulte a lei e prefira contatos que aceitaram receber e a API oficial da Meta; (4) a skill 01 manda o agente reescrever mensagens 'como uma pessoa real digitando no celular': informe o uso de automação/IA onde for exigido; (5) ele guarda chaves de API de terceiros (cifradas com AES-256-GCM usando o APP_SECRET) e pode gastar dinheiro com IA, voz, pagamentos e APIs de WhatsApp: defina o teto de gasto diário ('Travas'). Pontos positivos: traz lista negra/opt-out (entre canais), pausa, modo teste, limites diários de envio e janelas de horário. Isto não é aconselhamento jurídico."
+  },
+  "app.zapflow-os": {
+   "description": "CRM open source e local-first para WhatsApp e operação comercial (React 19 + Vite + Express 5 + SQLite): inbox com respostas automáticas, funil Kanban, catálogo universal e estoque, financeiro, agenda com Google Calendar/Meet, rastreamento e atribuição, fluxograma visual de agentes (React Flow), 'Consulta' (busca conversacional no CRM mais um catálogo de APIs públicas; o README diz 116 integrações), provedores de IA com chave própria (BYOK), voz e um endpoint MCP (o DESIGN.md diz 9 ferramentas). É o produto mostrado na publicação do @mongarde_ ('Seu WhatsApp virou CRM').",
+   "applications": [
+    "Estudar um CRM local-first com MCP e um DESIGN.md",
+    "CRM próprio para clientes que aceitaram contato (prefira a API oficial da Meta)"
+   ],
+   "notes": "Não executado; inspecionado somente para leitura: README, package.json, TERMOS-DE-USO.md, DESIGN.md, código de autenticação/MCP/busca de skills do servidor, buscas por segredos, hosts de saída e chamadas de execução. Inclui server/garimpo-system.mjs (conexões do projeto separado Garimpo, app.garimpo). 6,5 MB, 143 arquivos, último commit em 2026-12-02. A disponibilidade de serviços de terceiros (APIs públicas, Google, Meta) varia; nenhum teste de regressão está ligado ao npm test (o README diz isso).",
+   "license_notes": "MIT (LICENSE lida em 2026-12-02, package.json 1.0.0). O repositório também traz o TERMOS-DE-USO.md (lido): você atua como controlador LGPD dos dados dos seus clientes; o Baileys (QR code) NÃO é oficial e o número pode ser restringido ou banido; a API oficial WhatsApp Cloud exige opt-in do cliente e regras de modelos de mensagem; spam, listas compradas, phishing e revenda de dados são proibidos; com a IA ligada, o texto das conversas é enviado ao provedor que você escolher; as cobranças Pix só são geradas, não processadas. SEGURANÇA / OPERAÇÃO: o servidor escuta em 0.0.0.0 por padrão (porta 4180): use HOST=127.0.0.1 a menos que esteja atrás de HTTPS e firewall; senha do admin com hash scrypt, tokens de sessão guardados com hash, limitador de tentativas de login, token do MCP comparado em tempo constante, credenciais guardadas cifradas com AES-256-GCM; a pasta data/ (banco, sessão do WhatsApp e chave local) está no .gitignore: faça backup e nunca a publique; nenhum banco ou segredo foi encontrado versionado. O módulo 'Consulta' consulta APIs públicas (BrasilAPI, IBGE, DataJud/CNJ com processos judiciais, Câmara/Senado, OpenStreetMap…): consultar pessoas físicas é tratamento de dados pessoais pela LGPD. O módulo de voz usa msedge-tts (serviço online de TTS do Microsoft Edge, não oficial). O 'pedágio' (seguir contas, entrar em grupo de WhatsApp) é divulgação, não termo de licença. Não é aconselhamento jurídico."
+  },
+  "palette.zapflow-os": {
+   "description": "Design tokens do DESIGN.md do ZapFlow OS: 'caderno de operações em papel linho com tinta verde-musgo': 11 cores claras (fundo #F4F1EA, superfície #FDFCF9, rebaixo #EAE5DA, três tons de tinta, dois de linha, verde de ação #14532D + suave + texto) e 2 superfícies escuras, fontes Fraunces (títulos), Plus Jakarta Sans (texto) e IBM Plex Mono (telefones/tokens), raios de 8/12 px e regras rígidas (sem sombra/gradiente/neon decorativos, sem card dentro de card, texto mínimo de 15 px, alvos de toque de 44 px, funciona em 360/390/1440 px, movimento reduzido, foco de 2 px).",
+   "applications": [
+    "Apps de negócio calmos e com cara de papel (CRMs, back offices)",
+    "Referência de um DESIGN.md legível por agentes"
+   ],
+   "notes": "O tema escuro só lista duas superfícies (#161614, #1E1D1A); o DESIGN.md não dá cores de tinta escuras, então nenhuma foi inventada aqui. O contraste dos pares principais é verificado por tools/test.mjs.",
+   "license_notes": "Valores lidos do DESIGN.md do repositório matheusmongarde/zapflow, sob licença MIT (Copyright (c) 2026 Matheus Mongarde); mantenha a atribuição se copiar partes substanciais do repositório. A biblioteca guarda só os valores de cor e uma paráfrase das regras."
   }
  },
  "note_extras": {
@@ -1032,7 +1050,9 @@
   "font.diatype": "grotesca da marca — paga/comercial",
   "font.newsreader": "alternativa gratuita indicada pelo autor para Teodor",
   "font.hanken-grotesk": "alternativa gratuita indicada pelo autor para ABC Diatype (e para o corpo da Teodor)",
-  "font.figtree": "alternativa gratuita indicada pelo autor para a fonte da carteira Phantom"
+  "font.figtree": "alternativa gratuita indicada pelo autor para a fonte da carteira Phantom",
+  "font.fraunces": "títulos do design do ZapFlow OS (serifa suave 'old-style')",
+  "font.ibm-plex-mono": "telefones, tokens e códigos com numerais tabulares (design do ZapFlow OS)"
  },
  "pairing_use": {
   "pair.editorial-clean": "Landing pages premium, portfólios, produtos editoriais. Título em serifa peso 400, corpo em Inter.",
@@ -1041,7 +1061,8 @@
   "pair.bold-display": "Seções hero de startups com títulos pesados.",
   "pair.ai-brand-free": "Aproximação 100% gratuita mais próxima do visual grotesco de Cursor/ElevenLabs.",
   "pair.anthropic-like-free": "Clima de pesquisa em IA editorial usando só fontes OFL.",
-  "pair.crypto-display": "Landing pages chamativas, da era dos memes, e finanças de consumo; título condensado em Big Shoulders e Geist no corpo (como no cartão do Pump.fun)."
+  "pair.crypto-display": "Landing pages chamativas, da era dos memes, e finanças de consumo; título condensado em Big Shoulders e Geist no corpo (como no cartão do Pump.fun).",
+  "pair.linen-notebook": "Apps de negócio calmos, com cara de papel (CRMs, back offices): títulos em serifa suave com ponto final colorido, sans humanista para leitura e mono só para números e códigos."
  },
  "cm_use": {
   "magma": "brilhos de hero escuro, mapas de calor",

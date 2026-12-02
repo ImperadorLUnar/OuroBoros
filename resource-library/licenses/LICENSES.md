@@ -61,8 +61,15 @@ MIT (see `../LICENSE`): `animations/*`, `ui-components/*`, `catalog/*`, `tools/*
 | **Lemo-Opuscar** | per path: code MIT, films CC BY 4.0, docs/prompts CC BY-NC 4.0 | excluded from any license: six narration tracks, the "Clawd" character (Anthropic's), third-party logos/UI; films you make are yours |
 | HyperFrames | Apache-2.0 | HeyGen's hosted services are separate (terms not reviewed) |
 | Remotion Skills | no license file; falls under the Remotion license | free up to 3 employees, company license above |
-| **Garimpo** (post image: "ZapFlow OS") | MIT software | **legal/ToS risks**: Google Maps scraping + captcha workaround, unofficial WhatsApp client (Baileys), cold outreach (anti-spam, LGPD), AI messages written to look human; connected services cost money. Not legal advice |
+| **Garimpo** (separate product; an earlier note wrongly tied it to the "ZapFlow OS" post image) | MIT software | **legal/ToS risks**: Google Maps scraping + captcha workaround, unofficial WhatsApp client (Baileys), cold outreach (anti-spam, LGPD), AI messages written to look human; connected services cost money. Not legal advice |
 | liquid-glass UI | MIT | depends on @ui-sdk/* (licenses not read); the shadcn command pulls code from the author's domain |
 | skills.sh | directory | its install/star numbers are self-reported; Find Skills shows a Snyk warning |
+
+### Added in run 6 (2026-12-02)
+| Resource | License / terms | Notes |
+|---|---|---|
+| **ZapFlow OS** (`app.zapflow-os`) | MIT, Copyright (c) 2026 Matheus Mongarde | referenced, not vendored, not run. Ships its own Terms of Use: LGPD controller duties, unofficial WhatsApp (Baileys) can be banned, no spam. Binds to 0.0.0.0 by default. AI keys are BYOK (conversation text goes to the provider you choose). Not legal advice |
+| **ZapFlow OS design tokens** (`palette.zapflow-os`) | MIT (same repository) | 13 color values + a paraphrase of the DESIGN.md rules stored here; keep attribution if you copy more |
+| Fraunces, IBM Plex Mono | OFL 1.1 | free, commercial use allowed (Google Fonts); referenced, loaded from Google Fonts |
 
 Rule of thumb for agents: if `license.commercial_use` is not `true`, ask the user before using a resource in a commercial project.

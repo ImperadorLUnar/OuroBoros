@@ -179,4 +179,18 @@ for (const id of ['model.hunyuan3d-2', 'lib.remotion', 'model.flux', 'lib.gsap',
   const pub = rj('sources/publications.json'); ok(pub.duplicates.some(d => d.same_as === 'src.gaoshanzkk.2127793230221807797'), 'duplicate GaoShanZkk link must be recorded');
 }
 
+/* run 6: ZapFlow OS (design tokens from DESIGN.md + repository entry) and the garimpo/ZapFlow correction */
+{
+  const zf = rj('colors/zapflow-design.json'); const L = Object.fromEntries(zf.light.aliases.map((n, i) => [n, zf.light.hex[i]]));
+  ok(zf.light.hex.length === 11 && zf.dark.hex.length === 2, 'zapflow palette must keep 11 light + 2 dark values');
+  for (const [fg, bg, min] of [['ink-1', 'background', 7], ['ink-2', 'background', 4.5], ['ink-3', 'background', 4.5], ['ink-1', 'surface', 7], ['action-text', 'action', 7], ['action', 'surface', 7], ['action', 'background', 7]]) { const c = contrast(L[fg], L[bg]); ok(c >= min, `zapflow: ${fg} on ${bg} = ${c.toFixed(2)} < ${min}`); }
+  const reg6 = rj('registry.json'); const by6 = new Map(reg6.resources.map(r => [r.id, r]));
+  const z = by6.get('app.zapflow-os'); ok(z && z.license.spdx === 'MIT' && !z.files.length && z.status === 'needs-setup', 'app.zapflow-os: MIT, not vendored, needs-setup');
+  for (const w of ['0.0.0.0', 'LGPD', 'Baileys', 'AES-256-GCM', 'DataJud', 'not legal advice']) ok(z.license.notes.toLowerCase().includes(w.toLowerCase()), 'app.zapflow-os license notes must mention ' + w);
+  ok(by6.get('palette.zapflow-os')?.origin === 'transcribed-from-repo', 'palette.zapflow-os origin');
+  const g = by6.get('app.garimpo'); ok(!/post image calls it/i.test(g.description + g.notes) && /CORRECTION/.test(g.notes), 'app.garimpo must carry the correction, not the old mix-up');
+  const pubs6 = rj('sources/publications.json').publications; ok(pubs6.find(p => p.id === 'src.mongarde.2128070112502599954').resources.includes('app.zapflow-os'), 'mongarde post must point to app.zapflow-os');
+  ok(['src.github.garimpo', 'src.github.zapflow'].every(i => pubs6.some(p => p.id === i)), 'both GitHub sources recorded');
+}
+
 console.log(`tests: ${pass} passed, ${fail} failed`); failures.forEach(f => console.log(' ✗', f)); process.exit(fail ? 1 : 0);
