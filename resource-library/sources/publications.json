@@ -503,6 +503,64 @@
     "pair.linen-notebook"
    ],
    "limits": "Read-only inspection; not executed. Claims such as '116 integrations' and 'MCP with 9 tools' come from its README/DESIGN.md and were not counted. The DESIGN.md gives no dark ink colors."
+  },
+  {
+   "id": "src.heydetya.2127799634290741540",
+   "author": "@HeyDetya",
+   "url": "https://x.com/HeyDetya/status/2127799634290741540",
+   "posted": "2026-12-01",
+   "type": "X post (7 tools + video)",
+   "accessed": true,
+   "summary": "'7 tools to make Claude-built UI not look AI-made': Details MCP, Arc UI, Refero Styles (DESIGN.md), Emil Kowalski's skills (/animate), transitions.dev (21 transitions), Evil Charts, animos.",
+   "resources": [
+    "tool.details-mcp",
+    "kit.arc-ui",
+    "site.refero-styles",
+    "ai-skill.emil-skills",
+    "tool.transitions-dev",
+    "kit.evilcharts",
+    "tool.animos"
+   ],
+   "limits": "Text read through a mirror; the 40 s video was not decoded. 4 of 7 tools (Arc UI, Refero Styles, transitions.dev, Evil Charts) were already in the library from earlier posts and only got an 'also cited in' note."
+  },
+  {
+   "id": "src.github.anatomy",
+   "author": "github.com/Nyxera0x",
+   "url": "https://github.com/Nyxera0x/anatomy",
+   "posted": "2026-11-30",
+   "type": "GitHub repository (given by the user)",
+   "accessed": true,
+   "summary": "anatomy: Claude Code skill that turns a movement into a tracked anatomy film and page.",
+   "resources": [
+    "ai-skill.anatomy"
+   ],
+   "limits": "Read-only inspection; not run; hero GIF and generated clips not viewed."
+  },
+  {
+   "id": "src.aicanvas.icons",
+   "author": "aicanvas.me",
+   "url": "https://aicanvas.me/icons",
+   "posted": null,
+   "type": "Website page (given by the user)",
+   "accessed": true,
+   "summary": "820 icons in four styles; Line free with a one-line credit, other styles Premium.",
+   "resources": [
+    "kit.aicanvas-icons"
+   ],
+   "limits": "Licence page for the free style not found; icon files not downloaded."
+  },
+  {
+   "id": "src.genesis.nota-aberta",
+   "author": "reforma.genesisinnovation.io",
+   "url": "https://reforma.genesisinnovation.io/",
+   "posted": null,
+   "type": "Website + GitHub repository (given by the user)",
+   "accessed": true,
+   "summary": "Nota Aberta: free NFS-e/NF-e issuer with CBS/IBS from the Receita engine, API and MCP.",
+   "resources": [
+    "app.nota-aberta"
+   ],
+   "limits": "Not run; fiscal claims (first invoice 2026-11-19, homologation) not verified."
   }
  ],
  "inaccessible": [

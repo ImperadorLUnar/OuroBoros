@@ -193,4 +193,16 @@ for (const id of ['model.hunyuan3d-2', 'lib.remotion', 'model.flux', 'lib.gsap',
   ok(['src.github.garimpo', 'src.github.zapflow'].every(i => pubs6.some(p => p.id === i)), 'both GitHub sources recorded');
 }
 
+/* run 7: anatomy, emil skills, AI Canvas icons, Details MCP, animos, Nota Aberta */
+{
+  const r7 = rj('registry.json'); const b7 = new Map(r7.resources.map(r => [r.id, r]));
+  for (const id of ['ai-skill.anatomy', 'ai-skill.emil-skills', 'kit.aicanvas-icons', 'tool.details-mcp', 'tool.animos', 'app.nota-aberta']) ok(b7.has(id) && !b7.get(id).files.length, `${id}: present and not vendored`);
+  const na = b7.get('app.nota-aberta'); ok(na.license.spdx === 'AGPL-3.0-only' && /MIT/.test(na.license.notes) && /2026-11-27/.test(na.license.notes) && /A1/.test(na.license.notes) && /not legal or tax advice/i.test(na.license.notes), 'nota-aberta: AGPL change date, A1 certificate risk and disclaimer');
+  const ic = b7.get('kit.aicanvas-icons'); ok(ic.license.commercial_use === null && /NOT verified/.test(ic.license.notes), 'aicanvas icons: free-style commercial use must stay marked unverified');
+  ok(/ELEVENLABS/.test(b7.get('ai-skill.anatomy').license.notes) && /\$3/.test(b7.get('ai-skill.anatomy').license.notes), 'anatomy: paid API + generation cost notes');
+  ok(b7.get('tool.animos').license.class === 'free+paid' && b7.get('tool.animos').pricing !== 'free', 'animos: free+paid');
+  for (const id of ['kit.arc-ui', 'kit.evilcharts', 'site.refero-styles', 'tool.transitions-dev']) ok((b7.get(id).source.also_cited_in || []).some(u => u.includes('HeyDetya')), `${id}: also cited by @HeyDetya`);
+  ok(rj('sources/publications.json').publications.find(p => p.id === 'src.heydetya.2127799634290741540').resources.length === 7, 'HeyDetya post must list its 7 tools');
+}
+
 console.log(`tests: ${pass} passed, ${fail} failed`); failures.forEach(f => console.log(' ✗', f)); process.exit(fail ? 1 : 0);

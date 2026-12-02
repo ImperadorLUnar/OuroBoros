@@ -72,4 +72,14 @@ MIT (see `../LICENSE`): `animations/*`, `ui-components/*`, `catalog/*`, `tools/*
 | **ZapFlow OS design tokens** (`palette.zapflow-os`) | MIT (same repository) | 13 color values + a paraphrase of the DESIGN.md rules stored here; keep attribution if you copy more |
 | Fraunces, IBM Plex Mono | OFL 1.1 | free, commercial use allowed (Google Fonts); referenced, loaded from Google Fonts |
 
+### Added in run 7 (2026-12-02) - all referenced, none vendored
+| Resource | License / terms | Notes |
+|---|---|---|
+| anatomy (skill) | MIT; sound samples CC0 | needs an image + video model (about $3 per movement, README estimate), optional ElevenLabs key; AI-generated anatomy is an illustration |
+| Emil Kowalski's skills | MIT | only README/LICENSE read; read each SKILL.md first |
+| **AI Canvas Icons** | Line style free "with a one-line credit"; other styles Premium ($8.99/mo or $125) | **commercial use of the free style NOT verified** (terms page not found); read their Terms first |
+| Details MCP | proprietary service, free tier + $9 / $19 per month | free-tier limits and reference/code terms not read |
+| animos | proprietary, free 720p; Pro $9/mo or $90/yr | commercial rights are listed only under Pro; check the terms |
+| **Nota Aberta** | **AGPL-3.0-only since 2026-11-27** (MIT before) or paid commercial license | network copyleft; you hand it your A1 certificate and it issues real tax documents: accountant review, not legal/tax advice |
+
 Rule of thumb for agents: if `license.commercial_use` is not `true`, ask the user before using a resource in a commercial project.

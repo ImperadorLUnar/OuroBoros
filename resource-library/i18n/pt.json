@@ -995,6 +995,60 @@
    ],
    "notes": "O tema escuro só lista duas superfícies (#161614, #1E1D1A); o DESIGN.md não dá cores de tinta escuras, então nenhuma foi inventada aqui. O contraste dos pares principais é verificado por tools/test.mjs.",
    "license_notes": "Valores lidos do DESIGN.md do repositório matheusmongarde/zapflow, sob licença MIT (Copyright (c) 2026 Matheus Mongarde); mantenha a atribuição se copiar partes substanciais do repositório. A biblioteca guarda só os valores de cor e uma paráfrase das regras."
+  },
+  "ai-skill.anatomy": {
+   "description": "Skill do Claude Code: um modelo de imagem desenha uma articulação como peça de dissecação em duas poses, um modelo de vídeo a movimenta, o OpenCV rastreia os ossos quadro a quadro e a skill lê o ângulo da articulação (e, em dois exemplos, a alavanca e o encurtamento do músculo) a partir do clipe. Saída: um filme de 30 s (1080x1350) e uma página interativa. 3 exemplos prontos (rosca bíceps, flexão, elevação de panturrilha) com prompts, código de rastreio e páginas.",
+   "applications": [
+    "Explicar um movimento como anatomia animada (conteúdo de fitness e ensino)",
+    "Estudar como uma skill liga geração de imagem e vídeo a medições por visão computacional e a um relógio compartilhado (script.json)"
+   ],
+   "notes": "Não instalada nem executada. Foram lidos README, SKILL.md, package.json, requirements.txt, make.py e as notas de sfx; último commit em 2026-11-30. O GIF principal e os exemplos não foram reproduzidos.",
+   "license_notes": "MIT (LICENSE lida em 2026-12-02; Copyright (c) 2026 Nyxera0x e whaleyxbt). As amostras de som gravadas são CC0 1.0 segundo sfx/samples/SOURCES.md (não conferido de novo). SEGURANÇA: uma skill de agente roda com as permissões do seu agente: o SKILL.md foi lido, mas os scripts Python/Node só foram folheados (kit/make.py roda o seu Python e o ffmpeg por subprocess; tools/music.py envia um prompt a api.elevenlabs.io só se você definir ELEVENLABS_API_KEY). A instalação roda `npm install && npx playwright install chromium` (baixa um navegador) e `pip install -r requirements.txt` (opencv-python, numpy, pillow); exige Node 18+, Python 3 e ffmpeg. CUSTOS: você precisa de um modelo de imagem e um de vídeo à sua escolha; o README estima cerca de US$ 3 de geração por movimento (não verificado). CONTEÚDO: a saída é uma peça de tecido dissecado; a própria skill avisa que rostos/cabeças parecem gore e podem receber aviso de mídia sensível nas plataformas. A anatomia é gerada por IA e os números são medidos em um clipe gerado: é uma ilustração, não verdade médica ou didática. O repositório de 110 MB traz clipes de exemplo."
+  },
+  "ai-skill.emil-skills": {
+   "description": "Skills de agente de Emil Kowalski (ex-Vercel/Linear): emil-design-eng, animate (escolhe curva, duração e propriedades), animate-expo (React Native), review-animations, improve-animations, find-animation-opportunities, remove-animations. Servem para evitar pequenos erros de movimento dos agentes (ex.: ease-in em animação de entrada, borda sólida no lugar de sombra semitransparente). A publicação cita a skill /animate.",
+   "applications": [
+    "Obter easing e tempos corretos de um agente",
+    "Auditar o movimento de uma interface existente"
+   ],
+   "notes": "Complementa as receitas originais anim.* da biblioteca e o ai-skill.transitions-dev. Não instalada.",
+   "license_notes": "MIT (LICENSE lida em 2026-12-02, Copyright (c) 2026 Emil Kowalski). SEGURANÇA: instalar uma skill de agente dá a ela instruções que rodam com as permissões do seu agente; nesta execução só o README e a LICENSE foram lidos: leia cada SKILL.md antes de instalar. O README indica uma newsletter do autor (não obrigatória)."
+  },
+  "kit.aicanvas-icons": {
+   "description": "Conjunto de ícones desenhado em grade de 24 px em quatro estilos (Line, Duotone, Solid, Solid duo): 820 ícones em 25 categorias, com uma página para ajustar tamanho, espessura e cor e copiar SVG ou código React; instalável pela CLI do shadcn. Traz muitos ícones de IA/dev (agent-skill, mcp-server, bot...).",
+   "applications": [
+    "Conjunto de ícones coerente para projetos React/shadcn",
+    "Ícones para produtos de IA/agentes"
+   ],
+   "notes": "Alternativa já na biblioteca: lib.phosphor (MIT). Os 820 ícones foram contados no cabeçalho da página, não no registro. Não instalado.",
+   "license_notes": "Texto da página lido em 2026-12-02: 'Line é grátis com um crédito de uma linha no código; os outros três vêm com o Premium.' A página de preços lista o Premium (US$ 8,99/mês ou US$ 125 vitalício, + impostos) como incluindo todos os ícones nos quatro estilos e uso comercial e para clientes. A página de licença do estilo gratuito Line não foi encontrada (a URL /icons/license deu 404); por isso NÃO foi verificado se o uso comercial do estilo gratuito é permitido nem o texto exato do crédito: leia os Termos / Licença Premium do AI Canvas antes de publicar. O comando do shadcn baixa código do registro do fornecedor."
+  },
+  "tool.details-mcp": {
+   "description": "Servidor MCP que conecta Claude, Cursor, Codex, v0 e outros agentes ao Details.so, uma biblioteca de referências de web design escolhidas a dedo (busca em linguagem natural), com 'remix' e, no Vault, código pronto para colar de transições, botões e seções. A publicação diz que ele dá ao Claude 'um olho melhor para design'.",
+   "applications": [
+    "Encontrar referências de design de dentro de um agente",
+    "Combinar com as receitas/tokens da biblioteca"
+   ],
+   "notes": "Relacionado: site.refero-styles (biblioteca de DESIGN.md). Não conectado nem testado; os passos de conexão do MCP não foram lidos.",
+   "license_notes": "Serviço hospedado proprietário (nenhuma licença open source vista). Preços exibidos no cadastro em 2026-12-02: Pro US$ 9/mês (biblioteca completa, remix, 10 boards) e Vault US$ 19/mês (Vault completo para a sua IA, código pronto); ambos oferecem 'Continue for free', mas o que o plano grátis deixa o MCP devolver não foi verificado. Os termos de uso das referências e dos trechos de código não foram lidos. SEGURANÇA: um servidor MCP coloca texto de terceiros no contexto do seu agente (superfície de injeção de prompt) e exige login."
+  },
+  "tool.animos": {
+   "description": "Editor no navegador com modelos de animação em loop prontos: coloque imagens ou vídeos, ajuste e exporte MP4/WebM em seis proporções. O site diz que roda inteiro no navegador e não guarda projetos. As tags og dizem 25 modelos; o texto do paywall diz 50+ (inconsistente, não conciliado).",
+   "applications": [
+    "Mostrar designs de interface em movimento em portfólios e redes",
+    "Vídeos de mockup em loop sem After Effects"
+   ],
+   "notes": "Alternativas dentro da biblioteca para movimento em código: as receitas anim.*, fx.mesh-gradient, tool.hyperframes. Não usado.",
+   "license_notes": "Serviço hospedado proprietário. Segundo o bundle e o FAQ do próprio site (2026-12-02): Grátis = todos os modelos, edições ilimitadas, exportação 720p, sem conta para começar (conta só para exportar). Pro = exportação 1080p/2K/4K/8K ilimitada: US$ 9/mês ou US$ 90/ano no mundo (tokens pré-pagos na Indonésia); o paywall lista 'Commercial usage rights' no Pro, então o uso comercial da exportação grátis 720p NÃO é declarado: confira os termos. Reembolso de 7 dias só se nenhuma exportação HD foi usada. A análise (chamadas de captura tipo Google Analytics/PostHog) carrega depois do consentimento de cookies. As afirmações de privacidade ('nada sai do navegador') são do fornecedor, não verificadas."
+  },
+  "app.nota-aberta": {
+   "description": "Emissor gratuito de nota fiscal eletrônica brasileira da Genesis Innovation: NFS-e (serviço, padrão nacional) e NF-e modelo 55 (produto, Simples/MEI), com valores de CBS e IBS da Reforma Tributária calculados pelo motor oficial da Receita Federal, API e servidor MCP (emitir, listar, cancelar, classificar NBS, calcular CBS/IBS). Hospedado de graça em reforma.genesisinnovation.io; servidor Python com interface web. Só interessa a quem emite notas fiscais no Brasil.",
+   "applications": [
+    "Estudar um emissor de notas aberto / um MCP fiscal",
+    "Emitir NFS-e/NF-e (Brasil) depois de revisão do contador"
+   ],
+   "notes": "Não instalado nem executado; foram lidos README, arquivos de licença, NOTICE e requirements; último commit em 2026-12-01; o site afirma uma primeira nota real emitida em 2026-11-19 e testes de homologação: não verificado. O repositório de 3,2 MB tem Dockerfile; não procurei certificados ou segredos além da listagem de arquivos.",
+   "license_notes": "LICENCA.md e LICENSE lidos em 2026-12-02: desde 2026-11-27 o código é AGPL-3.0-only OU uma licença comercial paga à parte; versões até 2026-11-27 continuam MIT (LICENSE-MIT-ATE-2026-11-27). AGPL = copyleft pela rede: se você oferecer o programa (ou um derivado) como serviço, deve entregar o código-fonte completo aos usuários sob a AGPL. Preços de referência da licença comercial (proposta de 2026-12-01, não final): R$ 150/mês ou R$ 750 uma vez por produto, R$ 290/mês white-label. Usar o serviço hospedado é grátis segundo o site (uma cobrança futura, se houver, seria pelo armazenamento, com aviso). Terceiros: calculadora da Receita Federal (MIT, compilada pelo Dockerfile) e porte em Python do emissor-nfse-nacional (MIT, Gabriel Buzzi Venturi). DEPENDÊNCIAS: cryptography, brazilfiscalreport (LGPL), fpdf2, pillow, SDK anthropic opcional. SEGURANÇA / JURÍDICO: você entrega o seu certificado digital A1 (.pfx); o site diz que ele fica cifrado (AES-256 com chave por empresa protegida por uma chave mestra fora do banco), o que não foi auditado. Notas emitidas com 'valor fiscal' são documentos tributários reais. O site diz que não é da Receita Federal nem de prefeitura e que os resultados são informativos: confirme com um contador. Não é aconselhamento jurídico ou tributário."
   }
  },
  "note_extras": {

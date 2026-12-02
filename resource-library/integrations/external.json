@@ -21,7 +21,8 @@
     "repo": "https://github.com/Jakubantalik/transitions.dev",
     "docs": "https://transitions.dev/pro.html",
     "also_cited_in": [
-     "https://x.com/neropursue/status/2127675648852291600"
+     "https://x.com/neropursue/status/2127675648852291600",
+     "https://x.com/HeyDetya/status/2127799634290741540"
     ]
    },
    "install": "npx transitions-dev add --free   # all free transitions (reviewed: cli is MIT, node>=18)",
@@ -1248,7 +1249,10 @@
    "source": {
     "post": "https://x.com/neropursue/status/2127675648852291600",
     "site": "https://uiarc.dev",
-    "repo": "https://github.com/kuratlielia/arc-library"
+    "repo": "https://github.com/kuratlielia/arc-library",
+    "also_cited_in": [
+     "https://x.com/HeyDetya/status/2127799634290741540"
+    ]
    },
    "install": null,
    "usage": null,
@@ -1286,7 +1290,10 @@
    "source": {
     "post": "https://x.com/neropursue/status/2127675648852291600",
     "site": "https://evilcharts.com",
-    "repo": "https://github.com/legions-developer/evilcharts"
+    "repo": "https://github.com/legions-developer/evilcharts",
+    "also_cited_in": [
+     "https://x.com/HeyDetya/status/2127799634290741540"
+    ]
    },
    "install": null,
    "usage": null,
@@ -3235,7 +3242,10 @@
    "author": null,
    "source": {
     "post": "https://x.com/GaoShanZkk/status/2127793230221807797",
-    "site": "https://styles.refero.design"
+    "site": "https://styles.refero.design",
+    "also_cited_in": [
+     "https://x.com/HeyDetya/status/2127799634290741540"
+    ]
    },
    "files": [],
    "dependencies": [],
@@ -4092,6 +4102,263 @@
     "Self-hosted CRM for opted-in customers (prefer the official Meta API)"
    ],
    "notes": "Not executed; inspected read-only: README, package.json, TERMOS-DE-USO.md, DESIGN.md, server auth/MCP/skills-fetch code, greps for secrets, outbound hosts and exec calls. Includes server/garimpo-system.mjs (connections for the separate Garimpo project, app.garimpo). 6.5 MB, 143 files, last commit 2026-12-02. Third-party service availability (public APIs, Google, Meta) varies; no regression tests are wired to npm test (the README says so)."
+  },
+  {
+   "id": "ai-skill.anatomy",
+   "name": "anatomy (movement -> live anatomy film + page)",
+   "type": "ai-skill",
+   "category": "ai-skills",
+   "description": "Claude Code skill: an image model draws a joint as a wet-dissection specimen in two poses, a video model moves it, OpenCV tracks the bones frame by frame, and the skill reads the joint angle (and, in two examples, the muscle lever and shortening) off the clip. Output: a 30 s film (1080x1350) and a live interactive page. 3 worked examples (biceps curl, push-up, calf raise) with prompts, tracking code and pages.",
+   "tags": [
+    "agent-skill",
+    "anatomy",
+    "video",
+    "opencv",
+    "playwright",
+    "interactive"
+   ],
+   "author": "Nyxera0x (with whaleyxbt)",
+   "source": {
+    "post": null,
+    "repo": "https://github.com/Nyxera0x/anatomy",
+    "site": null
+   },
+   "files": [],
+   "dependencies": [],
+   "install": "npx skills add Nyxera0x/anatomy -g -a claude-code   # then, in the installed folder: npm run setup && pip install -r requirements.txt  (read the scripts first)",
+   "usage": "Ask Claude: 'Cut a squat open the way the push-up example is done'; build an example first with `python kit/make.py push-up`",
+   "license": {
+    "spdx": "MIT",
+    "class": "open-source",
+    "commercial_use": true,
+    "notes": "MIT (LICENSE read 2026-12-02; Copyright (c) 2026 Nyxera0x and whaleyxbt). Recorded sound samples are CC0 1.0 per sfx/samples/SOURCES.md (not re-checked). SECURITY: an agent skill runs with your agent's permissions - SKILL.md was read, but the Python/Node scripts were only skimmed (kit/make.py runs your own Python and ffmpeg via subprocess; tools/music.py posts a prompt to api.elevenlabs.io only if you set ELEVENLABS_API_KEY). Setup runs `npm install && npx playwright install chromium` (downloads a browser) and `pip install -r requirements.txt` (opencv-python, numpy, pillow); needs Node 18+, Python 3 and ffmpeg. COSTS: you need an image model and a video model of your choice; the README estimates about $3 of generation per movement (not verified). CONTENT: the output is a dissected-tissue specimen; the skill itself warns that faces/heads read as gore and can get a sensitive-media label on platforms. The anatomy is AI-generated and the numbers are measured off a generated clip, so it is an illustration, not medical or educational ground truth. The 110 MB repository ships example clips."
+   },
+   "pricing": "free",
+   "cost_class": "heavy",
+   "cost_basis": "estimate (role); measure in the target project",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-from-repo-readonly",
+   "applications": [
+    "Explaining a movement as animated anatomy (fitness, education content)",
+    "Studying how a skill ties image + video generation to CV measurement and a shared script.json clock"
+   ],
+   "notes": "Not installed or run. README, SKILL.md, package.json, requirements.txt, make.py and the sfx notes were read; last commit 2026-11-30. Hero GIF and examples not played."
+  },
+  {
+   "id": "ai-skill.emil-skills",
+   "name": "Emil Kowalski's skills (animate, review-animations...)",
+   "type": "ai-skill",
+   "category": "ai-skills",
+   "description": "Agent skills by Emil Kowalski (ex-Vercel/Linear): emil-design-eng, animate (picks curve, duration and properties), animate-expo (React Native), review-animations, improve-animations, find-animation-opportunities, remove-animations. Meant to stop agents making small motion mistakes (e.g. ease-in for an enter animation, solid borders instead of semi-transparent shadows). The post cites the /animate skill.",
+   "tags": [
+    "agent-skill",
+    "animation",
+    "design-engineering",
+    "easing",
+    "review"
+   ],
+   "author": "Emil Kowalski",
+   "source": {
+    "post": "https://x.com/HeyDetya/status/2127799634290741540",
+    "repo": "https://github.com/emilkowalski/skills",
+    "site": "https://aiforui.dev/skills"
+   },
+   "files": [],
+   "dependencies": [],
+   "install": "npx skills@latest add emilkowalski/skills   # or in Claude Code: /plugin marketplace add emilkowalski/skills then /plugin install emil@emilkowalski",
+   "usage": "/emil:animate (plugin) or just describe the animation",
+   "license": {
+    "spdx": "MIT",
+    "class": "open-source",
+    "commercial_use": true,
+    "notes": "MIT (LICENSE read 2026-12-02, Copyright (c) 2026 Emil Kowalski). SECURITY: installing an agent skill gives it instructions that run with your agent's permissions - only the README and LICENSE were read in this run; read each SKILL.md before installing. The README links an author newsletter (not required)."
+   },
+   "pricing": "free",
+   "cost_class": "light",
+   "cost_basis": "estimate (role); measure in the target project",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-license-file",
+   "applications": [
+    "Getting correct easing/timing from an agent",
+    "Auditing the motion of an existing UI"
+   ],
+   "notes": "Complements the library's original anim.* recipes and ai-skill.transitions-dev. Not installed."
+  },
+  {
+   "id": "kit.aicanvas-icons",
+   "name": "AI Canvas Icons (820 icons, 4 styles)",
+   "type": "ui-kit",
+   "category": "integrations",
+   "description": "Icon set drawn on a 24 px grid in four styles (Line, Duotone, Solid, Solid duo): 820 icons in 25 categories, with a web page to customize size, weight and colour and copy SVG or React code; installable with the shadcn CLI. Many AI/dev icons (agent-skill, mcp-server, bot...).",
+   "tags": [
+    "icons",
+    "svg",
+    "react",
+    "shadcn",
+    "icon-set"
+   ],
+   "author": "AI Canvas",
+   "source": {
+    "post": null,
+    "site": "https://aicanvas.me/icons"
+   },
+   "files": [],
+   "dependencies": [],
+   "install": "npx shadcn@latest add @aicanvas/icons",
+   "usage": null,
+   "license": {
+    "spdx": "unspecified",
+    "class": "free-with-conditions",
+    "commercial_use": null,
+    "notes": "Page text read 2026-12-02: 'Line is free with a one-line credit in the code, the other three come with Premium.' The pricing page lists Premium ($8.99/month or $125 lifetime, + VAT) as including every icon in all four styles and commercial and client use. The license/terms page for the free Line set was not found (the /icons/license URL returned 404), so whether commercial use of the free Line style is allowed, and the exact credit wording, were NOT verified: read AI Canvas's Terms / Premium License before shipping. The shadcn command pulls code from the vendor's registry."
+   },
+   "pricing": "freemium",
+   "cost_class": "light",
+   "cost_basis": "estimate (role); measure in the target project",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-from-site",
+   "applications": [
+    "A consistent icon set for React/shadcn projects",
+    "Icons for AI/agent products"
+   ],
+   "notes": "Alternative already in the library: lib.phosphor (MIT). The 820 icons were counted from the page header, not from the registry. Not installed.",
+   "alternative_to": [
+    "lib.phosphor"
+   ]
+  },
+  {
+   "id": "tool.details-mcp",
+   "name": "Details MCP (Inspo Vault)",
+   "type": "tool",
+   "category": "integrations",
+   "description": "MCP server that connects Claude, Cursor, Codex, v0 and other agents to Details.so, a library of hand-picked web design references (searchable in plain words), with 'remix' and, in the Vault, paste-ready code for transitions, buttons and sections. The post says it gives Claude 'a better eye for design'.",
+   "tags": [
+    "mcp",
+    "design-references",
+    "inspiration",
+    "vault",
+    "agents"
+   ],
+   "author": "Details.so",
+   "source": {
+    "post": "https://x.com/HeyDetya/status/2127799634290741540",
+    "site": "https://details.so/mcp"
+   },
+   "files": [],
+   "dependencies": [],
+   "install": null,
+   "usage": null,
+   "license": {
+    "spdx": "proprietary",
+    "class": "proprietary",
+    "commercial_use": null,
+    "notes": "Hosted proprietary service (no open-source license seen). Pricing printed in the sign-up flow, 2026-12-02: Pro $9/month (full inspo library, remix, 10 boards) and Vault $19/month (full Vault library for your AI, copy-ready code); both offer 'Continue for free', but what the free tier lets the MCP return was not verified. The terms of use of the references and code snippets were not read. SECURITY: an MCP server feeds third-party text into your agent's context (prompt-injection surface) and needs an account sign-in."
+   },
+   "pricing": "freemium",
+   "cost_class": "light",
+   "cost_basis": "estimate (role); measure in the target project",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-from-site",
+   "applications": [
+    "Finding design references from inside an agent",
+    "Pairing with the library's recipes/tokens"
+   ],
+   "notes": "Related: site.refero-styles (DESIGN.md library). Not connected or tested; the MCP connection steps were not read."
+  },
+  {
+   "id": "tool.animos",
+   "name": "animos (motion templates for design showcases)",
+   "type": "tool",
+   "category": "integrations",
+   "description": "Browser-based editor with ready-made looping animation templates: drop in images or videos, tweak, export MP4/WebM in six aspect ratios. The site says it runs entirely in your browser and stores no projects. The og tags say 25 templates; the paywall copy says 50+ (inconsistent, not reconciled).",
+   "tags": [
+    "video",
+    "mockup",
+    "showcase",
+    "templates",
+    "export",
+    "browser"
+   ],
+   "author": "animos",
+   "source": {
+    "post": "https://x.com/HeyDetya/status/2127799634290741540",
+    "site": "https://animos.app"
+   },
+   "files": [],
+   "dependencies": [],
+   "install": null,
+   "usage": null,
+   "license": {
+    "spdx": "proprietary",
+    "class": "free+paid",
+    "commercial_use": null,
+    "notes": "Hosted proprietary service. From the site's own bundle and FAQ (2026-12-02): Free = every template, unlimited edits, 720p export, no account to start (account needed to export). Pro = 1080p/2K/4K/8K export, unlimited: $9/month or $90/year worldwide (prepaid tokens in Indonesia); the paywall lists 'Commercial usage rights' under Pro, so commercial use of the free 720p export is NOT stated - check the terms. 7-day refund only if no HD export was used. Analytics (Google Analytics/PostHog-style capture calls) load after cookie consent. Privacy claims ('nothing leaves your browser') are the vendor's, not verified."
+   },
+   "pricing": "freemium",
+   "cost_class": "moderate",
+   "cost_basis": "estimate (runs video export in the browser; heavy for old phones)",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-from-site",
+   "applications": [
+    "Showing UI designs in motion for portfolios and social posts",
+    "Quick looping mockup videos without After Effects"
+   ],
+   "notes": "Alternative inside the library for code-based motion: the anim.* recipes, fx.mesh-gradient, tool.hyperframes. Not used."
+  },
+  {
+   "id": "app.nota-aberta",
+   "name": "Nota Aberta (free NFS-e / NF-e issuer with API + MCP)",
+   "type": "app",
+   "category": "systems",
+   "description": "Free Brazilian electronic invoice issuer by Genesis Innovation: NFS-e (national service invoice) and NF-e model 55 (product, Simples/MEI), CBS and IBS tax-reform amounts from the Receita Federal's official engine, API and an MCP server (emit, list, cancel, classify NBS, calculate CBS/IBS). Hosted for free at reforma.genesisinnovation.io; Python server with a web UI. Only relevant if you issue Brazilian invoices.",
+   "tags": [
+    "fiscal",
+    "nfse",
+    "nfe",
+    "brazil",
+    "mcp",
+    "api",
+    "tax-reform",
+    "agpl"
+   ],
+   "author": "Genesis Innovation (Thiago Patzdorf)",
+   "source": {
+    "post": null,
+    "site": "https://reforma.genesisinnovation.io/",
+    "repo": "https://github.com/thiagopatzdorf/nota-aberta"
+   },
+   "files": [],
+   "dependencies": [],
+   "install": null,
+   "usage": null,
+   "license": {
+    "spdx": "AGPL-3.0-only",
+    "class": "free-with-conditions",
+    "commercial_use": true,
+    "notes": "LICENCA.md and LICENSE read 2026-12-02: since 2026-11-27 the code is AGPL-3.0-only OR a separate paid commercial license; versions up to 2026-11-27 stay MIT (LICENSE-MIT-ATE-2026-11-27). AGPL = copyleft over the network: if you offer it (or a derivative) as a service you must give users the full source under AGPL. Reference commercial prices (a proposal dated 2026-12-01, not final): R$150/month or R$750 once per product, R$290/month white-label. Using the hosted service is free per the site (a future charge, if any, would be for storage, with notice). Third parties: Receita Federal calculator (MIT, built by the Dockerfile) and a Python port of emissor-nfse-nacional (MIT, Gabriel Buzzi Venturi). DEPENDENCIES: cryptography, brazilfiscalreport (LGPL), fpdf2, pillow, optional anthropic SDK. SECURITY / LEGAL: you hand over your A1 digital certificate (.pfx) - the site says it is stored encrypted (AES-256 with a per-company key wrapped by a master key outside the database); this was not audited. Invoices issued with 'valor fiscal' are real tax documents. The site says it is not from the Receita Federal or any city hall and that results are informational: confirm with an accountant. Not legal or tax advice."
+   },
+   "pricing": "free",
+   "cost_class": "heavy",
+   "cost_basis": "estimate (role); measure in the target project",
+   "mobile_ok": null,
+   "status": "needs-setup",
+   "origin": "third-party-reference",
+   "verification": "verified-license-file",
+   "applications": [
+    "Studying an open invoice issuer / a fiscal MCP",
+    "Issuing NFS-e/NF-e (Brazil) after an accountant review"
+   ],
+   "notes": "Not installed or run; README, license files, NOTICE and requirements were read; last commit 2026-12-01; the site claims a first real invoice issued on 2026-11-19 and homologation tests - not verified. The 3.2 MB repo has a Dockerfile; no certificates or secrets were looked for beyond a file listing."
   }
  ]
 }

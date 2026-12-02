@@ -2,10 +2,10 @@
 
 A persistent, reusable, agent-readable library of design, UI/UX and web-development resources collected from public posts, plus original implementations and a live visual catalog. It lives **outside your projects** and never touches them.
 
-> Current content: 28 analysed sources: X posts and two GitHub repositories given by the user (inspected read-only) → **248 catalog entries** (9 palettes / 43 color ramps / 30 gradients, 34 fonts, 8 pairings, 15 animation recipes + 3 effects + 1 WebGL shader (all original), 2 UI components, 1 design system, plus third-party libraries, UI kits, agent skills, apps, sites, tools and AI models that are referenced, not copied). See `documentation/REPORT.md`. **Português:** [README.pt-BR.md](README.pt-BR.md).
+> Current content: 32 analysed sources: X posts and two GitHub repositories given by the user (inspected read-only) → **254 catalog entries** (9 palettes / 43 color ramps / 30 gradients, 34 fonts, 8 pairings, 15 animation recipes + 3 effects + 1 WebGL shader (all original), 2 UI components, 1 design system, plus third-party libraries, UI kits, agent skills, apps, sites, tools and AI models that are referenced, not copied). See `documentation/REPORT.md`. **Português:** [README.pt-BR.md](README.pt-BR.md).
 
 ## Language (EN / PT-BR)
-The catalog has an **EN | PT** switch in the header (remembered in the browser; `catalog/index.html?lang=pt` forces Portuguese). The UI and **all 248 descriptions, applications and license notes** are translated. `registry.json` keeps English as the main text and Portuguese in each entry's `i18n.pt`; the source of manual translations is `i18n/pt.json` (tests fail if an entry lacks a translation). CLI: `node tools/lookup.mjs --q tabs --lang pt`. Docs in Portuguese: `README.pt-BR.md`, `AGENTS.pt-BR.md`, `documentation/ADDING-SOURCES.pt-BR.md`.
+The catalog has an **EN | PT** switch in the header (remembered in the browser; `catalog/index.html?lang=pt` forces Portuguese). The UI and **all 254 descriptions, applications and license notes** are translated. `registry.json` keeps English as the main text and Portuguese in each entry's `i18n.pt`; the source of manual translations is `i18n/pt.json` (tests fail if an entry lacks a translation). CLI: `node tools/lookup.mjs --q tabs --lang pt`. Docs in Portuguese: `README.pt-BR.md`, `AGENTS.pt-BR.md`, `documentation/ADDING-SOURCES.pt-BR.md`.
 
 ## Quick start
 ```bash

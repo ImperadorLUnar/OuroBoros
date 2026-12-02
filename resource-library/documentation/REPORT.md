@@ -233,3 +233,35 @@ Registry: **248 entries** (was 243): +5. Sources: 28. Status: 143 ready / 91 nee
 - "116 integrations" (README) and "9 MCP tools" (DESIGN.md) are the project's claims; I did not count them.
 - The post's own link was not readable; the repository link came from you. Stars/forks unreadable (GitHub API blocked).
 - Legal notes are general warnings, not legal advice.
+
+
+---
+
+# Run 7 - 2026-12-02 (1 X post, 1 GitHub repository, 2 websites)
+
+## Input
+| Link | Result |
+|---|---|
+| @HeyDetya `2127799634290741540` | 7-tool list ("make Claude-built UI not look AI-made"). 4 were **already in the library** (Arc UI, Refero Styles, transitions.dev, Evil Charts): only an "also cited in" note was added. 3 are new: **Details MCP**, **Emil Kowalski's skills**, **animos**. The 40 s video was not decoded. |
+| `github.com/Nyxera0x/anatomy` | cloned shallowly, read-only; MIT; `ai-skill.anatomy` |
+| `aicanvas.me/icons` | page read; `kit.aicanvas-icons` (license of the free style NOT verified) |
+| `reforma.genesisinnovation.io` | site + its repository `thiagopatzdorf/nota-aberta` read; `app.nota-aberta` |
+
+## Numbers (cumulative)
+Registry **254 entries** (was 248): +6. Sources: 32. Status: 143 ready / 97 needs-setup / 14 reference-only. Cost: 201 light / 21 moderate / 32 heavy. No new original code this run.
+
+## What needs your attention
+- **Nota Aberta changed license on 2026-11-27**: now **AGPL-3.0-only** or a paid commercial license (R$150/month or R$750 once, reference proposal); versions up to that date stay MIT. Offering it as a service requires publishing your source. It asks for your **A1 digital certificate** and issues **real tax documents**: have an accountant review; it is not tax advice. The site claims it is stored encrypted; not audited.
+- **AI Canvas Icons**: only the "Line" style is free ("with a one-line credit in the code"); I found no terms page for it, so **commercial use of the free style is unverified**. Premium is $8.99/month or $125 lifetime.
+- **anatomy** needs image + video generation (README estimate: about $3 per movement) and installs Chromium through Playwright; optional ElevenLabs key sends a prompt to their API. The output is AI-generated dissected tissue: an illustration, and it can be flagged as sensitive media.
+- **animos**: free 720p; HD is Pro ($9/month or $90/year) and commercial rights are listed only under Pro. The site's own copy says 25 templates in one place and 50+ in another.
+- **Details MCP** is a paid-tier service ($9 Pro, $19 Vault); I did not verify what the free tier returns.
+
+## Verification
+- Licenses read from LICENSE/LICENCA files (anatomy, Emil Kowalski, Nota Aberta); animos pricing and privacy answers read from its public JS bundle; AI Canvas pricing page read; Details.so sign-up flow text read.
+- `tools/test.mjs`: new checks for the six entries (not vendored, AGPL date + certificate warning, unverified icon license, paid API note, free+paid, "also cited" notes, 7 tools). `data.js` stays under its 200 KB limit.
+
+## Not done / limits
+- Nothing was installed, connected or run (no skill, no MCP, no invoices, no icon download).
+- Emil Kowalski's SKILL.md files and the anatomy scripts were only skimmed (README/SKILL.md and make.py read; no full code review).
+- GitHub stars/forks unreadable (API blocked). Videos and GIFs were not viewed.
