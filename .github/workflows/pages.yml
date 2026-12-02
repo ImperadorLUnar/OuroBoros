@@ -1,0 +1,30 @@
+name: Deploy resource-library to GitHub Pages
+# Publishes the WHOLE resource-library/ folder (not just catalog/) so the relative paths
+# used by demos, animations and tokens keep working. Compiled files (registry.json,
+# catalog/data*.js, design-tokens/tokens.css) are committed, so there is no build step.
+on:
+  push:
+    branches: [main]
+    paths: ['resource-library/**', '.github/workflows/pages.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: resource-library
+      - id: deployment
+        uses: actions/deploy-pages@v4
